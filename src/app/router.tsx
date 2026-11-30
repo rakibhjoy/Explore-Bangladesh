@@ -57,35 +57,40 @@ function withSuspense(node: React.ReactNode) {
   return <Suspense fallback={<PageLoader />}>{node}</Suspense>;
 }
 
-export const router = createBrowserRouter([
+export const router = createBrowserRouter(
+  [
+    {
+      path: '/',
+      element: <Layout />,
+      children: [
+        { index: true, element: withSuspense(<HomePage />) },
+        { path: 'explore', element: withSuspense(<ExplorePage />) },
+        { path: 'map', element: withSuspense(<MapPage />) },
+        { path: 'divisions', element: withSuspense(<DivisionsListPage />) },
+        { path: 'division/:slug', element: withSuspense(<DivisionPage />) },
+        { path: 'districts', element: withSuspense(<DistrictsListPage />) },
+        { path: 'district/:slug', element: withSuspense(<DistrictPage />) },
+        { path: 'upazilas', element: withSuspense(<UpazilasListPage />) },
+        { path: 'upazila/:slug', element: withSuspense(<UpazilaPage />) },
+        { path: 'places', element: withSuspense(<ExplorePage />) },
+        { path: 'places/:slug', element: withSuspense(<DestinationPage />) },
+        { path: 'category/:slug', element: withSuspense(<CategoryPage />) },
+        { path: 'travel-planner', element: withSuspense(<TravelPlannerPage />) },
+        { path: 'travel-guides', element: withSuspense(<TravelGuidesPage />) },
+        { path: 'travel-guides/:slug', element: withSuspense(<TravelGuideDetailPage />) },
+        { path: 'hotels', element: withSuspense(<HotelsPage />) },
+        { path: 'food', element: withSuspense(<FoodPage />) },
+        { path: 'wishlist', element: withSuspense(<WishlistPage />) },
+        { path: 'profile', element: withSuspense(<ProfilePage />) },
+        { path: 'admin', element: withSuspense(<AdminPage />) },
+        { path: 'about', element: withSuspense(<AboutPage />) },
+        { path: 'contact', element: withSuspense(<ContactPage />) },
+        { path: '*', element: withSuspense(<NotFoundPage />) },
+      ],
+    },
+  ],
   {
-    path: '/',
-    element: <Layout />,
-    children: [
-      { index: true, element: withSuspense(<HomePage />) },
-      { path: 'explore', element: withSuspense(<ExplorePage />) },
-      { path: 'map', element: withSuspense(<MapPage />) },
-      { path: 'divisions', element: withSuspense(<DivisionsListPage />) },
-      { path: 'division/:slug', element: withSuspense(<DivisionPage />) },
-      { path: 'districts', element: withSuspense(<DistrictsListPage />) },
-      { path: 'district/:slug', element: withSuspense(<DistrictPage />) },
-      { path: 'upazilas', element: withSuspense(<UpazilasListPage />) },
-      { path: 'upazila/:slug', element: withSuspense(<UpazilaPage />) },
-      { path: 'places', element: withSuspense(<ExplorePage />) },
-      { path: 'places/:slug', element: withSuspense(<DestinationPage />) },
-      { path: 'category/:slug', element: withSuspense(<CategoryPage />) },
-      { path: 'travel-planner', element: withSuspense(<TravelPlannerPage />) },
-      { path: 'travel-guides', element: withSuspense(<TravelGuidesPage />) },
-      { path: 'travel-guides/:slug', element: withSuspense(<TravelGuideDetailPage />) },
-      { path: 'hotels', element: withSuspense(<HotelsPage />) },
-      { path: 'food', element: withSuspense(<FoodPage />) },
-      { path: 'wishlist', element: withSuspense(<WishlistPage />) },
-      { path: 'profile', element: withSuspense(<ProfilePage />) },
-      { path: 'admin', element: withSuspense(<AdminPage />) },
-      { path: 'about', element: withSuspense(<AboutPage />) },
-      { path: 'contact', element: withSuspense(<ContactPage />) },
-      { path: '*', element: withSuspense(<NotFoundPage />) },
-    ],
-  },
-]);
+    basename: import.meta.env.BASE_URL,
+  }
+);
 

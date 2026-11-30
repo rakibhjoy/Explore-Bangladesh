@@ -162,7 +162,8 @@ export const BangladeshMap: React.FC<BangladeshMapProps> = ({
 
   useEffect(() => {
     let active = true;
-    fetch('/data/bangladesh-districts.geojson')
+    const baseUrl = import.meta.env.BASE_URL || '/';
+    fetch(`${baseUrl}data/bangladesh-districts.geojson`)
       .then((res) => {
         if (!res.ok) throw new Error('GeoJSON boundary file not found');
         return res.json();
@@ -178,7 +179,7 @@ export const BangladeshMap: React.FC<BangladeshMapProps> = ({
         }
       });
 
-    fetch('/data/bangladesh-boundary.geojson')
+    fetch(`${baseUrl}data/bangladesh-boundary.geojson`)
       .then((res) => (res.ok ? res.json() : null))
       .then((data: FeatureCollection | null) => {
         if (active && data) setBoundaryData(data);
