@@ -1,0 +1,187 @@
+[
+  {
+    "id": "dhaka",
+    "slug": "dhaka",
+    "name": { "en": "Dhaka", "bn": "ঢাকা", "hi": "ढाका" },
+    "color": "#16845B",
+    "districtCount": 13,
+    "coordinates": { "lat": 23.8103, "lng": 90.4125 },
+    "coverImage": "https://images.unsplash.com/photo-1623676681048-845f5077313d?auto=format&fit=crop&w=1400&q=80",
+    "imageAttribution": "Unsplash Open License",
+    "shortDescription": {
+      "en": "The vibrant capital region blending Mughal heritage, historic river ports, and ancient Bengal capitals.",
+      "bn": "মুঘল ঐতিহ্য, ঐতিহাসিক নদীবন্দর এবং প্রাচীন বাংলার রাজধানী নিয়ে গঠিত প্রাণবন্ত কেন্দ্রীয় বিভাগ।",
+      "hi": "मुगल विरासत, ऐतिहासिक नदी बंदरगाहों और प्राचीन बंगाल की राजधानी वाला जीवंत केंद्रीय मंडल।"
+    },
+    "longDescription": {
+      "en": "Dhaka Division sits at the geographic and cultural heart of Bangladesh. Beyond the bustling metropolis of Dhaka, the division encompasses historic Sonargaon, Panam City, the Padma wetlands, Bhawal forests, and artisan weaving towns across 13 districts.",
+      "bn": "ঢাকা বিভাগ বাংলাদেশের ভৌগোলিক ও সাংস্কৃতিক কেন্দ্রবিন্দু। প্রাণবন্ত ঢাকা মহানগরীর পাশাপাশি এই বিভাগের ১৩টি জেলায় রয়েছে ঐতিহাসিক সোনারগাঁও, পানাম নগর, ভাওয়াল বন এবং ঐতিহ্যবাহী তাঁতশিল্প।",
+      "hi": "ढाका मंडल बांग्लादेश के भौगोलिक और सांस्कृतिक केंद्र में स्थित है। इसमें ऐतिहासिक सोनारगांव, पनाम सिटी और 13 जिले शामिल हैं।"
+    },
+    "highlights": ["Lalbagh Fort", "Ahsan Manzil", "National Parliament", "Sonargaon & Panam City"],
+    "famousFoods": ["Old Dhaka Kacchi Biryani", "Bakarkhani", "Morog Polao", "Tangail Chomchom"],
+    "bestSeason": "November to February"
+  },
+  {
+    "id": "chattogram",
+    "slug": "chattogram",
+    "name": { "en": "Chattogram", "bn": "চট্টগ্রাম", "hi": "चट्टोग्राम" },
+    "color": "#1D6FA5",
+    "districtCount": 11,
+    "coordinates": { "lat": 22.3569, "lng": 91.7832 },
+    "coverImage": "https://images.unsplash.com/photo-1589308078059-be1415eab4c3?auto=format&fit=crop&w=1400&q=80",
+    "imageAttribution": "Unsplash Open License",
+    "shortDescription": {
+      "en": "Home to the world's longest natural sea beach, misty hill tracts, coral islands, and Kaptai Lake.",
+      "bn": "বিশ্বের দীর্ঘতম প্রাকৃতিক সমুদ্র সৈকত, মেঘের পাহাড়, প্রবাল দ্বীপ এবং কাপ্তাই লেকের বিভাগ।",
+      "hi": "दुनिया के सबसे लंबे प्राकृतिक समुद्र तट, पहाड़ियों, प्रवाल द्वीप और कप्तई झील का घर।"
+    },
+    "longDescription": {
+      "en": "Chattogram Division offers Bangladesh's most dramatic geographic contrast—from the sweeping golden shoreline of Cox's Bazar and St. Martin's Island to the misty peaks of Bandarban, Rangamati, and Khagrachhari.",
+      "bn": "চট্টগ্রাম বিভাগে রয়েছে বাংলাদেশের সবচেয়ে বৈচিত্র্যময় প্রকৃতি—কক্সবাজার সমুদ্র সৈকত ও সেন্ট মার্টিন দ্বীপ থেকে বান্দরবান, রাঙ্গামাটি ও খাগড়াছড়ির সবুজ পাহাড়।",
+      "hi": "चट्टोग्राम मंडल कॉक्स बाजार के समुद्र तटों से लेकर बंदरबन और रंगामती की पहाड़ियों तक अद्वितीय विविधता प्रदान करता है।"
+    },
+    "highlights": ["Cox's Bazar Sea Beach", "Sajek Valley", "Nilgiri Hills", "Kaptai Lake"],
+    "famousFoods": ["Mezbani Beef", "Kala Bhuna", "Dry Fish Bhorta (Shutki)", "Bamboo Chicken"],
+    "bestSeason": "October to March"
+  },
+  {
+    "id": "sylhet",
+    "slug": "sylhet",
+    "name": { "en": "Sylhet", "bn": "সিলেট", "hi": "सिलहट" },
+    "color": "#2E8B57",
+    "districtCount": 4,
+    "coordinates": { "lat": 24.8949, "lng": 91.8687 },
+    "coverImage": "https://images.unsplash.com/photo-1596401057633-54a8fe8ef647?auto=format&fit=crop&w=1400&q=80",
+    "imageAttribution": "Unsplash Open License",
+    "shortDescription": {
+      "en": "Emerald tea gardens, freshwater swamp forests, crystal rivers, waterfalls, and vast haor wetlands.",
+      "bn": "সবুজ চা-বাগান, মিঠাপানির জলাবন, স্বচ্ছ নদী, ঝর্ণা এবং বিশাল হাওরের সৌন্দর্যে ঘেরা বিভাগ।",
+      "hi": "हरे चाय बागान, मीठे पानी के दलदली जंगल, क्रिस्टल नदियां, झरने और विशाल हाओर आर्द्रभूमि।"
+    },
+    "longDescription": {
+      "en": "Nestled in northeastern Bangladesh along the Meghalaya foothills, Sylhet Division is famed for rolling tea estates in Sreemangal, the submerged forest of Ratargul, stone-lined rivers of Jaflong and Bichanakandi, and the vast Tanguar Haor.",
+      "bn": "উত্তর-পূর্ব বাংলাদেশে অবস্থিত সিলেট বিভাগ শ্রীমঙ্গলের চা-বাগান, রাতারগুল জলাবন, জাফলং ও বিছানাকান্দির পাথুরে নদী এবং টাঙ্গুয়ার হাওরের জন্য বিখ্যাত।",
+      "hi": "उत्तर-पूर्वी बांग्लादेश में स्थित सिलहट मंडल श्रीमंगल के चाय बागानों, रातारगुल वन और टांगुआर हाओर के लिए प्रसिद्ध है।"
+    },
+    "highlights": ["Ratargul Swamp Forest", "Jaflong", "Sreemangal Tea Gardens", "Tanguar Haor"],
+    "famousFoods": ["Seven Layer Tea", "Shatkora Beef", "Akhni Polao", "Haor Fresh Fish"],
+    "bestSeason": "June–September (Water & Haor) / November–February (Tea Gardens)"
+  },
+  {
+    "id": "khulna",
+    "slug": "khulna",
+    "name": { "en": "Khulna", "bn": "খুলনা", "hi": "खुलना" },
+    "color": "#0F766E",
+    "districtCount": 10,
+    "coordinates": { "lat": 22.8456, "lng": 89.5403 },
+    "coverImage": "https://images.unsplash.com/photo-1544735716-392fe2489ffa?auto=format&fit=crop&w=1400&q=80",
+    "imageAttribution": "Unsplash Open License",
+    "shortDescription": {
+      "en": "Gateway to the UNESCO Sundarbans mangrove forest and the historic Mosque City of Bagerhat.",
+      "bn": "ইউনেস্কো বিশ্ব ঐতিহ্য সুন্দরবন ম্যানগ্রোভ বন এবং বাগেরহাটের ঐতিহাসিক ষাটগম্বুজ মসজিদের প্রবেশদ্বার।",
+      "hi": "यूनेस्को सुंदरबन मैंग्रोव वन और बागेरहाट के ऐतिहासिक मस्जिद शहर का प्रवेश द्वार।"
+    },
+    "longDescription": {
+      "en": "Khulna Division in southwestern Bangladesh is home to the world's largest mangrove forest, the Sundarbans, alongside 15th-century Sultanate architecture in Bagerhat, Lalon Shah's shrine in Kushtia, and tranquil delta rivers.",
+      "bn": "দক্ষিণ-পশ্চিমাঞ্চলের খুলনা বিভাগে রয়েছে বিশ্বের বৃহত্তম ম্যানগ্রোভ বন সুন্দরবন, বাগেরহাটের ঐতিহাসিক সুলতানি স্থাপত্য এবং কুষ্টিয়ায় লালন শাহের আখড়া।",
+      "hi": "खुलना मंडल दुनिया के सबसे बड़े मैंग्रोव वन सुंदरबन और 15वीं शताब्दी की वास्तुकला के लिए जाना जाता है।"
+    },
+    "highlights": ["The Sundarbans", "Sixty Dome Mosque", "Karamjal Eco-Park", "Lalon Akhra"],
+    "famousFoods": ["Chui Jhal Beef", "Sundarbans Honey", "Bagda Chingri (Tiger Prawns)", "Narkel Pitha"],
+    "bestSeason": "November to February"
+  },
+  {
+    "id": "rajshahi",
+    "slug": "rajshahi",
+    "name": { "en": "Rajshahi", "bn": "রাজশাহী", "hi": "राजशाही" },
+    "color": "#D97706",
+    "districtCount": 8,
+    "coordinates": { "lat": 24.3745, "lng": 88.6042 },
+    "coverImage": "https://images.unsplash.com/photo-1582510003544-4d00b7f74220?auto=format&fit=crop&w=1400&q=80",
+    "imageAttribution": "Unsplash Open License",
+    "shortDescription": {
+      "en": "Ancient terracotta temples, Buddhist monasteries, silk weaving heritage, and Padma riverbanks.",
+      "bn": "প্রাচীন টেরাকোটা মন্দির, বৌদ্ধ বিহার, রেশম ঐতিহ্য, আমের বাগান এবং পদ্মার তীর।",
+      "hi": "प्राचीन टेराकोटा मंदिर, बौद्ध विहार, रेशम विरासत और पद्मा नदी के तट।"
+    },
+    "longDescription": {
+      "en": "Known as Silk City and the archaeological heartland of ancient Pundravardhana, Rajshahi Division features UNESCO-listed Somapura Mahavihara in Paharpur, Mahasthangarh, Puthia Temple Complex, and Varendra Research Museum.",
+      "bn": "প্রাচীন পুণ্ড্রবর্ধনের প্রত্নতাত্ত্বিক ভূমি রাজশাহী বিভাগে রয়েছে পাহাড়পুর বৌদ্ধ বিহার, মহাস্থানগড়, পুঠিয়া রাজবাড়ি ও বরেন্দ্র গবেষণা জাদুঘর।",
+      "hi": "राजशाही मंडल में पहाड़पुर बौद्ध विहार, महास्थानगढ़, पुठिया मंदिर परिसर और वरेंद्र संग्रहालय स्थित हैं।"
+    },
+    "highlights": ["Puthia Temple Complex", "Varendra Museum", "Somapura Mahavihara", "Padma Riverfront"],
+    "famousFoods": ["Rajshahi Mangoes", "Bogura Doi (Yogurt)", "Kalai Ruti", "Natore Kachagolla"],
+    "bestSeason": "November to February (Heritage) / May–July (Mango Season)"
+  },
+  {
+    "id": "barishal",
+    "slug": "barishal",
+    "name": { "en": "Barishal", "bn": "বরিশাল", "hi": "बारीसाल" },
+    "color": "#0284C7",
+    "districtCount": 6,
+    "coordinates": { "lat": 22.701, "lng": 90.3535 },
+    "coverImage": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1400&q=80",
+    "imageAttribution": "Unsplash Open License",
+    "shortDescription": {
+      "en": "Land of rivers, floating guava markets, overnight paddle-steamer journeys, and Kuakata Beach.",
+      "bn": "নদীমাতৃক প্রকৃতি, ভাসমান পেয়ারা বাজার, লঞ্চ ভ্রমণ এবং সূর্যোদয়-সূর্যাস্তের কুয়াকাটা সৈকত।",
+      "hi": "नदियों, तैरते अमरूद बाजारों और सूर्योदय-सूर्यास्त वाले कुआकाटा समुद्र तट की भूमि।"
+    },
+    "longDescription": {
+      "en": "Criss-crossed by tranquil canals and wide estuarine rivers, Barishal Division is famous for its vibrant floating guava and rice markets in Swarupkathi, the historic Durga Sagar Dighi, and Kuakata—where both sunrise and sunset unfold over the sea.",
+      "bn": "খাল ও নদীর জালিকায় ঘেরা বরিশাল বিভাগ স্বরূপকাঠির ভাসমান পেয়ারা বাজার, দুর্গাসাগর দিঘি এবং সূর্যোদয় ও সূর্যাস্ত দেখার কুয়াকাটা সমুদ্র সৈকতের জন্য অনন্য।",
+      "hi": "बारीसाल मंडल अपने तैरते बाजारों, दुर्गा सागर झील और कुआकाटा समुद्र तट के लिए प्रसिद्ध है।"
+    },
+    "highlights": ["Kuakata Sea Beach", "Barishal Floating Markets", "Durga Sagar", "Guthia Mosque"],
+    "famousFoods": ["Barishal Ilish (Hilsa)", "Amra & Guava", "Maldah / Patishapta Pitha", "Narikel Naru"],
+    "bestSeason": "July–September (Floating Markets) / November–February (Kuakata)"
+  },
+  {
+    "id": "rangpur",
+    "slug": "rangpur",
+    "name": { "en": "Rangpur", "bn": "রংপুর", "hi": "रंगपुर" },
+    "color": "#7C3AED",
+    "districtCount": 8,
+    "coordinates": { "lat": 25.7439, "lng": 89.2752 },
+    "coverImage": "https://images.unsplash.com/photo-1564507592333-c60657eea523?auto=format&fit=crop&w=1400&q=80",
+    "imageAttribution": "Unsplash Open License",
+    "shortDescription": {
+      "en": "Exquisite terracotta temples, royal zamindar palaces, plain-land tea gardens, and Himalayan views.",
+      "bn": "অনন্য টেরাকোটা মন্দির, জমিদার প্রাসাদ, সমতলের চা-বাগান এবং হিমালয়ের দৃশ্য।",
+      "hi": "उत्कृष्ट टेराकोटा मंदिर, शाही महल, मैदानी चाय बागान और हिमालय के दृश्य।"
+    },
+    "longDescription": {
+      "en": "Located in northernmost Bangladesh, Rangpur Division offers the intricate 18th-century Kantajew Temple in Dinajpur, Tajhat Palace, the Teesta river plains, and clear autumn views of Kanchenjunga from Tetulia in Panchagarh.",
+      "bn": "উত্তরবঙ্গের রংপুর বিভাগে রয়েছে দিনাজপুরের কান্তজিউ মন্দির, তাজহাট জমিদার বাড়ি, তিস্তা ব্যারেজ এবং পঞ্চগড়ের তেঁতুলিয়া থেকে কাঞ্চনজঙ্ঘা দেখার সুযোগ।",
+      "hi": "उत्तरी बांग्लादेश में स्थित रंगपुर मंडल में कांताजी मंदिर, ताजहाट पैलेस और तेतुलिया से कंचनजंगा के दृश्य देखने को मिलते हैं।"
+    },
+    "highlights": ["Kantajew Temple", "Tajhat Palace", "Teesta Barrage", "Tetulia Tea Gardens"],
+    "famousFoods": ["Dinajpur Kataribhog Rice", "Shatranji Heritage", "Bhapa Pitha", "Haribhanga Mango"],
+    "bestSeason": "October to February"
+  },
+  {
+    "id": "mymensingh",
+    "slug": "mymensingh",
+    "name": { "en": "Mymensingh", "bn": "ময়মনসিংহ", "hi": "मैमनसिंह" },
+    "color": "#059669",
+    "districtCount": 4,
+    "coordinates": { "lat": 24.7471, "lng": 90.4203 },
+    "coverImage": "https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=1400&q=80",
+    "imageAttribution": "Unsplash Open License",
+    "shortDescription": {
+      "en": "Brahmaputra riverbanks, neoclassical zamindar palaces, Garo Hills foothills, and folk heritage.",
+      "bn": "ব্রহ্মপুত্র নদ, ঐতিহাসিক জমিদার প্রাসাদ, গারো পাহাড়ের পাদদেশ এবং লোকসংস্কৃতির পীঠস্থান।",
+      "hi": "ब्रह्मपुत्र नदी के तट, शाही महल, गारो पहाड़ियों की तलहटी और लोक विरासत।"
+    },
+    "longDescription": {
+      "en": "Stretching along the Old Brahmaputra River toward the Garo Hills border, Mymensingh Division is rich in literary folklore, colonial-era palaces like Shashi Lodge and Muktagacha Zamindar Bari, and the ceramic hills of Birisiri.",
+      "bn": "পুরাতন ব্রহ্মপুত্র নদ ও গারো পাহাড়ের পাদদেশে বিস্তৃত ময়মনসিংহ বিভাগ শশীলজ, মুক্তাগাছা জমিদার বাড়ি, বিরিশিরির চীনামাটির পাহাড় এবং ময়মনসিংহ গীতিকার জন্য পরিচিত।",
+      "hi": "मैमनसिंह मंडल शशि लॉज, मुक्तगाछा जमींदार बाड़ी और बिरिशिरी की पहाड़ियों के लिए प्रसिद्ध है।"
+    },
+    "highlights": ["Shashi Lodge", "Muktagacha Zamindar Bari", "Birisiri Ceramic Hills", "Zainul Abedin Museum"],
+    "famousFoods": ["Muktagacha Monda", "Brahmaputra Small Fish", "Chepa Shutki", "Pitha Platter"],
+    "bestSeason": "October to March"
+  }
+]
+

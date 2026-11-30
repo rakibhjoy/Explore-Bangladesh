@@ -1,0 +1,86 @@
+@import 'leaflet/dist/leaflet.css';
+@import 'maplibre-gl/dist/maplibre-gl.css';
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-color: #F7F8F5;
+    color: #202820;
+    overflow-x: hidden;
+  }
+
+  :focus-visible {
+    outline: 2px solid #16845B;
+    outline-offset: 2px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* Custom Leaflet Styling */
+.leaflet-container {
+  font-family: inherit;
+  z-index: 10;
+  background: #e8efe9;
+}
+
+.leaflet-tooltip.bd-district-tooltip {
+  background: rgba(18, 59, 42, 0.95);
+  color: #ffffff;
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  border-radius: 10px;
+  padding: 6px 10px;
+  font-size: 12px;
+  font-weight: 600;
+  box-shadow: 0 10px 24px -6px rgba(0, 0, 0, 0.25);
+}
+
+.leaflet-tooltip-top.bd-district-tooltip::before {
+  border-top-color: rgba(18, 59, 42, 0.95);
+}
+
+/* Scrollbar refinement */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #eff2ee;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #b6c8be;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #16845B;
+}
+
+/* Printable itinerary */
+@media print {
+  .no-print {
+    display: none !important;
+  }
+  body {
+    background: white;
+  }
+}
+

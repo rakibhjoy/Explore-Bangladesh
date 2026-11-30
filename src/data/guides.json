@@ -1,0 +1,81 @@
+[
+  {
+    "id": "guide-7-day-bangladesh",
+    "slug": "7-day-classic-bangladesh-itinerary",
+    "title": {
+      "en": "The Ultimate 7-Day Bangladesh Itinerary: Heritage, Tea & Coast",
+      "bn": "৭ দিনের সম্পূর্ণ বাংলাদেশ ভ্রমণ গাইড: ঐতিহ্য, চা-বাগান ও সমুদ্র",
+      "hi": "7 दिनों का संपूर्ण बांग्लादेश यात्रा गाइड"
+    },
+    "excerpt": {
+      "en": "Combine Old Dhaka's Mughal heritage, Sreemangal's emerald tea gardens, and the golden sands of Cox's Bazar in one seamless week.",
+      "bn": "পুরান ঢাকার ঐতিহ্য, শ্রীমঙ্গলের চা-বাগান এবং কক্সবাজার সমুদ্র সৈকত নিয়ে সাজানো ৭ দিনের আদর্শ ভ্রমণ পরিকল্পনা।",
+      "hi": "पुरानी ढाका, श्रीमंगल के चाय बागान और कॉक्स बाजार की 7-दिवसीय यात्रा योजना।"
+    },
+    "content": [
+      "Day 1–2 (Dhaka & Sonargaon): Explore Lalbagh Fort, Ahsan Manzil, and take a half-day excursion to Panam City in Sonargaon. Sample Old Dhaka Kacchi Biryani and Bakarkhani.",
+      "Day 3–4 (Sreemangal & Sylhet): Take a morning train to Sreemangal. Walk through emerald tea estates, look for Hoolock gibbons in Lawachara National Park, and enjoy Seven Layer Tea.",
+      "Day 5–7 (Cox's Bazar & Marine Drive): Fly or travel south to Cox's Bazar. Spend sunsets at Kolatoli, drive down the 80 km Marine Drive to Himchari and Inani Beach, and explore local Rakhine crafts before returning to Dhaka."
+    ],
+    "category": "Itineraries",
+    "readTime": "6 min read",
+    "author": "Explore Bangladesh Editorial",
+    "publishedDate": "2026-02-15",
+    "coverImage": "https://images.unsplash.com/photo-1596401057633-54a8fe8ef647?auto=format&fit=crop&w=1200&q=80",
+    "imageAttribution": "Unsplash Open License",
+    "relatedDistrictIds": ["dhaka", "moulvibazar", "coxs-bazar"]
+  },
+  {
+    "id": "guide-monsoon-magic",
+    "slug": "monsoon-travel-guide-sylhet-haor-barishal",
+    "title": {
+      "en": "Monsoon Magic: Exploring Tanguar Haor, Ratargul & Floating Markets",
+      "bn": "বর্ষায় বাংলাদেশ: টাঙ্গুয়ার হাওর, রাতারগুল ও ভাসমান পেয়ারা বাজার",
+      "hi": "मानसून में बांग्लादेश: टांगुआर हाओर और तैरते बाजार"
+    },
+    "excerpt": {
+      "en": "Why July to September is the most photogenic season for Bangladesh's wetlands, waterfalls, and backwater canals.",
+      "bn": "কেন জুলাই থেকে সেপ্টেম্বর বাংলাদেশের হাওর, জলাবন ও ঝর্ণা দেখার সেরা সময়।",
+      "hi": "जुलाई से सितंबर तक बांग्लादेश के झरनों और हाओर की यात्रा क्यों करें।"
+    },
+    "content": [
+      "Unlike many destinations where monsoon slows travel, Bangladesh's rivers and wetlands come alive between July and September.",
+      "In Sylhet Division, Ratargul Swamp Forest fills with crystal rainwater, allowing silent wooden boats to glide beneath submerged canopies, while Tanguar Haor turns into a shimmering inland sea.",
+      "In Barishal Division, Bhimruli and Atghar Kuriana host bustling floating guava markets every morning. Pack quick-dry clothing, waterproof phone pouches, and always wear life jackets on boats."
+    ],
+    "category": "Seasonal Guide",
+    "readTime": "5 min read",
+    "author": "Explore Bangladesh Editorial",
+    "publishedDate": "2026-02-20",
+    "coverImage": "https://images.unsplash.com/photo-1448375240586-882707db888b?auto=format&fit=crop&w=1200&q=80",
+    "imageAttribution": "Unsplash Open License",
+    "relatedDistrictIds": ["sylhet", "sunamganj", "jhalokati"]
+  },
+  {
+    "id": "guide-hill-tracts-safety",
+    "slug": "chittagong-hill-tracts-responsible-travel",
+    "title": {
+      "en": "Chittagong Hill Tracts Guide: Sajek, Bandarban & Responsible Trekking",
+      "bn": "পার্বত্য চট্টগ্রাম ভ্রমণ গাইড: সাজেক, বান্দরবান ও নিরাপদ ট্রেকিং",
+      "hi": "चट्टोग्राम पहाड़ी क्षेत्र: साजेक और बंदरबन गाइड"
+    },
+    "excerpt": {
+      "en": "Everything you need to know about hill convoys, local guides, indigenous cultural etiquette, and packing for mountain ridges.",
+      "bn": "পাহাড়ি কনভয়, স্থানীয় গাইড, আদিবাসী সংস্কৃতির প্রতি সম্মান এবং ট্রেকিং প্রস্তুতির পূর্ণাঙ্গ নির্দেশিকা।",
+      "hi": "पहाड़ी यात्रा, स्थानीय गाइड और सुरक्षित ट्रेकिंग के लिए आवश्यक जानकारी।"
+    },
+    "content": [
+      "The Chittagong Hill Tracts (Bandarban, Rangamati, and Khagrachhari) are home to Bangladesh's highest peaks and rich indigenous communities.",
+      "Always carry original photo ID (NID for citizens, passport + required travel permits for international travelers) for routine checkpoints. For Sajek Valley, vehicles depart Khagrachhari in escorted morning and afternoon convoys.",
+      "Practice responsible tourism: ask permission before photographing local residents, avoid leaving plastic waste on trails, and support community-run homestays and registered local guides."
+    ],
+    "category": "Safety & Culture",
+    "readTime": "5 min read",
+    "author": "Explore Bangladesh Editorial",
+    "publishedDate": "2026-02-25",
+    "coverImage": "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=1200&q=80",
+    "imageAttribution": "Unsplash Open License",
+    "relatedDistrictIds": ["bandarban", "rangamati", "khagrachhari"]
+  }
+]
+

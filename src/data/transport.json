@@ -1,0 +1,63 @@
+[
+  {
+    "id": "tr-coxs",
+    "from": "Dhaka",
+    "toDistrictId": "coxs-bazar",
+    "modes": ["Air", "Train", "Bus"],
+    "routeSummary": "Dhaka → Chattogram → Cox's Bazar (Direct Flight, Cox's Bazar Express Train, or AC Bus)",
+    "estimatedDuration": "1 hr (Air) / 9 hrs (Train) / 9–10 hrs (Bus)",
+    "estimatedCostBdt": "1,100 – 6,500 BDT (Est.)",
+    "tips": "Book intercity train tickets online 10 days ahead on Bangladesh Railway e-ticketing."
+  },
+  {
+    "id": "tr-sylhet",
+    "from": "Dhaka",
+    "toDistrictId": "sylhet",
+    "modes": ["Air", "Train", "Bus"],
+    "routeSummary": "Dhaka → Sreemangal → Sylhet (Parabat / Upaban / Kalni Express or Highway Bus)",
+    "estimatedDuration": "45 min (Air) / 6–7 hrs (Train/Bus)",
+    "estimatedCostBdt": "700 – 5,000 BDT (Est.)",
+    "tips": "Morning trains offer scenic views through tea gardens near Sreemangal."
+  },
+  {
+    "id": "tr-khulna",
+    "from": "Dhaka",
+    "toDistrictId": "khulna",
+    "modes": ["Bus", "Train"],
+    "routeSummary": "Dhaka → Padma Bridge → Khulna / Bagerhat",
+    "estimatedDuration": "4.5–5.5 hrs via Padma Bridge",
+    "estimatedCostBdt": "650 – 1,500 BDT (Est.)",
+    "tips": "Padma Bridge dramatically reduced travel time to Khulna, Bagerhat, and Mongla."
+  },
+  {
+    "id": "tr-barishal",
+    "from": "Dhaka",
+    "toDistrictId": "barishal",
+    "modes": ["Launch", "Bus", "Air"],
+    "routeSummary": "Sadarghat Overnight Launch to Barishal OR Bus via Padma Bridge",
+    "estimatedDuration": "3.5–4 hrs (Bus) / 8 hrs (Overnight Launch)",
+    "estimatedCostBdt": "500 – 3,500 BDT (Est.)",
+    "tips": "An overnight cabin launch from Sadarghat is a classic Bangladeshi river experience."
+  },
+  {
+    "id": "tr-bandarban",
+    "from": "Dhaka",
+    "toDistrictId": "bandarban",
+    "modes": ["Bus", "Private Car"],
+    "routeSummary": "Dhaka → Chattogram (Keranihat) → Bandarban",
+    "estimatedDuration": "8–9 hrs overnight bus",
+    "estimatedCostBdt": "900 – 2,000 BDT (Est.)",
+    "tips": "Hire a local 4x4 Chander Gari in Bandarban for Nilgiri and Thanchi."
+  },
+  {
+    "id": "tr-rajshahi",
+    "from": "Dhaka",
+    "toDistrictId": "rajshahi",
+    "modes": ["Train", "Air", "Bus"],
+    "routeSummary": "Dhaka → Jamuna Bridge → Rajshahi (Banalata / Silkcity / Padma Express)",
+    "estimatedDuration": "45 min (Air) / 4.5–5.5 hrs (Train)",
+    "estimatedCostBdt": "500 – 4,500 BDT (Est.)",
+    "tips": "Non-stop Banalata Express is one of the fastest and cleanest rail journeys in Bangladesh."
+  }
+]
+

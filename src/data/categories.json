@@ -1,0 +1,173 @@
+[
+  {
+    "id": "beaches",
+    "slug": "beaches",
+    "icon": "Waves",
+    "name": { "en": "Beaches", "bn": "সমুদ্র সৈকত", "hi": "समुद्र तट" },
+    "description": { "en": "Golden coastlines along the Bay of Bengal from Cox's Bazar to Kuakata.", "bn": "কক্সবাজার থেকে কুয়াকাটা পর্যন্ত বঙ্গোপসাগরের সোনালী বেলাভূমি।", "hi": "कॉक्स बाजार से कुआकाटा तक बंगाल की खाड़ी के सुनहरे तट।" },
+    "coverImage": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=900&q=80",
+    "recommendedSeason": "November to March",
+    "difficulty": "Easy"
+  },
+  {
+    "id": "mountains",
+    "slug": "mountains",
+    "icon": "Mountain",
+    "name": { "en": "Mountains & Hills", "bn": "পাহাড় ও পর্বত", "hi": "पहाड़ और पर्वत" },
+    "description": { "en": "Misty ridges and cloud-kissed valleys across Bandarban, Rangamati, and Sitakunda.", "bn": "বান্দরবান, রাঙ্গামাটি ও সীতাকুণ্ডের মেঘে ঢাকা পাহাড় ও উপত্যকা।", "hi": "बंदरबन, रंगामती और सीताकुंडा की धुंध भरी पहाड़ियां।" },
+    "coverImage": "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=900&q=80",
+    "recommendedSeason": "October to February",
+    "difficulty": "Moderate"
+  },
+  {
+    "id": "waterfalls",
+    "slug": "waterfalls",
+    "icon": "Droplets",
+    "name": { "en": "Waterfalls", "bn": "ঝর্ণা", "hi": "झरने" },
+    "description": { "en": "Cascading hill waterfalls at their peak during the lush monsoon months.", "bn": "বর্ষায় প্রাণবন্ত হয়ে ওঠা পাহাড়ি ঝর্ণা ও জলপ্রপাত।", "hi": "मानसून के दौरान अपने चरम पर रहने वाले पहाड़ी झरने।" },
+    "coverImage": "https://images.unsplash.com/photo-1432405972618-c60b0225b8f9?auto=format&fit=crop&w=900&q=80",
+    "recommendedSeason": "June to October",
+    "difficulty": "Challenging"
+  },
+  {
+    "id": "forests",
+    "slug": "forests",
+    "icon": "Trees",
+    "name": { "en": "Forests", "bn": "বন ও অরণ্য", "hi": "जंगल और वन" },
+    "description": { "en": "Mangrove ecosystems of the Sundarbans and freshwater swamp forests of Ratargul.", "bn": "সুন্দরবনের ম্যানগ্রোভ অরণ্য এবং রাতারগুলের মিঠাপানির জলাবন।", "hi": "सुंदरबन के मैंग्रोव वन और रातारगुल के दलदली जंगल।" },
+    "coverImage": "https://images.unsplash.com/photo-1448375240586-882707db888b?auto=format&fit=crop&w=900&q=80",
+    "recommendedSeason": "July–Oct (Swamp) / Nov–Feb (Sundarbans)",
+    "difficulty": "Moderate"
+  },
+  {
+    "id": "tea-gardens",
+    "slug": "tea-gardens",
+    "icon": "Leaf",
+    "name": { "en": "Tea Gardens", "bn": "চা বাগান", "hi": "चाय बागान" },
+    "description": { "en": "Rolling emerald tea terraces across Sreemangal, Sylhet, and Panchagarh.", "bn": "শ্রীমঙ্গল, সিলেট এবং পঞ্চগড়ের বিস্তীর্ণ সবুজ চা-বাগান।", "hi": "श्रीमंगल, सिलहट और पंचगढ़ के हरे-भरे चाय बागान।" },
+    "coverImage": "https://images.unsplash.com/photo-1596401057633-54a8fe8ef647?auto=format&fit=crop&w=900&q=80",
+    "recommendedSeason": "October to March",
+    "difficulty": "Easy"
+  },
+  {
+    "id": "rivers",
+    "slug": "rivers",
+    "icon": "Navigation",
+    "name": { "en": "Rivers & Haors", "bn": "নদী ও হাওর", "hi": "नदियां और हाओर" },
+    "description": { "en": "Mighty riverfronts, emerald hill streams, and floating wetland journeys.", "bn": "প্রমত্তা নদী, স্বচ্ছ পাহাড়ি জলধারা এবং হাওর ভ্রমণ।", "hi": "विशाल नदियां, पहाड़ी जलधाराएं और हाओर यात्रा।" },
+    "coverImage": "https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=900&q=80",
+    "recommendedSeason": "July to October",
+    "difficulty": "Easy"
+  },
+  {
+    "id": "islands",
+    "slug": "islands",
+    "icon": "Compass",
+    "name": { "en": "Islands", "bn": "দ্বীপ", "hi": "द्वीप" },
+    "description": { "en": "Coral reefs, tranquil coastal islands, and estuarine sandbars.", "bn": "প্রবাল দ্বীপ, শান্ত উপকূলীয় দ্বীপ ও চরাঞ্চল।", "hi": "प्रवाल भित्तियां और शांत तटीय द्वीप।" },
+    "coverImage": "https://images.unsplash.com/photo-1559128010-7c1ad6e1b6a5?auto=format&fit=crop&w=900&q=80",
+    "recommendedSeason": "November to February",
+    "difficulty": "Moderate"
+  },
+  {
+    "id": "historical",
+    "slug": "historical",
+    "icon": "Landmark",
+    "name": { "en": "Historical Places", "bn": "ঐতিহাসিক স্থান", "hi": "ऐतिहासिक स्थल" },
+    "description": { "en": "Mughal forts, riverfront palaces, colonial zamindar mansions, and heritage towns.", "bn": "মুঘল দুর্গ, রাজপ্রাসাদ, জমিদার বাড়ি এবং ঐতিহাসিক নগরী।", "hi": "मुगल किले, महल और ऐतिहासिक शहर।" },
+    "coverImage": "https://images.unsplash.com/photo-1564507592333-c60657eea523?auto=format&fit=crop&w=900&q=80",
+    "recommendedSeason": "Year-round (Best Oct–Mar)",
+    "difficulty": "Easy"
+  },
+  {
+    "id": "archaeological",
+    "slug": "archaeological",
+    "icon": "Columns",
+    "name": { "en": "Archaeological Sites", "bn": "প্রত্নতাত্ত্বিক নিদর্শন", "hi": "पुरातत्व स्थल" },
+    "description": { "en": "Centuries-old Buddhist viharas, terracotta temples, and ancient cities.", "bn": "শতাব্দী প্রাচীন বৌদ্ধ বিহার, টেরাকোটা মন্দির ও প্রাচীন নগর।", "hi": "सदियों पुराने बौद्ध विहार और प्राचीन शहर।" },
+    "coverImage": "https://images.unsplash.com/photo-1582510003544-4d00b7f74220?auto=format&fit=crop&w=900&q=80",
+    "recommendedSeason": "November to February",
+    "difficulty": "Easy"
+  },
+  {
+    "id": "religious",
+    "slug": "religious",
+    "icon": "Sparkles",
+    "name": { "en": "Religious Places", "bn": "ধর্মীয় স্থান", "hi": "धार्मिक स्थल" },
+    "description": { "en": "Historic mosques, terracotta Hindu temples, Buddhist pagodas, and Sufi shrines.", "bn": "ঐতিহাসিক মসজিদ, মন্দির, বৌদ্ধ বিহার ও মাজার।", "hi": "ऐतिहासिक मस्जिदें, मंदिर और बौद्ध विहार।" },
+    "coverImage": "https://images.unsplash.com/photo-1548013146-72479768bada?auto=format&fit=crop&w=900&q=80",
+    "recommendedSeason": "Year-round",
+    "difficulty": "Easy"
+  },
+  {
+    "id": "adventure",
+    "slug": "adventure",
+    "icon": "Tent",
+    "name": { "en": "Adventure", "bn": "অ্যাডভেঞ্চার", "hi": "एडवेंचर" },
+    "description": { "en": "Remote hill treks, kayaking, river expeditions, and wilderness trails.", "bn": "দুর্গম পাহাড়ি ট্রেকিং, কায়াকিং এবং অ্যাডভেঞ্চার ট্রেইল।", "hi": "पहाड़ी ट्रेकिंग, कयाकिंग और नदी अभियान।" },
+    "coverImage": "https://images.unsplash.com/photo-1551632811-561732d1e306?auto=format&fit=crop&w=900&q=80",
+    "recommendedSeason": "October to February",
+    "difficulty": "Challenging"
+  },
+  {
+    "id": "wildlife",
+    "slug": "wildlife",
+    "icon": "Binoculars",
+    "name": { "en": "Wildlife", "bn": "বন্যপ্রাণী", "hi": "वन्यजीव" },
+    "description": { "en": "Royal Bengal Tiger habitats, Hoolock gibbon rainforests, and migratory bird sanctuaries.", "bn": "রয়েল বেঙ্গল টাইগার, উল্লুক এবং পরিযায়ী পাখির অভয়ারণ্য।", "hi": "रॉयल बंगाल टाइगर और प्रवासी पक्षी अभयारण्य।" },
+    "coverImage": "https://images.unsplash.com/photo-1544735716-392fe2489ffa?auto=format&fit=crop&w=900&q=80",
+    "recommendedSeason": "November to February",
+    "difficulty": "Moderate"
+  },
+  {
+    "id": "lakes",
+    "slug": "lakes",
+    "icon": "Sun",
+    "name": { "en": "Lakes", "bn": "হ্রদ ও লেক", "hi": "झीलें" },
+    "description": { "en": "Scenic hill reservoirs, historic dighis, and serene lotus-filled lakes.", "bn": "পাহাড়ি হ্রদ, ঐতিহাসিক দিঘি ও শান্ত জলাশয়।", "hi": "पहाड़ी झीलें और शांत जलाशय।" },
+    "coverImage": "https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=900&q=80",
+    "recommendedSeason": "October to March",
+    "difficulty": "Easy"
+  },
+  {
+    "id": "food",
+    "slug": "food",
+    "icon": "UtensilsCrossed",
+    "name": { "en": "Local Food", "bn": "স্থানীয় খাবার", "hi": "स्थानीय भोजन" },
+    "description": { "en": "Regional delicacies from Old Dhaka biryani to Mezban, Bogura Doi, and Seven Layer Tea.", "bn": "পুরান ঢাকার বিরিয়ানি থেকে মেজবান, বগুড়ার দই ও সাতরঙা চা।", "hi": "पुरानी ढाका बिरयानी से लेकर मेजबान और बोगरा दही तक।" },
+    "coverImage": "https://images.unsplash.com/photo-1563379091339-03b21ab4a4f8?auto=format&fit=crop&w=900&q=80",
+    "recommendedSeason": "Year-round",
+    "difficulty": "Easy"
+  },
+  {
+    "id": "cultural",
+    "slug": "cultural",
+    "icon": "Palette",
+    "name": { "en": "Cultural Experiences", "bn": "সাংস্কৃতিক অভিজ্ঞতা", "hi": "सांस्कृतिक अनुभव" },
+    "description": { "en": "Indigenous hill cultures, Baul music, artisan weaving, and floating markets.", "bn": "আদিবাসী সংস্কৃতি, বাউল গান, তাঁতশিল্প এবং ভাসমান বাজার।", "hi": "लोक संगीत, हस्तशिल्प और पारंपरिक बाजार।" },
+    "coverImage": "https://images.unsplash.com/photo-1524492412937-b28074a5d7da?auto=format&fit=crop&w=900&q=80",
+    "recommendedSeason": "Year-round",
+    "difficulty": "Easy"
+  },
+  {
+    "id": "village",
+    "slug": "village",
+    "icon": "Home",
+    "name": { "en": "Village Tourism", "bn": "গ্রামীণ পর্যটন", "hi": "ग्रामीण पर्यटन" },
+    "description": { "en": "Slow travel through green paddy fields, mud-brick courtyards, and country boats.", "bn": "সবুজ ধানক্ষেত, গ্রামীণ মেঠোপথ ও নৌকা ভ্রমণের শান্ত অভিজ্ঞতা।", "hi": "हरे धान के खेतों और ग्रामीण जीवन का शांत अनुभव।" },
+    "coverImage": "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=900&q=80",
+    "recommendedSeason": "November to February",
+    "difficulty": "Easy"
+  },
+  {
+    "id": "photography",
+    "slug": "photography",
+    "icon": "Camera",
+    "name": { "en": "Photography Spots", "bn": "ফটোগ্রাফি স্পট", "hi": "फोटोग्राफी स्पॉट" },
+    "description": { "en": "Golden-hour panoramas, misty morning rivers, and architectural gems.", "bn": "সূর্যোদয়-সূর্যাস্ত, কুয়াশাচ্ছন্ন নদী এবং স্থাপত্য ফটোগ্রাফির সেরা স্থান।", "hi": "सूर्योदय, धुंध भरी नदियां और वास्तुकला फोटोग्राफी स्थल।" },
+    "coverImage": "https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=900&q=80",
+    "recommendedSeason": "October to March",
+    "difficulty": "Easy"
+  }
+]
+
