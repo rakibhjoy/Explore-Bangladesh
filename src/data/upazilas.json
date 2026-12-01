@@ -4,176 +4,604 @@
     "slug": "gowainghat",
     "districtId": "sylhet",
     "divisionId": "sylhet",
-    "name": { "en": "Gowainghat", "bn": "গোয়াইনঘাট", "hi": "गोवाईंघाट" },
-    "coordinates": { "lat": 25.1072, "lng": 92.0085 },
-    "coverImage": "https://images.unsplash.com/photo-1448375240586-882707db888b?auto=format&fit=crop&w=1200&q=80",
-    "imageAttribution": "Unsplash Open License",
+    "name": {
+      "en": "Gowainghat",
+      "bn": "গোয়াইনঘাট",
+      "hi": "गोवाईंघाट"
+    },
+    "coordinates": {
+      "lat": 25.1072,
+      "lng": 92.0085
+    },
+    "coverImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Beautiful_ratargul_01.jpg/1280px-Beautiful_ratargul_01.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageAttribution": "Wikimedia Commons — Beautiful_ratargul_01.jpg",
     "introduction": {
-      "en": "Gowainghat Upazila in northern Sylhet is Bangladesh's premier eco-tourism gateway, encompassing Ratargul Swamp Forest, Jaflong, and Bichanakandi along the Meghalaya foothills.",
-      "bn": "সিলেটের উত্তরে অবস্থিত গোয়াইনঘাট উপজেলা বাংলাদেশের অন্যতম প্রধান ইকো-ট্যুরিজম কেন্দ্র, যেখানে রাতারগুল জলাবন, জাফলং এবং বিছানাকান্দি অবস্থিত।",
+      "en": "Gowainghat (Bengali: গোয়াইনঘাট) is an upazila of Sylhet District in the Division of Sylhet, Bangladesh.",
+      "bn": "গোয়াইনঘাট বাংলাদেশের সিলেট জেলার অন্তর্গত একটি উপজেলা।",
       "hi": "उत्तरी सिलहट में गोवाईंघाट उपजिला रातारगुल वन, जाफलोंग और बिछानाकंदी का प्रवेश द्वार है।"
     },
     "natureAndScenery": "Submerged freshwater koroch forests, turquoise hill rivers, boulder-strewn riverbeds, and misty Meghalaya hills.",
-    "localMarkets": ["Jaflong Zero Point Market", "Hadarpar Bazar", "Gowainghat Bazar"],
-    "famousFood": ["Shatkora Beef", "Fresh River Fish Curry", "Khasi Betel Leaf"],
+    "localMarkets": [
+      "Jaflong Zero Point Market",
+      "Hadarpar Bazar",
+      "Gowainghat Bazar"
+    ],
+    "famousFood": [
+      "Shatkora Beef",
+      "Fresh River Fish Curry",
+      "Khasi Betel Leaf"
+    ],
     "transportInfo": "1.5–2 hours by CNG auto-rickshaw, Laguna, or private car from Sylhet city (Ambarkhana / Subhanighat).",
     "accommodationSummary": "Day-trip friendly from Sylhet city hotels; limited eco-cottages near Jaflong and Ratargul.",
-    "travelTips": ["Visit Ratargul early morning (7–9 AM) for calm water.", "Wear water-friendly sandals in Jaflong and Bichanakandi.", "Confirm boat fares with the local ghat syndicate before boarding."],
-    "verificationStatus": "verified"
+    "travelTips": [
+      "Visit Ratargul early morning (7–9 AM) for calm water.",
+      "Wear water-friendly sandals in Jaflong and Bichanakandi.",
+      "Confirm boat fares with the local ghat syndicate before boarding."
+    ],
+    "verificationStatus": "official_source"
   },
   {
     "id": "teknaf",
     "slug": "teknaf",
     "districtId": "coxs-bazar",
     "divisionId": "chattogram",
-    "name": { "en": "Teknaf", "bn": "টেকনাফ", "hi": "टेकनाफ" },
-    "coordinates": { "lat": 20.8629, "lng": 92.2981 },
-    "coverImage": "https://images.unsplash.com/photo-1559128010-7c1ad6e1b6a5?auto=format&fit=crop&w=1200&q=80",
-    "imageAttribution": "Unsplash Open License",
+    "name": {
+      "en": "Teknaf",
+      "bn": "টেকনাফ",
+      "hi": "टेकनाफ"
+    },
+    "coordinates": {
+      "lat": 20.8629,
+      "lng": 92.2981
+    },
+    "coverImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Sunset_at_Saint_Martin.jpg/1280px-Sunset_at_Saint_Martin.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageAttribution": "Wikimedia Commons — Sunset_at_Saint_Martin.jpg",
     "introduction": {
-      "en": "Located at the southernmost tip of mainland Bangladesh, Teknaf is famed for the scenic Marine Drive, Naf River, Teknaf Wildlife Sanctuary, and as the maritime gateway to St. Martin's Island.",
-      "bn": "বাংলাদেশের মূল ভূখণ্ডের সর্বদক্ষিণে অবস্থিত টেকনাফ মেরিন ড্রাইভ, নাফ নদী, টেকনাফ গেম রিজার্ভ এবং সেন্ট মার্টিন দ্বীপে যাওয়ার প্রবেশদ্বার হিসেবে পরিচিত।",
+      "en": "Teknaf (Bengali: টেকনাফ Ṭeknaf) is an upazila of Cox's Bazar District in the Division of Chittagong, Bangladesh. It forms the southernmost point in mainland Bangladesh (St. Martin's Island is the southernmost point overall). The name of the region comes from the Naf River which forms the eastern boundary of the upazila.",
+      "bn": "টেকনাফ বাংলাদেশের কক্সবাজার জেলার অন্তর্গত একটি উপজেলা। এটি বাংলাদেশের সর্বদক্ষিণের উপজেলা।",
       "hi": "बांग्लादेश के दक्षिणी छोर पर स्थित टेकनाफ मरीन ड्राइव और सेंट मार्टिन द्वीप का प्रवेश द्वार है।"
     },
     "natureAndScenery": "Sweeping coastal cliffs meeting the Bay of Bengal, Naf River estuary, and subtropical hillside forests.",
-    "localMarkets": ["Teknaf Bazar", "Sabrang Zero Point"],
-    "famousFood": ["Fresh Rupchanda Fry", "Loitta Dry Fish Bhorta", "Burmese Pickles"],
+    "localMarkets": [
+      "Teknaf Bazar",
+      "Sabrang Zero Point"
+    ],
+    "famousFood": [
+      "Fresh Rupchanda Fry",
+      "Loitta Dry Fish Bhorta",
+      "Burmese Pickles"
+    ],
     "transportInfo": "Connected to Cox's Bazar via the 80 km Marine Drive (2–2.5 hours) and direct long-distance buses from Dhaka.",
     "accommodationSummary": "Coastal eco-resorts along Marine Drive and basic hotels in Teknaf town.",
-    "travelTips": ["Carry your National ID or passport for routine coastal checkpoints.", "Check seasonal ship schedules before planning St. Martin's Island trips."],
-    "verificationStatus": "verified"
+    "travelTips": [
+      "Carry your National ID or passport for routine coastal checkpoints.",
+      "Check seasonal ship schedules before planning St. Martin's Island trips."
+    ],
+    "verificationStatus": "official_source"
   },
   {
     "id": "sonargaon",
     "slug": "sonargaon",
     "districtId": "narayanganj",
     "divisionId": "dhaka",
-    "name": { "en": "Sonargaon", "bn": "সোনারগাঁও", "hi": "सोनारगांव" },
-    "coordinates": { "lat": 23.6442, "lng": 90.6001 },
-    "coverImage": "https://images.unsplash.com/photo-1564507592333-c60657eea523?auto=format&fit=crop&w=1200&q=80",
-    "imageAttribution": "Unsplash Open License",
+    "name": {
+      "en": "Sonargaon",
+      "bn": "সোনারগাঁও",
+      "hi": "सोनारगांव"
+    },
+    "coordinates": {
+      "lat": 23.6442,
+      "lng": 90.6001
+    },
+    "coverImage": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Goaldi_Mosque_%2827628998360%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "imageAttribution": "Wikimedia Commons — Goaldi_Mosque_(27628998360).jpg",
     "introduction": {
-      "en": "Sonargaon was the historic administrative and commercial capital of medieval Bengal, now celebrated for Panam City, the Folk Arts and Crafts Museum, and the 16th-century Goaldi Mosque.",
-      "bn": "মধ্যযুগীয় বাংলার ঐতিহাসিক রাজধানী সোনারগাঁও পানাম নগর, লোক ও কারুশিল্প জাদুঘর এবং গোয়ালদী মসজিদের জন্য বিশ্বখ্যাত।",
+      "en": "Sonargaon (Bengali: সোনারগাঁও) is an upazila of Narayanganj District in the Division of Dhaka, Bangladesh.",
+      "bn": "সোনারগাঁও বাংলাদেশের নারায়ণগঞ্জ জেলার অন্তর্গত একটি উপজেলা।",
       "hi": "सोनारगांव मध्ययुगीन बंगाल की ऐतिहासिक राजधानी थी, जो पनाम सिटी और लोक कला संग्रहालय के लिए प्रसिद्ध है।"
     },
     "natureAndScenery": "Quiet heritage lanes, brick-lined ponds, lush mango orchards, and traditional artisan courtyards.",
-    "localMarkets": ["Sonargaon Folk Craft Fairground", "Mograpara Bazar"],
-    "famousFood": ["Traditional Pitha", "Sonargaon Sweets", "Deshi Duck Curry"],
+    "localMarkets": [
+      "Sonargaon Folk Craft Fairground",
+      "Mograpara Bazar"
+    ],
+    "famousFood": [
+      "Traditional Pitha",
+      "Sonargaon Sweets",
+      "Deshi Duck Curry"
+    ],
     "transportInfo": "Approx. 1 to 1.5 hours southeast of Dhaka via Dhaka–Chattogram Highway (Gulistan to Mograpara Chowrasta).",
     "accommodationSummary": "Most visitors do a half-day or full-day trip from Dhaka; resorts available nearby in Narayanganj.",
-    "travelTips": ["Note weekly museum closing days (typically Wednesday and Thursday morning—verify locally).", "Arrive early morning for quiet photography in Panam City."],
-    "verificationStatus": "verified"
+    "travelTips": [
+      "Note weekly museum closing days (typically Wednesday and Thursday morning—verify locally).",
+      "Arrive early morning for quiet photography in Panam City."
+    ],
+    "verificationStatus": "official_source"
   },
   {
     "id": "sreemangal",
     "slug": "sreemangal",
     "districtId": "moulvibazar",
     "divisionId": "sylhet",
-    "name": { "en": "Sreemangal", "bn": "শ্রীমঙ্গল", "hi": "श्रीमंगल" },
-    "coordinates": { "lat": 24.3065, "lng": 91.7296 },
-    "coverImage": "https://images.unsplash.com/photo-1596401057633-54a8fe8ef647?auto=format&fit=crop&w=1200&q=80",
-    "imageAttribution": "Unsplash Open License",
+    "name": {
+      "en": "Sreemangal",
+      "bn": "শ্রীমঙ্গল",
+      "hi": "श्रीमंगल"
+    },
+    "coordinates": {
+      "lat": 24.3065,
+      "lng": 91.7296
+    },
+    "coverImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Sreemangal_tea_garden_2017-08-20.jpg/1280px-Sreemangal_tea_garden_2017-08-20.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageAttribution": "Wikimedia Commons — Sreemangal_tea_garden_2017-08-20.jpg",
     "introduction": {
-      "en": "Known as the Tea Capital of Bangladesh, Sreemangal Upazila blends lush undulating tea estates, Lawachara National Park rainforest, Baikka Beel bird sanctuary, and Manipuri weaving villages.",
-      "bn": "বাংলাদেশের চায়ের রাজধানী হিসেবে পরিচিত শ্রীমঙ্গল উপজেলায় রয়েছে বিস্তৃত চা-বাগান, লাউয়াছড়া জাতীয় উদ্যান, বাইক্কা বিল এবং মণিপুরী তাঁতশিল্প।",
+      "en": "Sreemangal (Bengali: শ্রীমঙ্গল, romanized: Srimongol) is an upazila of Moulvibazar District in Sylhet Division, Bangladesh. It is located at the southwest of the district, and borders the Habiganj District to the west and the Indian state of Tripura to the south. Sreemangal is often referred to as the 'tea capital' of Bangladesh, and is most famous for its tea fields. Other than tea, the rubber, pineapple, wood, betel, and lemon industries also exist in the upazila.",
+      "bn": "শ্রীমঙ্গল চায়ের রাজধানী নামে খ্যাত। এটি বাংলাদেশের উত্তর-পূর্ব প্রান্তে অবস্থিত একটি উপজেলা যা সিলেট বিভাগের মৌলভীবাজার জেলার দক্ষিণ-পশ্চিম প্রান্তের অন্তর্গত হাইল-হাওরের পাশে ৪২৫.১৫ বর্গকিলোমিটার এলাকাজুড়ে অবস্থান করছে। শ্রীমঙ্গল উপজেলার ৪৩.৩৪% জায়গা জুড়ে রয়েছে চা বাগান। ১৯৮১ সালের ১৮ জুলাই ৫২০ মিলিমিটার বৃষ্টিপাত রেকর্ড করা হয়েছিল শ্রীমঙ্গলে, যা দেশের সর্বোচ্চ বৃষ্টিপাতের রেকর্ড।",
       "hi": "बांग्लादेश की चाय राजधानी श्रीमंगल में चाय बागान, लावाछड़ा राष्ट्रीय उद्यान और बैक्का बील स्थित हैं।"
     },
     "natureAndScenery": "Emerald tea slopes, tropical rainforest canopy, pineapple orchards, and winter wetland sanctuaries.",
-    "localMarkets": ["Sreemangal Station Market", "Ramnagar Manipuri Para"],
-    "famousFood": ["Seven Layer Tea (Nilkantha)", "Sreemangal Honey & Pineapple", "Lemon Tea"],
+    "localMarkets": [
+      "Sreemangal Station Market",
+      "Ramnagar Manipuri Para"
+    ],
+    "famousFood": [
+      "Seven Layer Tea (Nilkantha)",
+      "Sreemangal Honey & Pineapple",
+      "Lemon Tea"
+    ],
     "transportInfo": "Direct intercity trains (Parabat, Jayantika, Upaban, Kalni Express) and AC buses from Dhaka (~4.5–5.5 hours).",
     "accommodationSummary": "Wide range from luxury tea-estate resorts to cozy eco-cottages and budget town hotels.",
-    "travelTips": ["Hire a registered forest guide inside Lawachara National Park to spot Hoolock gibbons.", "Carry light rain gear even outside peak monsoon."],
-    "verificationStatus": "verified"
+    "travelTips": [
+      "Hire a registered forest guide inside Lawachara National Park to spot Hoolock gibbons.",
+      "Carry light rain gear even outside peak monsoon."
+    ],
+    "verificationStatus": "official_source"
   },
   {
     "id": "thanchi",
     "slug": "thanchi",
     "districtId": "bandarban",
     "divisionId": "chattogram",
-    "name": { "en": "Thanchi", "bn": "থানচি", "hi": "थांची" },
-    "coordinates": { "lat": 21.7845, "lng": 92.4293 },
-    "coverImage": "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=1200&q=80",
-    "imageAttribution": "Unsplash Open License",
+    "name": {
+      "en": "Thanchi",
+      "bn": "থানচি",
+      "hi": "थांची"
+    },
+    "coordinates": {
+      "lat": 21.7845,
+      "lng": 92.4293
+    },
+    "coverImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Amiakhum_Waterfall.jpg/1280px-Amiakhum_Waterfall.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageAttribution": "Wikimedia Commons — Amiakhum_Waterfall.jpg",
     "introduction": {
-      "en": "Thanchi is one of Bangladesh's most dramatic mountain adventure hubs, offering Sangu River boat expeditions through rocky gorges to Remakri, Nafakhum Waterfall, and Amiakhum.",
-      "bn": "থানচি বাংলাদেশের অন্যতম সেরা পাহাড়ি অ্যাডভেঞ্চার গন্তব্য, যেখান থেকে সাঙ্গু নদী পথে রেমাক্রি, নাফাখুম ও আমিয়াখুম যাওয়া যায়।",
+      "en": "Thanchi (Bengali: থানচি) is an upazila of Bandarban District in the Division of Chittagong, Bangladesh.",
+      "bn": "থানচি বাংলাদেশের বান্দরবান জেলার অন্তর্গত একটি উপজেলা।",
       "hi": "थांची बंदरबन का एक प्रमुख पर्वतीय एडवेंचर केंद्र है, जो सांगु नदी और नाफाखुम झरने के लिए प्रसिद्ध है।"
     },
     "natureAndScenery": "Emerald mountain rivers, giant sculpted boulders (Boro Pathor), bamboo hills, and indigenous Marma & Mro villages.",
-    "localMarkets": ["Thanchi Bazar", "Remakri Bazar"],
-    "famousFood": ["Bamboo Shoot Curry", "Jhum Rice", "Hill Chicken Roast"],
+    "localMarkets": [
+      "Thanchi Bazar",
+      "Remakri Bazar"
+    ],
+    "famousFood": [
+      "Bamboo Shoot Curry",
+      "Jhum Rice",
+      "Hill Chicken Roast"
+    ],
     "transportInfo": "3.5–4 hours by Chander Gari (4x4 jeep) or local bus from Bandarban town via Nilgiri Road.",
     "accommodationSummary": "Basic wooden cottages in Thanchi Bazar and community homestays in Remakri.",
-    "travelTips": ["Register with local authorities and hire an approved local guide before river trekking.", "Check local travel advisories before visiting remote hill areas."],
-    "verificationStatus": "verified"
+    "travelTips": [
+      "Register with local authorities and hire an approved local guide before river trekking.",
+      "Check local travel advisories before visiting remote hill areas."
+    ],
+    "verificationStatus": "official_source"
   },
   {
     "id": "kalapara",
     "slug": "kalapara",
     "districtId": "patuakhali",
     "divisionId": "barishal",
-    "name": { "en": "Kalapara", "bn": "কলাপাড়া", "hi": "कलापारा" },
-    "coordinates": { "lat": 21.9861, "lng": 90.2422 },
-    "coverImage": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1200&q=80",
-    "imageAttribution": "Unsplash Open License",
+    "name": {
+      "en": "Kalapara",
+      "bn": "কলাপাড়া",
+      "hi": "कलापारा"
+    },
+    "coordinates": {
+      "lat": 21.9861,
+      "lng": 90.2422
+    },
+    "coverImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Kuakata_Eco-Park_%2811%29.jpg/1280px-Kuakata_Eco-Park_%2811%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageAttribution": "Wikimedia Commons — Kuakata_Eco-Park_(11).jpg",
     "introduction": {
-      "en": "Home to Kuakata Sea Beach—the Daughter of the Sea—Kalapara Upazila also preserves Rakhine heritage temples, Fatrar Char mangrove forest, and serene coastal fishing villages.",
-      "bn": "সাগরকন্যা কুয়াকাটা সমুদ্র সৈকতের আবাসস্থল কলাপাড়া উপজেলায় রয়েছে রাখাইন ঐতিহ্য, ফাতরার চর এবং শান্ত উপকূলীয় গ্রাম।",
+      "en": "Kalapara Upazila (Bengali: কলাপাড়া উপজেলা), also known as Khepupara (Bengali: খেপুপাড়া) is an upazila of Patuakhali District in Barisal, Bangladesh.",
+      "bn": "কলাপাড়া বা খেপুপাড়া বাংলাদেশের পটুয়াখালী জেলার অন্তর্গত একটি উপজেলা। অনেকে একে খেপুপাড়া নামেও চেনেন। বাংলাদেশের দ্বিতীয় সমুদ্র সৈকত কুয়াকাটা এই উপজেলায় অবস্থিত।",
       "hi": "सागरकन्या कुआकाटा समुद्र तट का घर, कलापारा रखाइन संस्कृति और मैंग्रोव वन के लिए प्रसिद्ध है।"
     },
     "natureAndScenery": "Panoramic ocean horizons, red crab beaches, coastal casuarina groves, and mangrove creeks.",
-    "localMarkets": ["Kuakata Rakhine Market", "Shutki Palli"],
-    "famousFood": ["Fresh Sea Fish BBQ", "Hilsa Fry", "Coconut Water"],
+    "localMarkets": [
+      "Kuakata Rakhine Market",
+      "Shutki Palli"
+    ],
+    "famousFood": [
+      "Fresh Sea Fish BBQ",
+      "Hilsa Fry",
+      "Coconut Water"
+    ],
     "transportInfo": "Direct buses from Dhaka via Padma Bridge (~6–7 hours) or overnight launch to Patuakhali/Barishal followed by road transfer.",
     "accommodationSummary": "Beachfront hotels and resorts in Kuakata across budget and mid-range tiers.",
-    "travelTips": ["Wake up before 5:30 AM for sunrise at Gangamati Char.", "Respect local Rakhine monastery etiquette when visiting Misripara."],
-    "verificationStatus": "verified"
+    "travelTips": [
+      "Wake up before 5:30 AM for sunrise at Gangamati Char.",
+      "Respect local Rakhine monastery etiquette when visiting Misripara."
+    ],
+    "verificationStatus": "official_source"
   },
   {
     "id": "sitakunda",
     "slug": "sitakunda",
     "districtId": "chattogram",
     "divisionId": "chattogram",
-    "name": { "en": "Sitakunda", "bn": "সীতাকুণ্ড", "hi": "सीताकुंडा" },
-    "coordinates": { "lat": 22.62, "lng": 91.6579 },
-    "coverImage": "https://images.unsplash.com/photo-1432405972618-c60b0225b8f9?auto=format&fit=crop&w=1200&q=80",
-    "imageAttribution": "Unsplash Open License",
+    "name": {
+      "en": "Sitakunda",
+      "bn": "সীতাকুণ্ড",
+      "hi": "सीताकुंडा"
+    },
+    "coordinates": {
+      "lat": 22.62,
+      "lng": 91.6579
+    },
+    "coverImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/View_from_the_Chandranath_Hill_%2828653837867%29.jpg/1280px-View_from_the_Chandranath_Hill_%2828653837867%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageAttribution": "Wikimedia Commons — View_from_the_Chandranath_Hill_(28653837867).jpg",
     "introduction": {
-      "en": "Sitakunda Upazila is a favorite weekend trekking destination featuring Chandranath Hill, Sitakunda Eco Park, Guliakhali Sea Beach, and numerous monsoon waterfalls.",
-      "bn": "সীতাকুণ্ড উপজেলা চন্দ্রনাথ পাহাড়, সীতাকুণ্ড ইকো পার্ক, গুলিয়াখালী সমুদ্র সৈকত এবং একাধিক পাহাড়ি ঝর্ণার জন্য ভ্রমণকারীদের কাছে অত্যন্ত জনপ্রিয়।",
+      "en": "Sitakunda (Bengali: সীতাকুণ্ড Shitakunḍo, IPA: [ʃitakunɖo]) is an upazila in Chattogram District of Chattogram Division, Bangladesh. It includes one urban settlement, the Sitakunda Town, and 10 unions. Sitakunda is the home of the country's first eco-park, as well as alternative energy projects, specifically wind energy and geothermal power. Sitakunda is one of the oldest sites of human habitation in Bangladesh.",
+      "bn": "সীতাকুণ্ড উপজেলা বাংলাদেশের চট্টগ্রাম জেলার অন্তর্গত একটি উপজেলা যা ৯টি ইউনিয়ন ও ১টি পৌরসভা নিয়ে গঠিত। এটি চট্টগ্রাম জেলার ১৫টি উপজেলার, বাংলাদেশের প্রশাসনিক ব্যবস্থার দ্বিতীয় স্তর, একটি। এটি চট্টগ্রাম বিভাগের অধীন চট্টগ্রাম জেলার মধ্যে একটি এবং চট্টগ্রাম জেলার উত্তরে অবস্থিত। চট্টগ্রাম নগরীর ৯ কি.মি. উত্তরে রাজধানী ঢাকা থেকে ২১৯ কি.মি.দক্ষিণে - ৩৫ কি.মি.",
       "hi": "सीताकुंडा चंद्रनाथ पहाड़ी, इको पार्क, गुलियाखाली बीच और झरनों के लिए प्रसिद्ध है।"
     },
     "natureAndScenery": "Forested coastal hills, emerald grass-tufted sea beach at Guliakhali, and monsoon streams.",
-    "localMarkets": ["Sitakunda Bazar", "Barabkunda"],
-    "famousFood": ["Chattogram Mezbani Dishes", "Fresh Hill Fruits", "Local Tea Stalls"],
+    "localMarkets": [
+      "Sitakunda Bazar",
+      "Barabkunda"
+    ],
+    "famousFood": [
+      "Chattogram Mezbani Dishes",
+      "Fresh Hill Fruits",
+      "Local Tea Stalls"
+    ],
     "transportInfo": "Direct highway buses from Dhaka (~4.5–5 hours) or 1 hour north of Chattogram city.",
     "accommodationSummary": "Basic guesthouses in Sitakunda; full hotel options in Chattogram city.",
-    "travelTips": ["Start Chandranath Hill trek early morning with plenty of drinking water.", "Wear grip-sole trekking shoes during monsoon."],
-    "verificationStatus": "verified"
+    "travelTips": [
+      "Start Chandranath Hill trek early morning with plenty of drinking water.",
+      "Wear grip-sole trekking shoes during monsoon."
+    ],
+    "verificationStatus": "official_source"
   },
   {
     "id": "puthia",
     "slug": "puthia",
     "districtId": "rajshahi",
     "divisionId": "rajshahi",
-    "name": { "en": "Puthia", "bn": "পুঠিয়া", "hi": "पुठिया" },
-    "coordinates": { "lat": 24.3653, "lng": 88.8344 },
-    "coverImage": "https://images.unsplash.com/photo-1582510003544-4d00b7f74220?auto=format&fit=crop&w=1200&q=80",
-    "imageAttribution": "Unsplash Open License",
+    "name": {
+      "en": "Puthia",
+      "bn": "পুঠিয়া",
+      "hi": "पुठिया"
+    },
+    "coordinates": {
+      "lat": 24.3653,
+      "lng": 88.8344
+    },
+    "coverImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Front_of_Puthia_Palace.jpg/1280px-Front_of_Puthia_Palace.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageAttribution": "Wikimedia Commons — Front_of_Puthia_Palace.jpg",
     "introduction": {
-      "en": "Puthia Upazila houses the largest concentration of historic Hindu terracotta temples in Bangladesh alongside the graceful Indo-Saracenic Puthia Rajbari.",
-      "bn": "পুঠিয়া উপজেলায় বাংলাদেশের অন্যতম বৃহৎ ঐতিহাসিক টেরাকোটা মন্দির কমপ্লেক্স এবং নান্দনিক পুঠিয়া রাজবাড়ি অবস্থিত।",
+      "en": "Puthia Upazila (Bengali: পুঠিয়া উপজেলা) is an Upazila of Rajshahi District in the Division of Rajshahi, Bangladesh.",
+      "bn": "পুঠিয়া বাংলাদেশের উত্তরাঞ্চলে অবস্থিত রাজশাহী জেলার অন্তর্গত একটি উপজেলা।",
       "hi": "पुठिया उपजिला में बांग्लादेश के ऐतिहासिक टेराकोटा मंदिर और पुठिया राजबाड़ी स्थित हैं।"
     },
     "natureAndScenery": "Reflective temple ponds, open heritage lawns, and surrounding mango orchards.",
-    "localMarkets": ["Puthia Bazar"],
-    "famousFood": ["Rajshahi Mangoes (seasonal)", "Kalai Ruti", "Local Sweets"],
+    "localMarkets": [
+      "Puthia Bazar"
+    ],
+    "famousFood": [
+      "Rajshahi Mangoes (seasonal)",
+      "Kalai Ruti",
+      "Local Sweets"
+    ],
     "transportInfo": "45 minutes east of Rajshahi city along the Dhaka–Rajshahi Highway.",
     "accommodationSummary": "Day-trip from Rajshahi city hotels.",
-    "travelTips": ["Late afternoon light illuminates the red terracotta carvings of Govinda Temple beautifully."],
-    "verificationStatus": "verified"
+    "travelTips": [
+      "Late afternoon light illuminates the red terracotta carvings of Govinda Temple beautifully."
+    ],
+    "verificationStatus": "official_source"
+  },
+  {
+    "id": "baghaichhari",
+    "slug": "baghaichhari",
+    "districtId": "rangamati",
+    "divisionId": "chattogram",
+    "name": {
+      "en": "Baghaichhari",
+      "bn": "বাঘাইছড়ি",
+      "hi": "बाघाईछड़ी"
+    },
+    "coordinates": {
+      "lat": 23.382,
+      "lng": 92.2938
+    },
+    "coverImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/KonglakView_03.jpg/1280px-KonglakView_03.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageAttribution": "Wikimedia Commons — KonglakView_03.jpg",
+    "introduction": {
+      "en": "Baghaichhari (Bengali: বাঘাইছড়ি) is an upazila of Rangamati District in the division of Chittagong, Bangladesh.",
+      "bn": "বাঘাইছড়ি বাংলাদেশের রাঙ্গামাটি জেলার অন্তর্গত একটি উপজেলা।",
+      "hi": "क्षेत्रफल के हिसाब से बांग्लादेश का सबसे बड़ा उपजिला, साजेक वैली का घर।"
+    },
+    "natureAndScenery": "High mountain ridges, Kasalong Reserve Forest, and morning cloud valleys.",
+    "localMarkets": [
+      "Ruilui Para",
+      "Baghaihat Bazar"
+    ],
+    "famousFood": [
+      "Bamboo Chicken",
+      "Hill Fruits"
+    ],
+    "transportInfo": "Accessed via Khagrachhari town by escorted Chander Gari convoy.",
+    "accommodationSummary": "Hilltop wooden cottages and resorts in Sajek Valley.",
+    "travelTips": [
+      "Carry National ID for checkpoint registration."
+    ],
+    "verificationStatus": "official_source"
+  },
+  {
+    "id": "ruma",
+    "slug": "ruma",
+    "districtId": "bandarban",
+    "divisionId": "chattogram",
+    "name": {
+      "en": "Ruma",
+      "bn": "রুমা",
+      "hi": "रूमा"
+    },
+    "coordinates": {
+      "lat": 22.0539,
+      "lng": 92.4167
+    },
+    "coverImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Keokradong_10.jpg/1280px-Keokradong_10.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageAttribution": "Wikimedia Commons — Keokradong_10.jpg",
+    "introduction": {
+      "en": "Ruma (Bengali: রুমা) is an upazila (subdistrict) of Bandarban District in Chittagong, Bangladesh.",
+      "bn": "রুমা বাংলাদেশের বান্দরবান জেলার অন্তর্গত একটি উপজেলা।",
+      "hi": "बंदरबन का प्रमुख ट्रेकिंग केंद्र, बोगा झील और केओकराडोंग का घर।"
+    },
+    "natureAndScenery": "High-altitude Boga Lake, dense bamboo forests, and mountain ridges.",
+    "localMarkets": [
+      "Ruma Bazar"
+    ],
+    "famousFood": [
+      "Jhum Rice",
+      "Hill Chicken Curry"
+    ],
+    "transportInfo": "2.5 hours from Bandarban town by Chander Gari or bus.",
+    "accommodationSummary": "Bawm community cottages at Boga Lake and lodges in Ruma Bazar.",
+    "travelTips": [
+      "Register with a licensed guide at Ruma Bazar."
+    ],
+    "verificationStatus": "official_source"
+  },
+  {
+    "id": "tahirpur",
+    "slug": "tahirpur",
+    "districtId": "sunamganj",
+    "divisionId": "sylhet",
+    "name": {
+      "en": "Tahirpur",
+      "bn": "তাহিরপুর",
+      "hi": "ताहिरपुर"
+    },
+    "coordinates": {
+      "lat": 25.0917,
+      "lng": 91.175
+    },
+    "coverImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Tanguar_Haor_%28%E0%A6%9F%E0%A6%BE%E0%A6%99%E0%A7%8D%E0%A6%97%E0%A7%81%E0%A6%AF%E0%A6%BC%E0%A6%BE%E0%A6%B0_%E0%A6%B9%E0%A6%BE%E0%A6%93%E0%A6%B0%29.JPG/1280px-Tanguar_Haor_%28%E0%A6%9F%E0%A6%BE%E0%A6%99%E0%A7%8D%E0%A6%97%E0%A7%81%E0%A6%AF%E0%A6%BC%E0%A6%BE%E0%A6%B0_%E0%A6%B9%E0%A6%BE%E0%A6%93%E0%A6%B0%29.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageAttribution": "Wikimedia Commons — Tanguar_Haor_(টাঙ্গুয়ার_হাওর).JPG",
+    "introduction": {
+      "en": "Tahirpur (Bengali: তাহিরপুর) is an upazila of Sunamganj District in the Division of Sylhet, Bangladesh.",
+      "bn": "তাহিরপুর বাংলাদেশের সুনামগঞ্জ জেলার অন্তর্গত একটি উপজেলা। খাসিয়া জৈন্তা পাহাড়ের পাদদেশে অবস্থিত লাউড়ের পাহাড়ের নামানুসারে পৌরাণিক যুগের লাউড় রাজ্যের কালের সাক্ষি এই তাহিরপুর উপজেলা । তাহির পুর উপজেলায় অবস্থিত শনির হাওর ও মাটিয়ানি হাওর যা টাঙ্গুয়ার হাওর সংলগ্ন। যাহা বাংলাদেশের নির্বাচনী এলাকাঃ ২২৪ সুনামগঞ্জ -০১ এ অবস্থিত ।",
+      "hi": "टांगुआर हाओर, नीलाद्रि झील और जादुकाटा नदी का प्रवेश द्वार।"
+    },
+    "natureAndScenery": "Ramsar wetland waters, turquoise limestone lakes, and Meghalaya mountain backdrops.",
+    "localMarkets": [
+      "Tahirpur Bazar",
+      "Tekerghat"
+    ],
+    "famousFood": [
+      "Haor Fresh Fish",
+      "Duck Curry"
+    ],
+    "transportInfo": "1.5 hours from Sunamganj town by CNG or motorbike.",
+    "accommodationSummary": "Houseboats on Tanguar Haor and guesthouses near Tekerghat.",
+    "travelTips": [
+      "Best visited July–October for houseboats and February for Shimul blossoms."
+    ],
+    "verificationStatus": "official_source"
+  },
+  {
+    "id": "mongla",
+    "slug": "mongla",
+    "districtId": "bagerhat",
+    "divisionId": "khulna",
+    "name": {
+      "en": "Mongla",
+      "bn": "মোংলা",
+      "hi": "मोंगला"
+    },
+    "coordinates": {
+      "lat": 22.4875,
+      "lng": 89.6083
+    },
+    "coverImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/%E0%A6%B2%E0%A6%BE%E0%A6%89%E0%A6%AF%E0%A6%BC%E0%A6%BE%E0%A6%9B%E0%A6%A1%E0%A6%BC%E0%A6%BE_%E0%A6%9C%E0%A6%BE%E0%A6%A4%E0%A7%80%E0%A6%AF%E0%A6%BC_%E0%A6%89%E0%A6%A6%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%A8%E0%A7%87%E0%A6%B0_%E0%A6%AE%E0%A6%BE%E0%A6%9D_%E0%A6%A6%E0%A6%BF%E0%A6%AF%E0%A6%BC%E0%A7%87_%E0%A6%AF%E0%A6%BE%E0%A6%9A%E0%A7%8D%E0%A6%9B%E0%A7%87_%E0%A6%9F%E0%A7%8D%E0%A6%B0%E0%A7%87%E0%A6%A8.jpg/1280px-%E0%A6%B2%E0%A6%BE%E0%A6%89%E0%A6%AF%E0%A6%BC%E0%A6%BE%E0%A6%9B%E0%A6%A1%E0%A6%BC%E0%A6%BE_%E0%A6%9C%E0%A6%BE%E0%A6%A4%E0%A7%80%E0%A6%AF%E0%A6%BC_%E0%A6%89%E0%A6%A6%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%A8%E0%A7%87%E0%A6%B0_%E0%A6%AE%E0%A6%BE%E0%A6%9D_%E0%A6%A6%E0%A6%BF%E0%A6%AF%E0%A6%BC%E0%A7%87_%E0%A6%AF%E0%A6%BE%E0%A6%9A%E0%A7%8D%E0%A6%9B%E0%A7%87_%E0%A6%9F%E0%A7%8D%E0%A6%B0%E0%A7%87%E0%A6%A8.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageAttribution": "Wikimedia Commons — লাউয়াছড়া_জাতীয়_উদ্যানের_মাঝ_দিয়ে_যাচ্ছে_ট্রেন.jpg",
+    "introduction": {
+      "en": "Mongla (Bengali: মোংলা) is an upazila of Bagerhat District in the Division of Khulna, Bangladesh. Its headquarters are the town of Mongla.",
+      "bn": "মোংলা উপজেলা বাংলাদেশের বাগেরহাট জেলার একটি প্রশাসনিক এলাকা।",
+      "hi": "मोंगला बंदरगाह और सुंदरबन मैंग्रोव वन का प्रमुख प्रवेश द्वार।"
+    },
+    "natureAndScenery": "Pashur River estuary and lush Sundari mangrove creeks.",
+    "localMarkets": [
+      "Mongla Port Bazar"
+    ],
+    "famousFood": [
+      "Sundarbans Honey",
+      "Bagda Chingri"
+    ],
+    "transportInfo": "4.5 hours from Dhaka via Padma Bridge by highway bus.",
+    "accommodationSummary": "Parjatan Motel and riverside eco-resorts near Mongla.",
+    "travelTips": [
+      "Start early morning for calm creek boat rides to Karamjal."
+    ],
+    "verificationStatus": "official_source"
+  },
+  {
+    "id": "tetulia",
+    "slug": "tetulia",
+    "districtId": "panchagarh",
+    "divisionId": "rangpur",
+    "name": {
+      "en": "Tetulia",
+      "bn": "তেঁতুলিয়া",
+      "hi": "तेतुलिया"
+    },
+    "coordinates": {
+      "lat": 26.4894,
+      "lng": 88.3489
+    },
+    "coverImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Kanchenjunga_view_from_Bangladesh.jpg/1280px-Kanchenjunga_view_from_Bangladesh.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageAttribution": "Wikimedia Commons — Kanchenjunga_view_from_Bangladesh.jpg",
+    "introduction": {
+      "en": "Tetulia (Bengali: তেতুলিয়া), historically spelt as Tentulia, is the northernmost region of Bangladesh, constituting an upazila in Panchagarh District of Rangpur Division. Tetulia is geographically the northernmost tip of Bangladesh. Tetulia is notable for its tea. Tetulia is also notable for views of Kangchenjunga, the third highest mountain in the world, from its plains, rivers and tea gardens.",
+      "bn": "তেঁতুলিয়া বাংলাদেশের পঞ্চগড় জেলার অন্তর্গত বাংলাদেশের সর্বউত্তরের একটি উপজেলা। এখানে রয়েছে ভারতের মহানন্দা নদী।",
+      "hi": "बांग्लादेश का सबसे उत्तरी उपजिला, चाय बागानों और कंचनजंगा के दृश्यों के लिए प्रसिद्ध।"
+    },
+    "natureAndScenery": "Mahananda River, organic flat-land tea gardens, and distant Himalayan peaks.",
+    "localMarkets": [
+      "Tetulia Bazar",
+      "Banglabandha"
+    ],
+    "famousFood": [
+      "Fresh Organic Tea",
+      "Winter Pitha"
+    ],
+    "transportInfo": "1 hour north of Panchagarh town; accessible via Panchagarh Express train.",
+    "accommodationSummary": "Dak Bungalow and local cottages in Tetulia.",
+    "travelTips": [
+      "Clear October–November mornings offer the highest chance of seeing Kanchenjunga."
+    ],
+    "verificationStatus": "official_source"
+  },
+  {
+    "id": "kaharole",
+    "slug": "kaharole",
+    "districtId": "dinajpur",
+    "divisionId": "rangpur",
+    "name": {
+      "en": "Kaharole",
+      "bn": "কাহারোল",
+      "hi": "कहारोल"
+    },
+    "coordinates": {
+      "lat": 25.7917,
+      "lng": 88.6
+    },
+    "coverImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Kantajew_Temple_%E0%A6%95%E0%A6%B0%E0%A7%8D%E0%A6%A3_%E0%A6%A6%E0%A7%83%E0%A6%B7%E0%A7%8D%E0%A6%9F%E0%A6%BF.jpg/1280px-Kantajew_Temple_%E0%A6%95%E0%A6%B0%E0%A7%8D%E0%A6%A3_%E0%A6%A6%E0%A7%83%E0%A6%B7%E0%A7%8D%E0%A6%9F%E0%A6%BF.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageAttribution": "Wikimedia Commons — Kantajew_Temple_কর্ণ_দৃষ্টি.jpg",
+    "introduction": {
+      "en": "Kaharole Upazila (Bengali: কাহারোল) is an upazila of Dinajpur District in the Division of Rangpur, Bangladesh.",
+      "bn": "কাহারোল উপজেলা বাংলাদেশের দিনাজপুর জেলার অন্তর্গত একটি প্রশাসনিক এলাকা।",
+      "hi": "कांताजी टेराकोटा मंदिर और नयाबाद मस्जिद का ऐतिहासिक उपजिला।"
+    },
+    "natureAndScenery": "Dhepa River plains and rural northern orchards.",
+    "localMarkets": [
+      "Kaharole Bazar"
+    ],
+    "famousFood": [
+      "Dinajpur Litchi",
+      "Kataribhog Rice"
+    ],
+    "transportInfo": "35 minutes north of Dinajpur town.",
+    "accommodationSummary": "Day-trip from Dinajpur town.",
+    "travelTips": [
+      "Pair Kantajew Temple with nearby Nayabad Mosque in one morning."
+    ],
+    "verificationStatus": "official_source"
+  },
+  {
+    "id": "durgapur-netrokona",
+    "slug": "durgapur-netrokona",
+    "districtId": "netrokona",
+    "divisionId": "mymensingh",
+    "name": {
+      "en": "Durgapur (Birisiri)",
+      "bn": "দুর্গাপুর (বিরিশিরি)",
+      "hi": "दुर्गापुर (बिरिशिरी)"
+    },
+    "coordinates": {
+      "lat": 25.125,
+      "lng": 90.6889
+    },
+    "coverImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Beautiful_Durgapur.jpg/1280px-Beautiful_Durgapur.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageAttribution": "Wikimedia Commons — Beautiful_Durgapur.jpg",
+    "introduction": {
+      "en": "Durgapur (Bengali: দূর্গাপুর) (also referred to as Susang Durgapur) is an upazila of the Netrokona District in the Mymensingh Division of Bangladesh.",
+      "bn": "বিরিশিরির চীনামাটির পাহাড়, নীল জলের লেক ও সোমেশ্বরী নদীর জন্য বিখ্যাত দুর্গাপুর।",
+      "hi": "बिरिशिरी की चीनी मिट्टी की पहाड़ियों और सोमेश्वरी नदी का घर।"
+    },
+    "natureAndScenery": "Ceramic clay cliffs, blue-green water pools, and Garo Hills horizon.",
+    "localMarkets": [
+      "Durgapur Bazar",
+      "Birisiri"
+    ],
+    "famousFood": [
+      "Balish Mishti",
+      "Local River Fish"
+    ],
+    "transportInfo": "5.5 hours from Dhaka via Mymensingh–Shyamganj–Jaria.",
+    "accommodationSummary": "YWCA, YMCA, and local guesthouses in Birisiri.",
+    "travelTips": [
+      "Best visited between October and March when roads are dry."
+    ],
+    "verificationStatus": "official_source"
+  },
+  {
+    "id": "banaripara",
+    "slug": "banaripara",
+    "districtId": "barishal",
+    "divisionId": "barishal",
+    "name": {
+      "en": "Banaripara",
+      "bn": "বানারীপাড়া",
+      "hi": "बनारीपारा"
+    },
+    "coordinates": {
+      "lat": 22.7806,
+      "lng": 90.1639
+    },
+    "coverImage": "https://upload.wikimedia.org/wikipedia/commons/f/fb/View_of_Karpara_River_-_panoramio.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "imageAttribution": "Wikimedia Commons — View_of_Karpara_River_-_panoramio.jpg",
+    "introduction": {
+      "en": "Banaripara (Bengali: বানারীপাড়া) is an upazila of Barishal District in Barisal in southern-central Bangladesh.",
+      "bn": "বানারিপাড়া বাংলাদেশের বরিশাল জেলার অন্তর্গত একটি উপজেলা যা ৮টি ইউনিয়ন নিয়ে গঠিত। এটি বরিশাল বিভাগের অন্তর্গত ১০টি উপজেলার একটি। বানারীপাড়ার উত্তরে উজিরপুর উপজেলা, দক্ষিণে পিরোজপুর জেলার নেছারাবাদ উপজেলা, পূর্বে উজিরপুর উপজেলা ও ঝালকাঠি সদর উপজেলা, পশ্চিমে পিরোজপুর জেলার নাজিরপুর উপজেলা ও নেছারাবাদ উপজেলা। বানারীপাড়ার মধ্য দিয়ে সন্ধ্যা নদী প্রবাহিত হয়েছে।",
+      "hi": "तैरते चावल और अमरूद बाजारों के लिए प्रसिद्ध बारीसाल का उपजिला।"
+    },
+    "natureAndScenery": "Lush green canals, guava orchards, and wooden dinghy markets.",
+    "localMarkets": [
+      "Banaripara Floating Rice Market",
+      "Atghar Kuriana"
+    ],
+    "famousFood": [
+      "Fresh Guava",
+      "Barishal Hilsa"
+    ],
+    "transportInfo": "1 hour west of Barishal city.",
+    "accommodationSummary": "Day-trip from Barishal city hotels.",
+    "travelTips": [
+      "Visit Saturday or Tuesday mornings for the historic floating rice market."
+    ],
+    "verificationStatus": "official_source"
   }
 ]
-

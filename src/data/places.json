@@ -2,13 +2,28 @@
   {
     "id": "coxs-bazar-beach",
     "slug": "coxs-bazar-sea-beach",
-    "name": { "en": "Cox's Bazar Sea Beach", "bn": "কক্সবাজার সমুদ্র সৈকত", "hi": "कॉक्स बाजार समुद्र तट" },
+    "name": {
+      "en": "Cox's Bazar Sea Beach",
+      "bn": "কক্সবাজার সমুদ্র সৈকত",
+      "hi": "कॉक्स बाजार समुद्र तट"
+    },
     "categoryId": "beaches",
     "divisionId": "chattogram",
     "districtId": "coxs-bazar",
-    "coordinates": { "lat": 21.4272, "lng": 91.9702 },
-    "shortDescription": { "en": "The world's longest unbroken natural sandy sea beach stretching 120 km along the Bay of Bengal.", "bn": "বঙ্গোপসাগরের তীরে ১২০ কিলোমিটার বিস্তৃত বিশ্বের দীর্ঘতম প্রাকৃতিক সমুদ্র সৈকত।", "hi": "बंगाल की खाड़ी के किनारे 120 किमी लंबा दुनिया का सबसे लंबा प्राकृतिक समुद्र तट।" },
-    "description": { "en": "Cox's Bazar Sea Beach is Bangladesh's iconic coastal treasure, beloved for golden sunsets, rhythmic ocean waves, Laboni, Sugandha, and Kolatoli points, and fresh coastal seafood.", "bn": "সোনালী সূর্যাস্ত, ঢেউয়ের গর্জন এবং লাবণী, সুগন্ধা ও কলাতলী পয়েন্ট নিয়ে কক্সবাজার সমুদ্র সৈকত বাংলাদেশের প্রধান পর্যটন আকর্ষণ।", "hi": "कॉक्स बाजार अपने सुनहरे सूर्यास्त और विशाल समुद्री तट के लिए प्रसिद्ध है।" },
+    "coordinates": {
+      "lat": 21.4272,
+      "lng": 91.9702
+    },
+    "shortDescription": {
+      "en": "Cox's Bazar is a city, fishing port, tourism centre, and the headquarters of the Cox's Bazar District and Cox's Bazar Sadar Upazila in south-eastern Bangladesh.",
+      "bn": "বঙ্গোপসাগরের তীরে ১২০ কিলোমিটার বিস্তৃত বিশ্বের দীর্ঘতম প্রাকৃতিক সমুদ্র সৈকত।",
+      "hi": "बंगाल की खाड़ी के किनारे 120 किमी लंबा दुनिया का सबसे लंबा प्राकृतिक समुद्र तट।"
+    },
+    "description": {
+      "en": "Cox's Bazar is a city, fishing port, tourism centre, and the headquarters of the Cox's Bazar District and Cox's Bazar Sadar Upazila in south-eastern Bangladesh. The city has a population of about 196,000. Cox's Bazar Beach is a major tourist attraction.",
+      "bn": "কক্সবাজার সমুদ্র সৈকত বাংলাদেশের কক্সবাজার জেলায় অবস্থিত একটি সৈকত। ১২০ কিলোমিটার (৭৫ মাইল) দীর্ঘ এটি পৃথিবীর দীর্ঘতম প্রাকৃতিক বালুর সমুদ্র সৈকত ওয়ার্ল্ডঅ্যাটলাস ডট কম ও এনসাইক্লোপিডিয়া ব্রিটানিকা অনুযায়ী দৈর্ঘ্যের হিসেবে ব্রাজিলের প্রাইয়া দো কাসিনো ও অস্ট্রেলিয়ার নাইনটি মাইল সমুদ্র সৈকতের পরে এটি বিশ্বের তৃতীয় দীর্ঘ সমুদ্র সৈকত। তথাপি, কক্সবাজার সমুদ্র সৈকতটি পৃথিবীর দীর্ঘতম অখন্ডিত সমুদ্র সৈকত।",
+      "hi": "कॉक्स बाजार अपने सुनहरे सूर्यास्त और विशाल समुद्री तट के लिए प्रसिद्ध है।"
+    },
     "history": "Named after Captain Hiram Cox of the British East India Company, who served as superintendent of Palongkee outpost in the late 1790s.",
     "natureInfo": "Gentle sloping sandy shoreline meeting the Bay of Bengal, backed by coastal hills and casuarina trees.",
     "cultureInfo": "Home to traditional fishing sampans, Rakhine markets, and lively evening beach culture.",
@@ -20,542 +35,958 @@
     "accessibility": "Wheelchair-accessible promenades near Laboni and Sugandha points.",
     "safetyInfo": "Follow red/green tidal flags and swim only in lifeguard-monitored zones.",
     "photographyInfo": "Golden hour (4:45–5:45 PM) and early dawn offer dramatic reflections along the wet shoreline.",
-    "facilities": ["Lifeguard Stations", "Beach Loungers", "Washrooms", "Hotels & Resorts", "Restaurants", "ATMs"],
+    "facilities": [
+      "Lifeguard Stations",
+      "Beach Loungers",
+      "Washrooms",
+      "Hotels & Resorts",
+      "Restaurants",
+      "ATMs"
+    ],
     "transportation": "1 hr domestic flight from Dhaka, direct Cox's Bazar Express train (~9 hrs), or overnight AC bus.",
     "accommodationTips": "Hotels line Marine Drive and Kolatoli Road across budget, mid-range, and 5-star resort tiers.",
     "foodTips": "Try grilled Rupchanda (pomfret), Loitta fry, and traditional dry fish bhorta.",
     "images": [
-      { "url": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1400&q=80", "caption": "Golden shoreline along the Bay of Bengal", "attribution": "Unsplash Open License" },
-      { "url": "https://images.unsplash.com/photo-1519046904884-53103b34b206?auto=format&fit=crop&w=1400&q=80", "caption": "Sunset waves at the sea beach", "attribution": "Unsplash Open License" }
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/A_dusk_at_Cox%27s_Bazar_sea_beach.jpg/1280px-A_dusk_at_Cox%27s_Bazar_sea_beach.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "caption": "Cox's Bazar Sea Beach",
+        "attribution": "Wikimedia Commons — A_dusk_at_Cox's_Bazar_sea_beach.jpg"
+      }
     ],
     "has3DView": true,
     "has360Panorama": true,
-    "panoramaImageUrl": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=2400&q=80",
+    "panoramaImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/A_dusk_at_Cox%27s_Bazar_sea_beach.jpg/1280px-A_dusk_at_Cox%27s_Bazar_sea_beach.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "isFeatured": true,
     "isTrending": true,
-    "verificationStatus": "verified",
-    "source": "Explore Bangladesh Curated Dataset",
+    "verificationStatus": "official_source",
+    "source": "Wikipedia & Wikimedia Commons",
     "lastUpdated": "2026-03-01",
-    "isMockDemo": true
+    "isMockDemo": false
   },
   {
     "id": "inani-beach",
     "slug": "inani-beach",
-    "name": { "en": "Inani Beach", "bn": "ইনানী সৈকত", "hi": "इनानी बीच" },
+    "name": {
+      "en": "Inani Beach",
+      "bn": "ইনানী সৈকত",
+      "hi": "इनानी बीच"
+    },
     "categoryId": "beaches",
     "divisionId": "chattogram",
     "districtId": "coxs-bazar",
-    "coordinates": { "lat": 21.2358, "lng": 92.0439 },
-    "shortDescription": { "en": "Tranquil coral-boulder beach along Marine Drive, famous for crystal tidal pools at low tide.", "bn": "মেরিন ড্রাইভ সংলগ্ন প্রবাল পাথরবেষ্টিত শান্ত ও মনোরম ইনানী সমুদ্র সৈকত।", "hi": "मरीन ड्राइव के किनारे प्रवाल पत्थरों वाला शांत समुद्र तट।" },
-    "description": { "en": "Located 25 km south of Cox's Bazar town, Inani Beach offers a peaceful atmosphere with distinctive dark coral boulders exposed during low tide.", "bn": "কক্সবাজার শহর থেকে ২৫ কিমি দক্ষিণে অবস্থিত ইনানী সৈকত ভাটার সময় দৃশ্যমান প্রবাল পাথরের জন্য বিখ্যাত।", "hi": "इनानी बीच कम भीड़ और अपने अनोखे प्रवाल पत्थरों के लिए प्रसिद्ध है।" },
+    "coordinates": {
+      "lat": 21.2358,
+      "lng": 92.0439
+    },
+    "shortDescription": {
+      "en": "Inani Beach (Bengali: ইনানী সৈকত), part of Cox's Bazar Beach, is an 18-kilometre-long (11 mi) sea beach in Ukhia Upazila of Cox's Bazar District, Bangladesh.",
+      "bn": "মেরিন ড্রাইভ সংলগ্ন প্রবাল পাথরবেষ্টিত শান্ত ও মনোরম ইনানী সমুদ্র সৈকত।",
+      "hi": "मरीन ड्राइव के किनारे प्रवाल पत्थरों वाला शांत समुद्र तट।"
+    },
+    "description": {
+      "en": "Inani Beach (Bengali: ইনানী সৈকত), part of Cox's Bazar Beach, is an 18-kilometre-long (11 mi) sea beach in Ukhia Upazila of Cox's Bazar District, Bangladesh. It has a lot of coral stones, which are very sharp. These coral stones look black and green, and they are found in summer or rainy seasons.",
+      "bn": "কক্সবাজার শহর থেকে ২৫ কিমি দক্ষিণে অবস্থিত ইনানী সৈকত ভাটার সময় দৃশ্যমান প্রবাল পাথরের জন্য বিখ্যাত।",
+      "hi": "इनानी बीच कम भीड़ और अपने अनोखे प्रवाल पत्थरों के लिए प्रसिद्ध है।"
+    },
     "bestTimeToVisit": "November to March (visit during low tide for coral rocks)",
     "duration": "Half Day",
     "difficulty": "Easy",
     "accessibility": "Easy road access via Marine Drive.",
     "safetyInfo": "Watch footing on wet algae-covered boulders.",
     "photographyInfo": "Sunset reflections across the coral rock pools are extraordinary.",
-    "facilities": ["Parking", "Local Tea Stalls", "Nearby Resorts"],
+    "facilities": [
+      "Parking",
+      "Local Tea Stalls",
+      "Nearby Resorts"
+    ],
     "transportation": "45 minutes south of Cox's Bazar via Marine Drive by Chander Gari, CNG, or car.",
     "accommodationTips": "Several luxury beach resorts are located near Inani.",
     "foodTips": "Fresh coconut water and local coastal restaurants nearby.",
     "images": [
-      { "url": "https://images.unsplash.com/photo-1559128010-7c1ad6e1b6a5?auto=format&fit=crop&w=1400&q=80", "caption": "Rocky coastal tide pools at Inani", "attribution": "Unsplash Open License" }
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Sunset_at_the_Inani_sea_beach_Cox%27s_bazar.jpg/1280px-Sunset_at_the_Inani_sea_beach_Cox%27s_bazar.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "caption": "Inani Beach",
+        "attribution": "Wikimedia Commons — Sunset_at_the_Inani_sea_beach_Cox's_bazar.jpg"
+      }
     ],
     "has3DView": true,
     "isFeatured": false,
     "isTrending": true,
-    "verificationStatus": "verified",
-    "source": "Explore Bangladesh Curated Dataset",
+    "verificationStatus": "official_source",
+    "source": "Wikipedia & Wikimedia Commons",
     "lastUpdated": "2026-03-01",
-    "isMockDemo": true
+    "isMockDemo": false
   },
   {
     "id": "himchari",
     "slug": "himchari-national-park",
-    "name": { "en": "Himchari National Park", "bn": "হিমছড়ি জাতীয় উদ্যান", "hi": "हिमछड़ी नेशनल पार्क" },
+    "name": {
+      "en": "Himchari National Park",
+      "bn": "হিমছড়ি জাতীয় উদ্যান",
+      "hi": "हिमछड़ी नेशनल पार्क"
+    },
     "categoryId": "mountains",
     "divisionId": "chattogram",
     "districtId": "coxs-bazar",
-    "coordinates": { "lat": 21.3547, "lng": 92.0258 },
-    "shortDescription": { "en": "Coastal hills, panoramic ocean viewpoints, and seasonal waterfalls right beside Marine Drive.", "bn": "মেরিন ড্রাইভের পাশে সবুজ পাহাড়, ঝর্ণা এবং সমুদ্র দেখার প্যানোরামিক ভিউপয়েন্ট।", "hi": "मरीन ड्राइव के पास हरी पहाड़ियां और समुद्री दृश्य।" },
-    "description": { "en": "Himchari National Park combines evergreen coastal hills with sweeping views of the Bay of Bengal from its hilltop observation deck.", "bn": "হিমছড়ির পাহাড়ের চূড়া থেকে বঙ্গোপসাগরের দিগন্তবিস্তৃত দৃশ্য এবং বর্ষার ঝর্ণা পর্যটকদের মুগ্ধ করে।", "hi": "हिमछड़ी पहाड़ी की चोटी से बंगाल की खाड़ी का शानदार दृश्य दिखाई देता है।" },
+    "coordinates": {
+      "lat": 21.3547,
+      "lng": 92.0258
+    },
+    "shortDescription": {
+      "en": "Himchari National Park (Bengali: হিমছড়ি জাতীয় উদ্যান) is a national park in Bangladesh, located at Ramu and Cox's Bazar Sadar Upazila, Cox's Bazar District, in th…",
+      "bn": "মেরিন ড্রাইভের পাশে সবুজ পাহাড়, ঝর্ণা এবং সমুদ্র দেখার প্যানোরামিক ভিউপয়েন্ট।",
+      "hi": "मरीन ड्राइव के पास हरी पहाड़ियां और समुद्री दृश्य।"
+    },
+    "description": {
+      "en": "Himchari National Park (Bengali: হিমছড়ি জাতীয় উদ্যান) is a national park in Bangladesh, located at Ramu and Cox's Bazar Sadar Upazila, Cox's Bazar District, in the southeast region of the country. It is located mainly on the hills and is adjoining to Bay of Bengal to the west. It encompasses about 1,729 ha (17.29 km2) of mixed evergreen forest. It was declared a protected area in 1980.",
+      "bn": "হিমছড়ি জাতীয় উদ্যান বাংলাদেশের চট্টগ্রাম বিভাগের কক্সবাজার জেলার হিমছড়িতে অবস্থিত একটি জাতীয় উদ্যান। উদ্যানটি ১৯৮০ খ্রিষ্টাব্দে কক্সবাজার শহর থেকে ১২ কিলোমিটার দূরে ১৭২৯ হেক্টর (১৭.২৯ বর্গ কিলোমিটার) জায়গা জুড়ে প্রতিষ্ঠিত হয়। হিমছড়ি জাতীয় উদ্যান স্থাপনের মূল উদ্দেশ্য হচ্ছে গবেষণা ও শিক্ষণ, পর্যটন ও বিনোদন এবং বন্যপ্রাণী সংরক্ষণ। হিমছড়ির একপাশে রয়েছে সুবিস্তৃত সমুদ্র সৈকত আর অন্যপাশে রয়েছে সবুজ পাহাড়ের সারি। উদ্যানে অনেকগুলো জলপ্রপাত রয়েছে, যার মধ্যে হিমছড়ি জলপ্রপাতটি সবচেয়ে বিখ্যাত। হিমছড়ি জাতীয় উদ্যান একটি জনপ্রিয় পর্যটন কেন্দ্র।",
+      "hi": "हिमछड़ी पहाड़ी की चोटी से बंगाल की खाड़ी का शानदार दृश्य दिखाई देता है।"
+    },
     "bestTimeToVisit": "July–Oct (Waterfall) / Nov–Feb (Clear Ocean Views)",
     "duration": "2–3 Hours",
     "difficulty": "Easy",
     "accessibility": "Stairway climb to the hill viewpoint.",
     "safetyInfo": "Stay on designated pathways and stairs.",
     "photographyInfo": "Afternoon sun illuminates the curved coastline below the viewpoint.",
-    "facilities": ["Viewpoint Stairs", "Parking", "Souvenir Stalls"],
+    "facilities": [
+      "Viewpoint Stairs",
+      "Parking",
+      "Souvenir Stalls"
+    ],
     "transportation": "25 minutes south of Kolatoli along Marine Drive.",
     "accommodationTips": "Stay in Cox's Bazar or along Marine Drive.",
     "foodTips": "Small refreshment stalls at the entrance.",
     "images": [
-      { "url": "https://images.unsplash.com/photo-1589308078059-be1415eab4c3?auto=format&fit=crop&w=1400&q=80", "caption": "Coastal hills overlooking the ocean", "attribution": "Unsplash Open License" }
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Himchari_National_Park%2C_Cox%27s_Bazar%2C_Bangladesh_25.jpg/1280px-Himchari_National_Park%2C_Cox%27s_Bazar%2C_Bangladesh_25.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "caption": "Himchari National Park",
+        "attribution": "Wikimedia Commons — Himchari_National_Park,_Cox's_Bazar,_Bangladesh_25.jpg"
+      }
     ],
-    "verificationStatus": "verified",
-    "source": "Explore Bangladesh Curated Dataset",
+    "verificationStatus": "official_source",
+    "source": "Wikipedia & Wikimedia Commons",
     "lastUpdated": "2026-03-01",
-    "isMockDemo": true
+    "isMockDemo": false
   },
   {
     "id": "marine-drive",
     "slug": "coxs-bazar-marine-drive",
-    "name": { "en": "Marine Drive", "bn": "মেরিন ড্রাইভ", "hi": "मरीन ड्राइव" },
+    "name": {
+      "en": "Marine Drive",
+      "bn": "মেরিন ড্রাইভ",
+      "hi": "मरीन ड्राइव"
+    },
     "categoryId": "photography",
     "divisionId": "chattogram",
     "districtId": "coxs-bazar",
     "upazilaId": "teknaf",
-    "coordinates": { "lat": 21.1582, "lng": 92.0672 },
-    "shortDescription": { "en": "80 km scenic coastal highway linking Cox's Bazar to Teknaf between emerald hills and the sea.", "bn": "একপাশে পাহাড় আর অন্যপাশে সমুদ্র নিয়ে কক্সবাজার থেকে টেকনাফ পর্যন্ত ৮০ কিমি দৃষ্টিনন্দন সড়ক।", "hi": "पहाड़ों और समुद्र के बीच 80 किमी लंबा सुंदर तटीय मार्ग।" },
-    "description": { "en": "One of the most scenic road trips in South Asia, Marine Drive traces 80 km of coastline past Himchari, Inani, Patuartek, and Teknaf.", "bn": "হিমছড়ি, ইনানী ও পাটুয়ারটেক হয়ে টেকনাফ পর্যন্ত বিস্তৃত মেরিন ড্রাইভ রোড ট্রিপের জন্য অনন্য।", "hi": "मरीन ड्राइव रोड ट्रिप और फोटोग्राफी के लिए दक्षिण एशिया के बेहतरीन मार्गों में से एक है।" },
+    "coordinates": {
+      "lat": 21.1582,
+      "lng": 92.0672
+    },
+    "shortDescription": {
+      "en": "Cox’s Bazar–Teknaf Marine Drive (Bengali: কক্সবাজার–টেকনাফ মেরিন ড্রাইভ) is an 80 km (50 mi) long road from Cox’s Bazar to Teknaf along the Bay of Bengal and it is…",
+      "bn": "একপাশে পাহাড় আর অন্যপাশে সমুদ্র নিয়ে কক্সবাজার থেকে টেকনাফ পর্যন্ত ৮০ কিমি দৃষ্টিনন্দন সড়ক।",
+      "hi": "पहाड़ों और समुद्र के बीच 80 किमी लंबा सुंदर तटीय मार्ग।"
+    },
+    "description": {
+      "en": "Cox’s Bazar–Teknaf Marine Drive (Bengali: কক্সবাজার–টেকনাফ মেরিন ড্রাইভ) is an 80 km (50 mi) long road from Cox’s Bazar to Teknaf along the Bay of Bengal and it is the world’s longest marine drive. It was inaugurated on 6 May 2017, by the then Prime Minister Sheikh Hasina.",
+      "bn": "হিমছড়ি, ইনানী ও পাটুয়ারটেক হয়ে টেকনাফ পর্যন্ত বিস্তৃত মেরিন ড্রাইভ রোড ট্রিপের জন্য অনন্য।",
+      "hi": "मरीन ड्राइव रोड ट्रिप और फोटोग्राफी के लिए दक्षिण एशिया के बेहतरीन मार्गों में से एक है।"
+    },
     "bestTimeToVisit": "October to March",
     "duration": "Half Day Road Trip",
     "difficulty": "Easy",
     "accessibility": "Paved coastal highway accessible by car, bike, or Chander Gari.",
     "safetyInfo": "Observe speed limits and carry ID for coastal checkpoints.",
     "photographyInfo": "Sunset stops near Patuartek and Shamlapur offer iconic silhouettes of fishing boats.",
-    "facilities": ["Coastal Cafes", "Viewpoints", "Fuel Stations at Ends"],
+    "facilities": [
+      "Coastal Cafes",
+      "Viewpoints",
+      "Fuel Stations at Ends"
+    ],
     "transportation": "Hire a private car, Chander Gari, or CNG from Cox's Bazar.",
     "accommodationTips": "Boutique resorts line the road between Himchari and Inani.",
     "foodTips": "Stop at seaside cafes for fresh seafood and coffee.",
     "images": [
-      { "url": "https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=1400&q=80", "caption": "Scenic coastal road views", "attribution": "Unsplash Open License" }
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Cox%27s_bazar_marine_drive.JPG/1280px-Cox%27s_bazar_marine_drive.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "caption": "Marine Drive",
+        "attribution": "Wikimedia Commons — Cox's_bazar_marine_drive.JPG"
+      }
     ],
-    "verificationStatus": "verified",
-    "source": "Explore Bangladesh Curated Dataset",
+    "verificationStatus": "official_source",
+    "source": "Wikipedia & Wikimedia Commons",
     "lastUpdated": "2026-03-01",
-    "isMockDemo": true
+    "isMockDemo": false
   },
   {
     "id": "st-martins-island",
     "slug": "st-martins-island",
-    "name": { "en": "St. Martin's Island", "bn": "সেন্ট মার্টিন দ্বীপ", "hi": "सेंट मार्टिन द्वीप" },
+    "name": {
+      "en": "St. Martin's Island",
+      "bn": "সেন্ট মার্টিন দ্বীপ",
+      "hi": "सेंट मार्टिन द्वीप"
+    },
     "categoryId": "islands",
     "divisionId": "chattogram",
     "districtId": "coxs-bazar",
     "upazilaId": "teknaf",
-    "coordinates": { "lat": 20.6274, "lng": 92.3229 },
-    "shortDescription": { "en": "Bangladesh's only coral island, famed for turquoise water, coconut groves, and Chera Dwip.", "bn": "বাংলাদেশের একমাত্র প্রবাল দ্বীপ—নীল জল, নারকেল বাগান এবং ছেঁড়া দ্বীপের সৌন্দর্য।", "hi": "बांग्लादेश का एकमात्र प्रवाल द्वीप, फिरोजी पानी और नारियल के पेड़ों के लिए प्रसिद्ध।" },
-    "description": { "en": "Known locally as Narikel Jinjira, St. Martin's Island lies in the northeastern Bay of Bengal, offering starry night skies, coral-fringed shores, and tranquil island life.", "bn": "নারিকেল জিঞ্জিরা নামে পরিচিত সেন্ট মার্টিন দ্বীপে স্বচ্ছ নীল জল, প্রবাল পাথর ও শান্ত দ্বীপজীবন উপভোগ করা যায়।", "hi": "सेंट मार्टिन द्वीप अपने साफ नीले पानी और शांत वातावरण के लिए जाना जाता है।" },
+    "coordinates": {
+      "lat": 20.6274,
+      "lng": 92.3229
+    },
+    "shortDescription": {
+      "en": "Saint Martin's Island (Bengali: সেন্টমার্টিন দ্বীপ, romanized: Sēnṭmārṭin Dbīp) is a small coral island in the north-eastern part of the Bay of Bengal, about 9 km s…",
+      "bn": "বাংলাদেশের একমাত্র প্রবাল দ্বীপ—নীল জল, নারকেল বাগান এবং ছেঁড়া দ্বীপের সৌন্দর্য।",
+      "hi": "बांग्लादेश का एकमात्र प्रवाल द्वीप, फिरोजी पानी और नारियल के पेड़ों के लिए प्रसिद्ध।"
+    },
+    "description": {
+      "en": "Saint Martin's Island (Bengali: সেন্টমার্টিন দ্বীপ, romanized: Sēnṭmārṭin Dbīp) is a small coral island in the north-eastern part of the Bay of Bengal, about 9 km south of the tip of the Cox's Bazar-Teknaf peninsula, and forms the southernmost part of Bangladesh. It has an area of only 3 km2. A small adjoining island that is separated at high tide, called Chhera Dwip, is about 8 kilometres (5 miles) west of the northwest coast of Myanmar, at the mouth of the Naf River. St.",
+      "bn": "সেন্ট মার্টিন দ্বীপ হলো বাংলাদেশের সর্ব দক্ষিণে বঙ্গোপসাগরের উত্তর-পূর্বাংশে অবস্থিত একটি প্রবাল দ্বীপ (মাত্র ৮ বর্গকিলোমিটার)। এটি কক্সবাজার জেলার টেকনাফ হতে প্রায় ৯ কিলোমিটার দক্ষিণে ও মিয়ানমারের উপকূল হতে ৮ কিলোমিটার পশ্চিমে নাফ নদীর মোহনায় অবস্থিত। এটি নারিকেল জিঞ্জিরা, নারকেল জিঞ্জিরা, জিঞ্জিরা, জাজিরা, দারুচিনি দ্বীপ বা দেরদিউসা দ্বীপ নামেও পরিচিত। প্রচুর নারিকেল পাওয়া যায় বলে স্থানীয়ভাবে একে নারিকেল জিঞ্জিরা বলা হয়ে থাকে। বাংলাদেশের সমুদ্রপ্রেমীদের কাছে এটি ব্যাপক পরিচিত একটি নাম। বিখ্যাত লেখক, কথাসাহিত্যিক হুমায়ূন আহমেদের দারুচিনি দ্বীপ নামের পূর্ণদৈর্ঘ্য ছায়াছবির মাধ্যমে এই দ্বীপটির পরিচিতি আরো বেড়ে যায়। ০৪ জানুয়ারি, ২০২২ তারিখে বন্যপ্রাণী (সংরক্ষণ ও নিরাপত্তা) আইন ২০১২ অনুযায়ী সেন্টমার্টিন দ্বীপ সংলগ্ন বঙ্গোপসাগরের ১,৭৪৩ বর্গ কি.মি.",
+      "hi": "सेंट मार्टिन द्वीप अपने साफ नीले पानी और शांत वातावरण के लिए जाना जाता है।"
+    },
     "bestTimeToVisit": "November to February (check government seasonal visitor regulations)",
     "duration": "1–2 Days",
     "difficulty": "Moderate",
     "accessibility": "Reached by authorized tourist ships from Cox's Bazar or Teknaf during season.",
     "safetyInfo": "Avoid removing coral or littering; follow ecological conservation rules.",
     "photographyInfo": "Sunrise on the eastern beach and sunset on the western shore.",
-    "facilities": ["Eco-Cottages", "Local Bicycles", "Seafood Restaurants"],
+    "facilities": [
+      "Eco-Cottages",
+      "Local Bicycles",
+      "Seafood Restaurants"
+    ],
     "transportation": "Tourist cruise vessel from Cox's Bazar or Teknaf during permitted season.",
     "accommodationTips": "Book authorized eco-resorts in advance during peak winter months.",
     "foodTips": "Freshly caught coral fish BBQ and tender coconut water.",
     "images": [
-      { "url": "https://images.unsplash.com/photo-1559128010-7c1ad6e1b6a5?auto=format&fit=crop&w=1400&q=80", "caption": "Turquoise coral shoreline", "attribution": "Unsplash Open License" }
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/db/Saint_Martins_Island_with_boats_in_foreground.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "caption": "St. Martin's Island",
+        "attribution": "Wikimedia Commons — Saint_Martins_Island_with_boats_in_foreground.jpg"
+      }
     ],
     "has3DView": true,
     "isFeatured": true,
     "isTrending": true,
-    "verificationStatus": "verified",
-    "source": "Explore Bangladesh Curated Dataset",
+    "verificationStatus": "official_source",
+    "source": "Wikipedia & Wikimedia Commons",
     "lastUpdated": "2026-03-01",
-    "isMockDemo": true
+    "isMockDemo": false
   },
   {
     "id": "ratargul-swamp-forest",
     "slug": "ratargul-swamp-forest",
-    "name": { "en": "Ratargul Swamp Forest", "bn": "রাতারগুল জলাবন", "hi": "रातारगुल दलदली वन" },
+    "name": {
+      "en": "Ratargul Swamp Forest",
+      "bn": "রাতারগুল জলাবন",
+      "hi": "रातारगुल दलदली वन"
+    },
     "categoryId": "forests",
     "divisionId": "sylhet",
     "districtId": "sylhet",
     "upazilaId": "gowainghat",
-    "coordinates": { "lat": 25.0124, "lng": 91.9255 },
-    "shortDescription": { "en": "One of the world's rare freshwater swamp forests where wooden boats glide beneath submerged trees.", "bn": "বিশ্বের বিরল মিঠাপানির জলাবনগুলোর একটি, যেখানে বর্ষায় নৌকায় ঘুরে বেড়ানো যায়।", "hi": "दुनिया के दुर्लभ मीठे पानी के दलदली जंगलों में से एक।" },
-    "description": { "en": "Located along the Goain River in Gowainghat, Ratargul transforms during monsoon into a tranquil submerged canopy of Koroch and Hijol trees inhabited by monkeys, kingfishers, and egrets.", "bn": "গোয়াইন নদীর তীরে অবস্থিত রাতারগুল বর্ষাকালে পানির নিচে ডুবে থাকা করচ ও হিজল গাছের মায়াবী অরণ্যে পরিণত হয়।", "hi": "मानसून के दौरान रातारगुल में नाव की सवारी एक जादुई अनुभव है।" },
+    "coordinates": {
+      "lat": 25.0124,
+      "lng": 91.9255
+    },
+    "shortDescription": {
+      "en": "Ratargul Swamp Forest (Bengali: রাতারগুল জলাবন) is a freshwater swamp forest located in Gowain River, Fatehpur Union, Gowainghat, Sylhet, Bangladesh.",
+      "bn": "বিশ্বের বিরল মিঠাপানির জলাবনগুলোর একটি, যেখানে বর্ষায় নৌকায় ঘুরে বেড়ানো যায়।",
+      "hi": "दुनिया के दुर्लभ मीठे पानी के दलदली जंगलों में से एक।"
+    },
+    "description": {
+      "en": "Ratargul Swamp Forest (Bengali: রাতারগুল জলাবন) is a freshwater swamp forest located in Gowain River, Fatehpur Union, Gowainghat, Sylhet, Bangladesh. Ratargul was once thought to be the only swamp forest in Bangladesh, and one of the few freshwater swamp forests in the world. Later, more swamp forests namely Jugirkandi Mayabon, Bujir Bon and Lokkhi Baor swamp forest were discovered in Bangladesh. Its area is 3,325.61 acres (1,345.83 ha), including 504 acres (204 ha) declared as the animal sanctuary in 2015.",
+      "bn": "রাতারগুল জলাবন সিলেটের গোয়াইনঘাটে অবস্থিত বাংলাদেশের একটি মিঠাপানির জলাবন। একসময় বাংলাদেশের একমাত্র জলাবন হিসেবে মনে করা হতো রাতারগুলকে। তবে পরবর্তীতে জুগিরকান্দি মায়াবন, বুজির বন ও লক্ষ্মী বাওড় জলাবন নামে আরও জলাবন বাংলাদেশে খোঁজ মিলে। পৃথিবীতে মিঠাপানির যে ২২টি মাত্র জলাবন আছে, “রাতারগুল জলাবন” তার মধ্যে অন্যতম। এই জলাবনের আয়তন ৩,৩২৫.৬১ একর। একে রাতারগুল সোয়াম্প ফরেস্ট হিসাবেও অভিহিত করা হয়ে থাকে। এর ৫০৪ একর এলাকাকে বাংলাদেশ সরকার ১৯৭৩ সালে বন্যপ্রাণীর অভয়ারণ্য হিসেবে ঘোষণা করে। এছাড়াও ৩১ মে ২০১৫ তারিখে বাংলাদেশের বন অধিদপ্তর ২০৪.২৫ হেক্টর বনভুমিকে বিশেষ জীববৈচিত্র্য সংরক্ষণ এলাকা হিসবে ঘোষণা করে। এই এলাকাকে বিশেষ জীববৈচিত্র্য সংরক্ষণ এলাকা (রাতারগুল) হিসাবেও উল্লেখ করা হয়ে থাকে।",
+      "hi": "मानसून के दौरान रातारगुल में नाव की सवारी एक जादुई अनुभव है।"
+    },
     "bestTimeToVisit": "July to October (Monsoon peak for boat navigation)",
     "duration": "3–4 Hours",
     "difficulty": "Easy",
     "accessibility": "Country wooden boats depart from Chowrangi Ghat and Motorghat.",
     "safetyInfo": "Wear life jackets on boats and avoid disturbing wildlife or playing loud music.",
     "photographyInfo": "Early morning mist through the submerged branches creates mirror reflections.",
-    "facilities": ["Watchtower", "Boat Ghat", "Local Tea Stalls"],
+    "facilities": [
+      "Watchtower",
+      "Boat Ghat",
+      "Local Tea Stalls"
+    ],
     "transportation": "1 hour north of Sylhet city by CNG or car.",
     "accommodationTips": "Stay in Sylhet city hotels.",
     "foodTips": "Local snacks at ghat; full dining in Sylhet city.",
     "images": [
-      { "url": "https://images.unsplash.com/photo-1448375240586-882707db888b?auto=format&fit=crop&w=1400&q=80", "caption": "Lush submerged freshwater canopy", "attribution": "Unsplash Open License" }
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/%E0%A6%AA%E0%A6%BE%E0%A6%A8%E0%A6%BF%E0%A6%A4%E0%A7%87_%E0%A6%A8%E0%A6%BF%E0%A6%AE%E0%A6%9C%E0%A7%8D%E0%A6%9C%E0%A6%BF%E0%A6%A4_%E0%A6%B0%E0%A6%BE%E0%A6%A4%E0%A6%BE%E0%A6%B0%E0%A6%97%E0%A7%81%E0%A6%B2_%E0%A6%9C%E0%A6%B2%E0%A6%BE%E0%A6%AC%E0%A6%A8%E0%A7%87%E0%A6%B0_%E0%A6%97%E0%A6%BE%E0%A6%9B.jpg/1280px-%E0%A6%AA%E0%A6%BE%E0%A6%A8%E0%A6%BF%E0%A6%A4%E0%A7%87_%E0%A6%A8%E0%A6%BF%E0%A6%AE%E0%A6%9C%E0%A7%8D%E0%A6%9C%E0%A6%BF%E0%A6%A4_%E0%A6%B0%E0%A6%BE%E0%A6%A4%E0%A6%BE%E0%A6%B0%E0%A6%97%E0%A7%81%E0%A6%B2_%E0%A6%9C%E0%A6%B2%E0%A6%BE%E0%A6%AC%E0%A6%A8%E0%A7%87%E0%A6%B0_%E0%A6%97%E0%A6%BE%E0%A6%9B.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "caption": "Ratargul Swamp Forest",
+        "attribution": "Wikimedia Commons — পানিতে_নিমজ্জিত_রাতারগুল_জলাবনের_গাছ.jpg"
+      }
     ],
     "has3DView": true,
     "isFeatured": true,
     "isTrending": true,
-    "verificationStatus": "verified",
-    "source": "Explore Bangladesh Curated Dataset",
+    "verificationStatus": "official_source",
+    "source": "Wikipedia & Wikimedia Commons",
     "lastUpdated": "2026-03-01",
-    "isMockDemo": true
+    "isMockDemo": false
   },
   {
     "id": "jaflong",
     "slug": "jaflong",
-    "name": { "en": "Jaflong", "bn": "জাফলং", "hi": "जाफलोंग" },
+    "name": {
+      "en": "Jaflong",
+      "bn": "জাফলং",
+      "hi": "जाफलोंग"
+    },
     "categoryId": "rivers",
     "divisionId": "sylhet",
     "districtId": "sylhet",
     "upazilaId": "gowainghat",
-    "coordinates": { "lat": 25.1634, "lng": 92.0175 },
-    "shortDescription": { "en": "Crystal Piyain River, rolling stone beds, Khasi villages, and dramatic Meghalaya mountain backdrops.", "bn": "স্বচ্ছ পিয়াইন নদী, পাথরের বিছানা, খাসিয়া পল্লী এবং মেঘালয় পাহাড়ের অপরূপ দৃশ্য।", "hi": "क्रिस्टल पियाइन नदी और मेघालय पहाड़ियों का मनमोहक दृश्य।" },
-    "description": { "en": "Situated at the foot of the Meghalaya hills, Jaflong is celebrated for the Dauki suspension bridge vista, Sangram Punji waterfall, and indigenous Khasi betel-leaf gardens.", "bn": "মেঘালয় পাহাড়ের পাদদেশে অবস্থিত জাফলং-এ রয়েছে জিরো পয়েন্ট, সংগ্রামপুঞ্জি ঝর্ণা ও খাসিয়া পল্লী।", "hi": "जाफलोंग अपने पत्थरों के तट और पहाड़ी झरनों के लिए प्रसिद्ध है।" },
+    "coordinates": {
+      "lat": 25.1634,
+      "lng": 92.0175
+    },
+    "shortDescription": {
+      "en": "Jaflong (Bengali: জাফলং) is a hill station and tourist destination in the Division of Sylhet, Bangladesh.",
+      "bn": "স্বচ্ছ পিয়াইন নদী, পাথরের বিছানা, খাসিয়া পল্লী এবং মেঘালয় পাহাড়ের অপরূপ দৃশ্য।",
+      "hi": "क्रिस्टल पियाइन नदी और मेघालय पहाड़ियों का मनमोहक दृश्य।"
+    },
+    "description": {
+      "en": "Jaflong (Bengali: জাফলং) is a hill station and tourist destination in the Division of Sylhet, Bangladesh. It is located in Gowainghat Upazila of Sylhet District and is situated at the border between Bangladesh and the Indian state of Meghalaya, overshadowed by subtropical mountains and rainforests. It is known for its stone collections and is home of the Khasi tribe.",
+      "bn": "জাফলং, বাংলাদেশের সিলেটের গোয়াইনঘাট উপজেলার অন্তর্গত, একটি পর্যটনস্থল। জাফলং প্রকৃতি প্রেমীদের কাছে প্রকৃতি কন্যা হিসাবে সুপরিচিত। জাফলং, সিলেট শহর থেকে ৬২ কিলোমিটার উত্তর-পূর্ব দিকে, ভারতের মেঘালয় সীমান্ত ঘেঁষে খাসিয়া-জৈন্তা পাহাড়ের পাদদেশে অবস্থিত, এবং এখানে পাহাড় আর নদীর অপূর্ব সম্মিলন বলে এই এলাকা বাংলাদেশের অন্যতম একটি পর্যটনস্থল হিসেবে পরিচিত। পর্যটনের সাথে জাফলং পাথরের জন্যও বিখ্যাত। শ্রমজীবী মানুষেরা পাথরের কাজ করে জীবিকা নির্বাহ করে আসছে সেই বহু বছর যাবত৷",
+      "hi": "जाफलोंग अपने पत्थरों के तट और पहाड़ी झरनों के लिए प्रसिद्ध है।"
+    },
     "bestTimeToVisit": "July–Oct (Waterfalls) / Nov–Feb (Clear Crystal Water)",
     "duration": "Half to Full Day",
     "difficulty": "Easy",
     "accessibility": "Direct highway access from Sylhet city.",
     "safetyInfo": "Respect international border markers at Zero Point and avoid deep river currents.",
     "photographyInfo": "Morning sunlight over the Dauki hills and clear river pebbles.",
-    "facilities": ["Boat Crossings", "Restaurants", "Parking"],
+    "facilities": [
+      "Boat Crossings",
+      "Restaurants",
+      "Parking"
+    ],
     "transportation": "1.5–2 hours from Sylhet via Tamabil Highway.",
     "accommodationTips": "Resorts near Jaflong or stay in Sylhet city.",
     "foodTips": "Try Sylheti rice meals at Jaflong Zero Point restaurants.",
     "images": [
-      { "url": "https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=1400&q=80", "caption": "Foothill river and stone banks", "attribution": "Unsplash Open License" }
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/6/66/Boat_in_river%2C_Bangladesh.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "caption": "Jaflong",
+        "attribution": "Wikimedia Commons — Boat_in_river,_Bangladesh.jpg"
+      }
     ],
     "isFeatured": true,
-    "verificationStatus": "verified",
-    "source": "Explore Bangladesh Curated Dataset",
+    "verificationStatus": "official_source",
+    "source": "Wikipedia & Wikimedia Commons",
     "lastUpdated": "2026-03-01",
-    "isMockDemo": true
+    "isMockDemo": false
   },
   {
     "id": "lalakhal",
     "slug": "lalakhal",
-    "name": { "en": "Lalakhal", "bn": "লালাখাল", "hi": "लालाखाल" },
+    "name": {
+      "en": "Lalakhal",
+      "bn": "লালাখাল",
+      "hi": "लालाखाल"
+    },
     "categoryId": "rivers",
     "divisionId": "sylhet",
     "districtId": "sylhet",
-    "coordinates": { "lat": 25.1070, "lng": 92.1812 },
-    "shortDescription": { "en": "Serene emerald-blue Shari River winding between tea estates and misty hills in Jaintiapur.", "bn": "জৈন্তাপুরের নীল-সবুজ স্বচ্ছ পানির সারি নদী ও শান্ত চা-বাগানের অপূর্ব মেলবন্ধন।", "hi": "नीले-हरे पानी की शांत नदी और चाय के बागान।" },
-    "description": { "en": "Famous for its remarkable blue-green water color, Lalakhal offers peaceful wooden boat rides along the Shari River toward the Meghalaya border.", "bn": "স্বচ্ছ নীল-সবুজ পানির জন্য বিখ্যাত লালাখালে নৌকা ভ্রমণ ও সূর্যাস্ত উপভোগ করা যায়।", "hi": "लालाखाल अपने साफ फिरोजी पानी और शांत नाव यात्रा के लिए प्रसिद्ध है।" },
+    "coordinates": {
+      "lat": 25.107,
+      "lng": 92.1812
+    },
+    "shortDescription": {
+      "en": "Lalakhal (Bengali: লালাখাল) is a tourist spot in Jaintiapur, Sylhet District, Bangladesh.",
+      "bn": "জৈন্তাপুরের নীল-সবুজ স্বচ্ছ পানির সারি নদী ও শান্ত চা-বাগানের অপূর্ব মেলবন্ধন।",
+      "hi": "नीले-हरे पानी की शांत नदी और चाय के बागान।"
+    },
+    "description": {
+      "en": "Lalakhal (Bengali: লালাখাল) is a tourist spot in Jaintiapur, Sylhet District, Bangladesh. The place is known for its beautiful bluish water. Lalakhal is a wide channel in the Sharee River near the Tamabil road. The river is not very deep but one of the major sources of sand in Sylhet.",
+      "bn": "স্বচ্ছ নীল-সবুজ পানির জন্য বিখ্যাত লালাখালে নৌকা ভ্রমণ ও সূর্যাস্ত উপভোগ করা যায়।",
+      "hi": "लालाखाल अपने साफ फिरोजी पानी और शांत नाव यात्रा के लिए प्रसिद्ध है।"
+    },
     "bestTimeToVisit": "November to March (most vivid blue-green water)",
     "duration": "3–4 Hours",
     "difficulty": "Easy",
     "accessibility": "Reached via Sarighat on the Sylhet–Tamabil road.",
     "safetyInfo": "Use life jackets during river cruises.",
     "photographyInfo": "Midday sunlight brings out the striking turquoise hue of the water.",
-    "facilities": ["Boat Rental at Sarighat", "Tea Garden Viewpoint", "Riverside Resort"],
+    "facilities": [
+      "Boat Rental at Sarighat",
+      "Tea Garden Viewpoint",
+      "Riverside Resort"
+    ],
     "transportation": "1.5 hours from Sylhet city by car or bus to Sarighat.",
     "accommodationTips": "Nazimgarh Wilderness Resort nearby or hotels in Sylhet.",
     "foodTips": "Local snacks at Sarighat.",
     "images": [
-      { "url": "https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=1400&q=80", "caption": "Emerald river winding through hills", "attribution": "Unsplash Open License" }
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/6/63/%E0%A6%B2%E0%A6%BE%E0%A6%B2%E0%A6%BE%E0%A6%96%E0%A6%BE%E0%A6%B2.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "caption": "Lalakhal",
+        "attribution": "Wikimedia Commons — লালাখাল.png"
+      }
     ],
-    "verificationStatus": "verified",
-    "source": "Explore Bangladesh Curated Dataset",
+    "verificationStatus": "official_source",
+    "source": "Wikipedia & Wikimedia Commons",
     "lastUpdated": "2026-03-01",
-    "isMockDemo": true
+    "isMockDemo": false
   },
   {
     "id": "bichanakandi",
     "slug": "bichanakandi",
-    "name": { "en": "Bichanakandi", "bn": "বিছানাকান্দি", "hi": "बिछानाकंदी" },
+    "name": {
+      "en": "Bichanakandi",
+      "bn": "বিছানাকান্দি",
+      "hi": "बिछानाकंदी"
+    },
     "categoryId": "rivers",
     "divisionId": "sylhet",
     "districtId": "sylhet",
     "upazilaId": "gowainghat",
-    "coordinates": { "lat": 25.1705, "lng": 91.8832 },
-    "shortDescription": { "en": "Where mountain streams cascade over smooth boulders beneath towering Meghalaya clouds.", "bn": "মেঘালয় পাহাড় থেকে নেমে আসা স্বচ্ছ ঝর্ণাধারা ও পাথুরে নদীর মিলনস্থল।", "hi": "पहाड़ी झरनों और चिकने पत्थरों का अद्भुत संगम।" },
-    "description": { "en": "Bichanakandi sits in a natural amphitheater of hills where cool streams flow over layers of river stones—especially breathtaking during monsoon.", "bn": "চারপাশে পাহাড় আর নিচে স্বচ্ছ ঠান্ডা পানির স্রোত বিছানাকান্দিকে ভ্রমণকারীদের স্বপ্নের গন্তব্যে পরিণত করেছে।", "hi": "बिछानाकंदी मानसून में बेहद खूबसूरत दिखता है।" },
+    "coordinates": {
+      "lat": 25.1705,
+      "lng": 91.8832
+    },
+    "shortDescription": {
+      "en": "Bichnakandi (Bengali: বিছানাকান্দি, romanized: Bichhanakandi), also known as Bisnakandi, is a village in Rustompur Union, Gowainghat Upazila of Bangladesh's Sylhet…",
+      "bn": "মেঘালয় পাহাড় থেকে নেমে আসা স্বচ্ছ ঝর্ণাধারা ও পাথুরে নদীর মিলনস্থল।",
+      "hi": "पहाड़ी झरनों और चिकने पत्थरों का अद्भुत संगम।"
+    },
+    "description": {
+      "en": "Bichnakandi (Bengali: বিছানাকান্দি, romanized: Bichhanakandi), also known as Bisnakandi, is a village in Rustompur Union, Gowainghat Upazila of Bangladesh's Sylhet District. In recent years, there has been an influx of tourists to its river.",
+      "bn": "চারপাশে পাহাড় আর নিচে স্বচ্ছ ঠান্ডা পানির স্রোত বিছানাকান্দিকে ভ্রমণকারীদের স্বপ্নের গন্তব্যে পরিণত করেছে।",
+      "hi": "बिछानाकंदी मानसून में बेहद खूबसूरत दिखता है।"
+    },
     "bestTimeToVisit": "June to October",
     "duration": "Half Day",
     "difficulty": "Moderate",
     "accessibility": "Road to Hadarpar Bazar followed by a 20-minute country boat ride.",
     "safetyInfo": "Stones can be slippery; avoid sudden flash currents in heavy rain.",
     "photographyInfo": "Low-angle shots along the rushing water with misty peaks behind.",
-    "facilities": ["Boat Ghat at Hadarpar", "Local Eateries"],
+    "facilities": [
+      "Boat Ghat at Hadarpar",
+      "Local Eateries"
+    ],
     "transportation": "2 hours from Sylhet city to Hadarpar, then engine boat.",
     "accommodationTips": "Day trip from Sylhet city.",
     "foodTips": "Local Sylheti rice meals at Hadarpar Bazar.",
     "images": [
-      { "url": "https://images.unsplash.com/photo-1432405972618-c60b0225b8f9?auto=format&fit=crop&w=1400&q=80", "caption": "Mountain stream over river boulders", "attribution": "Unsplash Open License" }
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/%E0%A6%AC%E0%A6%BF%E0%A6%9B%E0%A6%BE%E0%A6%A8%E0%A6%BE%E0%A6%95%E0%A6%BE%E0%A6%A8%E0%A7%8D%E0%A6%A6%E0%A6%BF_%2828864203963%29.jpg/1280px-%E0%A6%AC%E0%A6%BF%E0%A6%9B%E0%A6%BE%E0%A6%A8%E0%A6%BE%E0%A6%95%E0%A6%BE%E0%A6%A8%E0%A7%8D%E0%A6%A6%E0%A6%BF_%2828864203963%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "caption": "Bichanakandi",
+        "attribution": "Wikimedia Commons — বিছানাকান্দি_(28864203963).jpg"
+      }
     ],
-    "verificationStatus": "verified",
-    "source": "Explore Bangladesh Curated Dataset",
+    "verificationStatus": "official_source",
+    "source": "Wikipedia & Wikimedia Commons",
     "lastUpdated": "2026-03-01",
-    "isMockDemo": true
+    "isMockDemo": false
   },
   {
     "id": "sreemangal-tea-gardens",
     "slug": "sreemangal-tea-gardens",
-    "name": { "en": "Sreemangal Tea Gardens", "bn": "শ্রীমঙ্গল চা বাগান", "hi": "श्रीमंगल चाय बागान" },
+    "name": {
+      "en": "Sreemangal Tea Gardens",
+      "bn": "শ্রীমঙ্গল চা বাগান",
+      "hi": "श्रीमंगल चाय बागान"
+    },
     "categoryId": "tea-gardens",
     "divisionId": "sylhet",
     "districtId": "moulvibazar",
     "upazilaId": "sreemangal",
-    "coordinates": { "lat": 24.3065, "lng": 91.7296 },
-    "shortDescription": { "en": "Endless emerald tea terraces, Lawachara rainforest trails, and the famous Seven Layer Tea.", "bn": "বিস্তীর্ণ সবুজ চা-বাগান, লাউয়াছড়া বন এবং বিখ্যাত সাতরঙা চায়ের রাজধানী।", "hi": "हरे-भरे चाय बागान और प्रसिद्ध सात परत वाली चाय की राजधानी।" },
-    "description": { "en": "Sreemangal offers cycling and walking through manicured tea estates, Hoolock gibbon spotting in Lawachara National Park, and birdwatching at Baikka Beel.", "bn": "চা-বাগানের মাঝে হাঁটা, সাইক্লিং, লাউয়াছড়ায় বন্যপ্রাণী দেখা এবং নীলকণ্ঠ কেবিনে সাতরঙা চা পানের জন্য শ্রীমঙ্গল অতুলনীয়।", "hi": "श्रीमंगल में चाय बागानों की सैर और लावाछड़ा वन्यजीव दर्शन का आनंद लें।" },
+    "coordinates": {
+      "lat": 24.3065,
+      "lng": 91.7296
+    },
+    "shortDescription": {
+      "en": "Sreemangal (Bengali: শ্রীমঙ্গল, romanized: Srimongol) is an upazila of Moulvibazar District in Sylhet Division, Bangladesh.",
+      "bn": "বিস্তীর্ণ সবুজ চা-বাগান, লাউয়াছড়া বন এবং বিখ্যাত সাতরঙা চায়ের রাজধানী।",
+      "hi": "हरे-भरे चाय बागान और प्रसिद्ध सात परत वाली चाय की राजधानी।"
+    },
+    "description": {
+      "en": "Sreemangal (Bengali: শ্রীমঙ্গল, romanized: Srimongol) is an upazila of Moulvibazar District in Sylhet Division, Bangladesh. It is located at the southwest of the district, and borders the Habiganj District to the west and the Indian state of Tripura to the south. Sreemangal is often referred to as the 'tea capital' of Bangladesh, and is most famous for its tea fields. Other than tea, the rubber, pineapple, wood, betel, and lemon industries also exist in the upazila.",
+      "bn": "চা-বাগানের মাঝে হাঁটা, সাইক্লিং, লাউয়াছড়ায় বন্যপ্রাণী দেখা এবং নীলকণ্ঠ কেবিনে সাতরঙা চা পানের জন্য শ্রীমঙ্গল অতুলনীয়।",
+      "hi": "श्रीमंगल में चाय बागानों की सैर और लावाछड़ा वन्यजीव दर्शन का आनंद लें।"
+    },
     "bestTimeToVisit": "October to March",
     "duration": "2 Days",
     "difficulty": "Easy",
     "accessibility": "Excellent train and highway connectivity from Dhaka.",
     "safetyInfo": "Respect private tea estate boundaries and obtain permission before entering plantation paths.",
     "photographyInfo": "Early morning mist over the tea slopes with shade trees.",
-    "facilities": ["Resorts", "Tea Cafes", "Cycle Rentals", "Forest Guides"],
+    "facilities": [
+      "Resorts",
+      "Tea Cafes",
+      "Cycle Rentals",
+      "Forest Guides"
+    ],
     "transportation": "4.5–5 hours by intercity train or AC bus from Dhaka.",
     "accommodationTips": "Range from Grand Sultan Resort to cozy eco-cottages.",
     "foodTips": "Must try Nilkantha Seven Layer Tea and local lemon tea.",
     "images": [
-      { "url": "https://images.unsplash.com/photo-1596401057633-54a8fe8ef647?auto=format&fit=crop&w=1400&q=80", "caption": "Rolling emerald tea plantations", "attribution": "Unsplash Open License" }
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Sreemangal_tea_garden_2017-08-20.jpg/1280px-Sreemangal_tea_garden_2017-08-20.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "caption": "Sreemangal Tea Gardens",
+        "attribution": "Wikimedia Commons — Sreemangal_tea_garden_2017-08-20.jpg"
+      }
     ],
     "has3DView": true,
     "isFeatured": true,
     "isTrending": true,
-    "verificationStatus": "verified",
-    "source": "Explore Bangladesh Curated Dataset",
+    "verificationStatus": "official_source",
+    "source": "Wikipedia & Wikimedia Commons",
     "lastUpdated": "2026-03-01",
-    "isMockDemo": true
+    "isMockDemo": false
   },
   {
     "id": "madhabkunda-waterfall",
     "slug": "madhabkunda-waterfall",
-    "name": { "en": "Madhabkunda Waterfall", "bn": "মাধবকুণ্ড জলপ্রপাত", "hi": "माधबकुंडा झरना" },
+    "name": {
+      "en": "Madhabkunda Waterfall",
+      "bn": "মাধবকুণ্ড জলপ্রপাত",
+      "hi": "माधबकुंडा झरना"
+    },
     "categoryId": "waterfalls",
     "divisionId": "sylhet",
     "districtId": "moulvibazar",
-    "coordinates": { "lat": 24.6391, "lng": 92.2229 },
-    "shortDescription": { "en": "One of Bangladesh's tallest accessible waterfalls plunging ~200 feet into a lush forest gorge.", "bn": "প্রায় ২০০ ফুট উঁচু থেকে গড়িয়ে পড়া বাংলাদেশের অন্যতম বৃহৎ প্রাকৃতিক জলপ্রপাত।", "hi": "लगभग 200 फीट ऊंचाई से गिरने वाला बांग्लादेश का प्रमुख झरना।" },
-    "description": { "en": "Set inside Madhabkunda Eco Park in Barlekha, this dramatic waterfall is surrounded by mossy cliffs, betel vines, and forested trails.", "bn": "বড়লেখার মাধবকুণ্ড ইকো পার্কে অবস্থিত এই জলপ্রপাত বর্ষাকালে পূর্ণ যৌবন লাভ করে।", "hi": "माधबकुंडा इको पार्क में स्थित यह झरना मानसून में अद्भुत दिखता है।" },
+    "coordinates": {
+      "lat": 24.6391,
+      "lng": 92.2229
+    },
+    "shortDescription": {
+      "en": "Madhabkunda Waterfall (Bengali: মাধবকুন্ড জলপ্রপাত) is one of the highest waterfalls in Bangladesh.",
+      "bn": "প্রায় ২০০ ফুট উঁচু থেকে গড়িয়ে পড়া বাংলাদেশের অন্যতম বৃহৎ প্রাকৃতিক জলপ্রপাত।",
+      "hi": "लगभग 200 फीट ऊंचाई से गिरने वाला बांग्लादेश का प्रमुख झरना।"
+    },
+    "description": {
+      "en": "Madhabkunda Waterfall (Bengali: মাধবকুন্ড জলপ্রপাত) is one of the highest waterfalls in Bangladesh. Situated in Barlekha Upazila of Moulvibazar District, the waterfall is a popular tourist spot in Bangladesh. The forest, streams, and ecological park in the vicinity attract numerous tourists for picnics and day trips. The area holds significance for Hindus, with a nearby temple where Hindu rituals are performed annually, accompanied by a fair.",
+      "bn": "বড়লেখার মাধবকুণ্ড ইকো পার্কে অবস্থিত এই জলপ্রপাত বর্ষাকালে পূর্ণ যৌবন লাভ করে।",
+      "hi": "माधबकुंडा इको पार्क में स्थित यह झरना मानसून में अद्भुत दिखता है।"
+    },
     "bestTimeToVisit": "July to October",
     "duration": "3 Hours",
     "difficulty": "Easy",
     "accessibility": "Paved walkway from eco-park entrance to waterfall viewpoint.",
     "safetyInfo": "Do not climb wet rocks or enter the deep plunge pool.",
     "photographyInfo": "Use a slow shutter speed on overcast monsoon mornings.",
-    "facilities": ["Eco Park Walkway", "Parking", "Restrooms", "Food Stalls"],
+    "facilities": [
+      "Eco Park Walkway",
+      "Parking",
+      "Restrooms",
+      "Food Stalls"
+    ],
     "transportation": "1.5 hours by road from Kulaura railway station or 2 hours from Sylhet.",
     "accommodationTips": "Stay in Sreemangal or Sylhet city.",
     "foodTips": "Local Sylheti meals available near the eco-park gate.",
     "images": [
-      { "url": "https://images.unsplash.com/photo-1432405972618-c60b0225b8f9?auto=format&fit=crop&w=1400&q=80", "caption": "Cascading forest waterfall", "attribution": "Unsplash Open License" }
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Madhabkund_Water_Fall.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "caption": "Madhabkunda Waterfall",
+        "attribution": "Wikimedia Commons — Madhabkund_Water_Fall.JPG"
+      }
     ],
-    "verificationStatus": "verified",
-    "source": "Explore Bangladesh Curated Dataset",
+    "verificationStatus": "official_source",
+    "source": "Wikipedia & Wikimedia Commons",
     "lastUpdated": "2026-03-01",
-    "isMockDemo": true
+    "isMockDemo": false
   },
   {
     "id": "sajek-valley",
     "slug": "sajek-valley",
-    "name": { "en": "Sajek Valley", "bn": "সাজেক ভ্যালি", "hi": "साजेक वैली" },
+    "name": {
+      "en": "Sajek Valley",
+      "bn": "সাজেক ভ্যালি",
+      "hi": "साजेक वैली"
+    },
     "categoryId": "mountains",
     "divisionId": "chattogram",
     "districtId": "rangamati",
-    "coordinates": { "lat": 23.3820, "lng": 92.2938 },
-    "shortDescription": { "en": "The Roof of Rangamati where morning clouds drift through wooden hillside cottages at 1,800 ft.", "bn": "মেঘের রাজ্য সাজেক—পাহাড়ের চূড়ায় কাঠের কটেজ আর সকালের শুভ্র মেঘের সমুদ্র।", "hi": "बादलों की घाटी साजेक—1,800 फीट की ऊंचाई पर खूबसूरत पहाड़ी दृश्य।" },
-    "description": { "en": "Perched on the Kasalong mountain range in Baghaichhari, Sajek Valley is celebrated for sunrise above a sea of clouds, Konglak Para peak, and starlit hill nights.", "bn": "রাঙ্গামাটির বাঘাইছড়িতে অবস্থিত সাজেক ভ্যালি মেঘের ভেলা, কংলাক পাড়া ও হেলিপ্যাড সূর্যাস্তের জন্য বিখ্যাত।", "hi": "साजेक वैली अपने सूर्योदय, बादलों के समुद्र और कोंगलक पारा के लिए प्रसिद्ध है।" },
+    "coordinates": {
+      "lat": 23.382,
+      "lng": 92.2938
+    },
+    "shortDescription": {
+      "en": "Sajek Valley (Bengali: সাজেক উপত্যকা) is a popular tourist spot in Bangladesh, situated among the hills of the Kasalong range of mountains in the northern area of t…",
+      "bn": "মেঘের রাজ্য সাজেক—পাহাড়ের চূড়ায় কাঠের কটেজ আর সকালের শুভ্র মেঘের সমুদ্র।",
+      "hi": "बादलों की घाटी साजेक—1,800 फीट की ऊंचाई पर खूबसूरत पहाड़ी दृश्य।"
+    },
+    "description": {
+      "en": "Sajek Valley (Bengali: সাজেক উপত্যকা) is a popular tourist spot in Bangladesh, situated among the hills of the Kasalong range of mountains in the northern area of the Chittagong Hill Tracts. Referred to as the \"Queen of Hills\" and the \"Roof of Rangamati\", the valley is known for its greenery and dense forests, situated at an elevation of 1,800 feet (550 m) above sea level.",
+      "bn": "রাঙ্গামাটির বাঘাইছড়িতে অবস্থিত সাজেক ভ্যালি মেঘের ভেলা, কংলাক পাড়া ও হেলিপ্যাড সূর্যাস্তের জন্য বিখ্যাত।",
+      "hi": "साजेक वैली अपने सूर्योदय, बादलों के समुद्र और कोंगलक पारा के लिए प्रसिद्ध है।"
+    },
     "bestTimeToVisit": "September to February",
     "duration": "2 Days / 1 Night",
     "difficulty": "Moderate",
     "accessibility": "Accessed via Khagrachhari town by escorted Chander Gari convoy.",
     "safetyInfo": "Follow scheduled security escort timings from Baghaihat checkpoint; carry NID.",
     "photographyInfo": "5:30 AM at Helipad or Konglak Para for golden sunrise over cloud valleys.",
-    "facilities": ["Hilltop Resorts", "Local Restaurants", "Helipad Viewpoint"],
+    "facilities": [
+      "Hilltop Resorts",
+      "Local Restaurants",
+      "Helipad Viewpoint"
+    ],
     "transportation": "Overnight bus Dhaka to Khagrachhari, then 2.5–3 hrs Chander Gari to Sajek.",
     "accommodationTips": "Book valley-view wooden cottages early for weekends.",
     "foodTips": "Try Bamboo Chicken and traditional hill rice platters.",
     "images": [
-      { "url": "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=1400&q=80", "caption": "Misty mountain ridges above the clouds", "attribution": "Unsplash Open License" }
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Sajek_Valley_2_%28cropped%29.jpg/1280px-Sajek_Valley_2_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "caption": "Sajek Valley",
+        "attribution": "Wikimedia Commons — Sajek_Valley_2_(cropped).jpg"
+      }
     ],
     "has3DView": true,
     "has360Panorama": true,
-    "panoramaImageUrl": "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=2400&q=80",
+    "panoramaImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Sajek_Valley_2_%28cropped%29.jpg/1280px-Sajek_Valley_2_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "isFeatured": true,
     "isTrending": true,
-    "verificationStatus": "verified",
-    "source": "Explore Bangladesh Curated Dataset",
+    "verificationStatus": "official_source",
+    "source": "Wikipedia & Wikimedia Commons",
     "lastUpdated": "2026-03-01",
-    "isMockDemo": true
+    "isMockDemo": false
   },
   {
     "id": "nilgiri-bandarban",
     "slug": "nilgiri-hills",
-    "name": { "en": "Nilgiri Hills", "bn": "নীলগিরি", "hi": "नीलगिरी पहाड़ियां" },
+    "name": {
+      "en": "Nilgiri Hills",
+      "bn": "নীলগিরি",
+      "hi": "नीलगिरी पहाड़ियां"
+    },
     "categoryId": "mountains",
     "divisionId": "chattogram",
     "districtId": "bandarban",
-    "coordinates": { "lat": 21.9114, "lng": 92.3238 },
-    "shortDescription": { "en": "High-altitude mountain resort at ~2,200 ft overlooking the winding Sangu River and cloud valleys.", "bn": "প্রায় ২,২০০ ফুট উচ্চতায় মেঘ ছোঁয়ার অভিজ্ঞতা ও সাঙ্গু নদীর প্যানোরামিক দৃশ্য।", "hi": "2,200 फीट की ऊंचाई से सांगु नदी और बादलों का मनोरम दृश्य।" },
-    "description": { "en": "Often called the Darjeeling of Bengal, Nilgiri stands 47 km south of Bandarban town along the scenic Thanchi road, offering sweeping views of layered green ranges.", "bn": "বান্দরবান শহর থেকে ৪৭ কিমি দক্ষিণে অবস্থিত নীলগিরি বাংলাদেশের অন্যতম সর্বোচ্চ পর্যটন কেন্দ্র।", "hi": "नीलगिरी बंदरबन का सबसे लोकप्रिय पर्वतीय स्थल है।" },
+    "coordinates": {
+      "lat": 21.9114,
+      "lng": 92.3238
+    },
+    "shortDescription": {
+      "en": "Bandarban District (Bengali: বান্দরবান জেলা), officially Bandarban Hill District, is a district in South-Eastern Bangladesh, and a part of the Chittagong Division.",
+      "bn": "প্রায় ২,২০০ ফুট উচ্চতায় মেঘ ছোঁয়ার অভিজ্ঞতা ও সাঙ্গু নদীর প্যানোরামিক দৃশ্য।",
+      "hi": "2,200 फीट की ऊंचाई से सांगु नदी और बादलों का मनोरम दृश्य।"
+    },
+    "description": {
+      "en": "Bandarban District (Bengali: বান্দরবান জেলা), officially Bandarban Hill District, is a district in South-Eastern Bangladesh, and a part of the Chittagong Division. It is one of the three hill districts of Bangladesh and a part of the Chittagong Hill Tracts, the others being Rangamati District and Khagrachhari District. Bandarban district (4,479 km2) is not only the most remote district of the country, but also the least populous (population 388,000). There is an army contingent at Bandarban Cantonment.",
+      "bn": "বান্দরবান শহর থেকে ৪৭ কিমি দক্ষিণে অবস্থিত নীলগিরি বাংলাদেশের অন্যতম সর্বোচ্চ পর্যটন কেন্দ্র।",
+      "hi": "नीलगिरी बंदरबन का सबसे लोकप्रिय पर्वतीय स्थल है।"
+    },
     "bestTimeToVisit": "September to February",
     "duration": "Half Day or Overnight",
     "difficulty": "Easy",
     "accessibility": "Paved mountain road via Chimbuk; 4x4 Chander Gari recommended.",
     "safetyInfo": "Mountain road has steep hairpins; travel with experienced local drivers.",
     "photographyInfo": "Early morning cloud inversions fill the valley below.",
-    "facilities": ["Observation Deck", "Resort Cottages", "Cafe", "Parking"],
+    "facilities": [
+      "Observation Deck",
+      "Resort Cottages",
+      "Cafe",
+      "Parking"
+    ],
     "transportation": "2 hours by Chander Gari from Bandarban town.",
     "accommodationTips": "Advance reservation required for Nilgiri hilltop cottages.",
     "foodTips": "Hilltop restaurant and fresh hillside papaya/bananas along Chimbuk road.",
     "images": [
-      { "url": "https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=1400&q=80", "caption": "Cloud-swept mountain range at Nilgiri", "attribution": "Unsplash Open License" }
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Buddha_Dhatu_Jadi_06.jpg/1280px-Buddha_Dhatu_Jadi_06.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "caption": "Nilgiri Hills",
+        "attribution": "Wikimedia Commons — Buddha_Dhatu_Jadi_06.jpg"
+      }
     ],
     "has3DView": true,
     "isFeatured": true,
-    "verificationStatus": "verified",
-    "source": "Explore Bangladesh Curated Dataset",
+    "verificationStatus": "official_source",
+    "source": "Wikipedia & Wikimedia Commons",
     "lastUpdated": "2026-03-01",
-    "isMockDemo": true
+    "isMockDemo": false
   },
   {
     "id": "nilachal",
     "slug": "nilachal",
-    "name": { "en": "Nilachal", "bn": "নীলাচল", "hi": "नीलाचल" },
+    "name": {
+      "en": "Nilachal",
+      "bn": "নীলাচল",
+      "hi": "नीलाचल"
+    },
     "categoryId": "mountains",
     "divisionId": "chattogram",
     "districtId": "bandarban",
-    "coordinates": { "lat": 22.1642, "lng": 92.2122 },
-    "shortDescription": { "en": "Spectacular sunset hilltop overlooking Bandarban town and endless misty ridges.", "bn": "বান্দরবান শহরের কাছাকাছি সূর্যাস্ত ও পাহাড়ি দৃশ্য দেখার সেরা কেন্দ্র নীলাচল।", "hi": "बंदरबन शहर के पास सूर्यास्त देखने का शानदार पहाड़ी स्थल।" },
-    "description": { "en": "Just 5 km from Bandarban town, Nilachal sits 1,600 feet above sea level with tiered viewing pavilions ideal for golden sunsets.", "bn": "বান্দরবান শহর থেকে মাত্র ৫ কিমি দূরে ১,৬০০ ফুট উঁচুতে অবস্থিত নীলাচল সূর্যাস্তের জন্য অসাধারণ।", "hi": "नीलाचल सूर्यास्त और फोटोग्राफी के लिए प्रसिद्ध है।" },
+    "coordinates": {
+      "lat": 22.1642,
+      "lng": 92.2122
+    },
+    "shortDescription": {
+      "en": "Bandarban District (Bengali: বান্দরবান জেলা), officially Bandarban Hill District, is a district in South-Eastern Bangladesh, and a part of the Chittagong Division.",
+      "bn": "বান্দরবান শহরের কাছাকাছি সূর্যাস্ত ও পাহাড়ি দৃশ্য দেখার সেরা কেন্দ্র নীলাচল।",
+      "hi": "बंदरबन शहर के पास सूर्यास्त देखने का शानदार पहाड़ी स्थल।"
+    },
+    "description": {
+      "en": "Bandarban District (Bengali: বান্দরবান জেলা), officially Bandarban Hill District, is a district in South-Eastern Bangladesh, and a part of the Chittagong Division. It is one of the three hill districts of Bangladesh and a part of the Chittagong Hill Tracts, the others being Rangamati District and Khagrachhari District. Bandarban district (4,479 km2) is not only the most remote district of the country, but also the least populous (population 388,000). There is an army contingent at Bandarban Cantonment.",
+      "bn": "বান্দরবান শহর থেকে মাত্র ৫ কিমি দূরে ১,৬০০ ফুট উঁচুতে অবস্থিত নীলাচল সূর্যাস্তের জন্য অসাধারণ।",
+      "hi": "नीलाचल सूर्यास्त और फोटोग्राफी के लिए प्रसिद्ध है।"
+    },
     "bestTimeToVisit": "October to March",
     "duration": "2–3 Hours",
     "difficulty": "Easy",
     "accessibility": "Short CNG or Chander Gari ride from Bandarban town.",
     "safetyInfo": "Watch steps on observation decks during misty evenings.",
     "photographyInfo": "Sunset glow over the layered western hills.",
-    "facilities": ["Viewpoints", "Cottages", "Snack Shops"],
+    "facilities": [
+      "Viewpoints",
+      "Cottages",
+      "Snack Shops"
+    ],
     "transportation": "20 minutes from Bandarban town.",
     "accommodationTips": "Stay in Bandarban town or Nilachal cottages.",
     "foodTips": "Local tea and snacks available at the viewpoint.",
     "images": [
-      { "url": "https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=1400&q=80", "caption": "Panoramic sunset hills", "attribution": "Unsplash Open License" }
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Buddha_Dhatu_Jadi_06.jpg/1280px-Buddha_Dhatu_Jadi_06.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "caption": "Nilachal",
+        "attribution": "Wikimedia Commons — Buddha_Dhatu_Jadi_06.jpg"
+      }
     ],
-    "verificationStatus": "verified",
-    "source": "Explore Bangladesh Curated Dataset",
+    "verificationStatus": "official_source",
+    "source": "Wikipedia & Wikimedia Commons",
     "lastUpdated": "2026-03-01",
-    "isMockDemo": true
+    "isMockDemo": false
   },
   {
     "id": "nafakhum-waterfall",
     "slug": "nafakhum-waterfall",
-    "name": { "en": "Nafakhum Waterfall", "bn": "নাফাখুম জলপ্রপাত", "hi": "नाफाखुम झरना" },
+    "name": {
+      "en": "Nafakhum Waterfall",
+      "bn": "নাফাখুম জলপ্রপাত",
+      "hi": "नाफाखुम झरना"
+    },
     "categoryId": "adventure",
     "divisionId": "chattogram",
     "districtId": "bandarban",
     "upazilaId": "thanchi",
-    "coordinates": { "lat": 21.7165, "lng": 92.5322 },
-    "shortDescription": { "en": "Remote wide cascade on the Remakri stream reached by Sangu River boat and jungle trek.", "bn": "সাঙ্গু নদীতে নৌকা ভ্রমণ ও পাহাড়ি ট্রেকিং শেষে দুর্গম নাফাখুম জলপ্রপাত।", "hi": "सांगु नदी की नाव यात्रा और जंगल ट्रेक के बाद पहुंचने वाला अद्भुत झरना।" },
-    "description": { "en": "Among Bangladesh's largest waterfalls by volume, Nafakhum rewards trekkers with an unforgettable journey past Boro Pathor boulders and Remakri village.", "bn": "পানির প্রবাহের দিক থেকে বাংলাদেশের অন্যতম বৃহৎ জলপ্রপাত নাফাখুম অ্যাডভেঞ্চারপ্রেমীদের স্বপ্নের গন্তব্য।", "hi": "नाफाखुम एडवेंचर प्रेमियों के लिए बांग्लादेश का सबसे रोमांचक ट्रेक है।" },
+    "coordinates": {
+      "lat": 21.7165,
+      "lng": 92.5322
+    },
+    "shortDescription": {
+      "en": "Nafa-khum (Bengali: নাফাখুম) is a waterfall in Bangladesh on the Remaikree River, a tributary of the Sangu River.",
+      "bn": "সাঙ্গু নদীতে নৌকা ভ্রমণ ও পাহাড়ি ট্রেকিং শেষে দুর্গম নাফাখুম জলপ্রপাত।",
+      "hi": "सांगु नदी की नाव यात्रा और जंगल ट्रेक के बाद पहुंचने वाला अद्भुत झरना।"
+    },
+    "description": {
+      "en": "Nafa-khum (Bengali: নাফাখুম) is a waterfall in Bangladesh on the Remaikree River, a tributary of the Sangu River. It is among the largest waterfalls in the country by volume of water falling. The wild hilly Remaikree river suddenly falls down here about 25–30 feet or 7.62-9.144 meters. The word Ngafa (ঙাফা) in native Marma language means Baghair fish/ Dwarf goonch and \"Khong\" means \"Ground\".",
+      "bn": "পানির প্রবাহের দিক থেকে বাংলাদেশের অন্যতম বৃহৎ জলপ্রপাত নাফাখুম অ্যাডভেঞ্চারপ্রেমীদের স্বপ্নের গন্তব্য।",
+      "hi": "नाफाखुम एडवेंचर प्रेमियों के लिए बांग्लादेश का सबसे रोमांचक ट्रेक है।"
+    },
     "bestTimeToVisit": "September to January",
     "duration": "2–3 Days (from Bandarban)",
     "difficulty": "Challenging",
     "accessibility": "Requires boat from Thanchi to Remakri + 2.5–3 hr foot trek.",
     "safetyInfo": "Mandatory local guide registration at Thanchi; verify current travel clearance before departure.",
     "photographyInfo": "Morning sunlight creates rainbows in the waterfall mist.",
-    "facilities": ["Community Homestays in Remakri", "Registered Local Guides"],
+    "facilities": [
+      "Community Homestays in Remakri",
+      "Registered Local Guides"
+    ],
     "transportation": "Bandarban → Thanchi (Chander Gari) → Remakri (Engine Boat) → Nafakhum (Trek).",
     "accommodationTips": "Basic wooden homestays in Remakri Bazar.",
     "foodTips": "Home-cooked hill chicken, lentils, and jhum rice in Remakri.",
     "images": [
-      { "url": "https://images.unsplash.com/photo-1551632811-561732d1e306?auto=format&fit=crop&w=1400&q=80", "caption": "Mountain adventure trek toward remote falls", "attribution": "Unsplash Open License" }
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Nafakhum_Falls.JPG/1280px-Nafakhum_Falls.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "caption": "Nafakhum Waterfall",
+        "attribution": "Wikimedia Commons — Nafakhum Falls.JPG (Public domain)"
+      }
     ],
     "isFeatured": false,
     "isTrending": true,
-    "verificationStatus": "verified",
-    "source": "Explore Bangladesh Curated Dataset",
+    "verificationStatus": "official_source",
+    "source": "Wikipedia & Wikimedia Commons",
     "lastUpdated": "2026-03-01",
-    "isMockDemo": true
+    "isMockDemo": false
   },
   {
     "id": "kaptai-lake",
     "slug": "kaptai-lake",
-    "name": { "en": "Kaptai Lake & Hanging Bridge", "bn": "কাপ্তাই লেক ও ঝুলন্ত সেতু", "hi": "कप्तई झील और हैंगिंग ब्रिज" },
+    "name": {
+      "en": "Kaptai Lake & Hanging Bridge",
+      "bn": "কাপ্তাই লেক ও ঝুলন্ত সেতু",
+      "hi": "कप्तई झील और हैंगिंग ब्रिज"
+    },
     "categoryId": "lakes",
     "divisionId": "chattogram",
     "districtId": "rangamati",
-    "coordinates": { "lat": 22.6425, "lng": 92.1981 },
-    "shortDescription": { "en": "Bangladesh's largest lake with island boat cruises, iconic Hanging Bridge, and Shuvolong Waterfall.", "bn": "বাংলাদেশের বৃহত্তম হ্রদ—নৌ-ভ্রমণ, ঝুলন্ত সেতু ও শুভলং ঝর্ণার অপূর্ব সমারোহ।", "hi": "बांग्लादेश की सबसे बड़ी झील, हैंगिंग ब्रिज और शुवलोंग झरना।" },
-    "description": { "en": "Kaptai Lake winds through lush green hilltops in Rangamati. Visitors cruise wooden boats past the Hanging Bridge, Peda Ting Ting island, and Shuvolong cliff waterfall.", "bn": "সবুজ পাহাড়ের মাঝ দিয়ে বিস্তৃত কাপ্তাই লেকে নৌকা ভ্রমণ, ঝুলন্ত সেতু ও শুভলং ঝর্ণা দর্শন অবিস্মরণীয় অভিজ্ঞতা।", "hi": "कप्तई झील में नाव की सवारी और द्वीप भ्रमण बेहद लोकप्रिय है।" },
+    "coordinates": {
+      "lat": 22.6425,
+      "lng": 92.1981
+    },
+    "shortDescription": {
+      "en": "Kaptai Lake is the largest man-made lake in Bangladesh.",
+      "bn": "বাংলাদেশের বৃহত্তম হ্রদ—নৌ-ভ্রমণ, ঝুলন্ত সেতু ও শুভলং ঝর্ণার অপূর্ব সমারোহ।",
+      "hi": "बांग्लादेश की सबसे बड़ी झील, हैंगिंग ब्रिज और शुवलोंग झरना।"
+    },
+    "description": {
+      "en": "Kaptai Lake is the largest man-made lake in Bangladesh. It is located in the Kaptai Upazila under Rangamati District of Chittagong Division. The lake was created as a result of building the Kaptai Dam on the Karnaphuli River, as part of the Karnafuli Hydropower Station. Kaptai Lake's average depth is 100 feet (30 m) and maximum depth is 175 feet (53 m).",
+      "bn": "সবুজ পাহাড়ের মাঝ দিয়ে বিস্তৃত কাপ্তাই লেকে নৌকা ভ্রমণ, ঝুলন্ত সেতু ও শুভলং ঝর্ণা দর্শন অবিস্মরণীয় অভিজ্ঞতা।",
+      "hi": "कप्तई झील में नाव की सवारी और द्वीप भ्रमण बेहद लोकप्रिय है।"
+    },
     "bestTimeToVisit": "September to March",
     "duration": "1–2 Days",
     "difficulty": "Easy",
     "accessibility": "Easily accessible from Rangamati town and Chattogram.",
     "safetyInfo": "Use life jackets on lake boats.",
     "photographyInfo": "Reflections of green hill islands on calm morning water.",
-    "facilities": ["Boat Charter Ghats", "Lakeside Resorts", "Kayak Club"],
+    "facilities": [
+      "Boat Charter Ghats",
+      "Lakeside Resorts",
+      "Kayak Club"
+    ],
     "transportation": "Direct bus from Dhaka to Rangamati (~7–8 hrs) or 2.5 hrs from Chattogram.",
     "accommodationTips": "Lakeside cottages and Parjatan Motel in Rangamati.",
     "foodTips": "Try fresh Kaptai Lake Chapila fish fry and Chakma cuisine on island eateries.",
     "images": [
-      { "url": "https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=1400&q=80", "caption": "Tranquil green waters of Kaptai Lake", "attribution": "Unsplash Open License" }
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Kaptai_Lake_in_Karnafuly%2C_Rangamati.jpg/1280px-Kaptai_Lake_in_Karnafuly%2C_Rangamati.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "caption": "Kaptai Lake & Hanging Bridge",
+        "attribution": "Wikimedia Commons — Kaptai_Lake_in_Karnafuly,_Rangamati.jpg"
+      }
     ],
     "has3DView": true,
     "isFeatured": true,
-    "verificationStatus": "verified",
-    "source": "Explore Bangladesh Curated Dataset",
+    "verificationStatus": "official_source",
+    "source": "Wikipedia & Wikimedia Commons",
     "lastUpdated": "2026-03-01",
-    "isMockDemo": true
+    "isMockDemo": false
   },
   {
     "id": "patenga-beach",
     "slug": "patenga-beach",
-    "name": { "en": "Patenga Sea Beach", "bn": "পতেঙ্গা সমুদ্র সৈকত", "hi": "पतेंगा समुद्र तट" },
+    "name": {
+      "en": "Patenga Sea Beach",
+      "bn": "পতেঙ্গা সমুদ্র সৈকত",
+      "hi": "पतेंगा समुद्र तट"
+    },
     "categoryId": "beaches",
     "divisionId": "chattogram",
     "districtId": "chattogram",
-    "coordinates": { "lat": 22.2355, "lng": 91.7916 },
-    "shortDescription": { "en": "Chattogram's breezy sunset promenade where the Karnaphuli River meets the Bay of Bengal.", "bn": "কর্ণফুলী নদীর মোহনায় চট্টগ্রামের জনপ্রিয় সূর্যাস্ত সৈকত ও প্রমেনেড।", "hi": "चट्टोग्राम का लोकप्रिय सूर्यास्त समुद्र तट।" },
-    "description": { "en": "Just 14 km south of Chattogram city, Patenga features a newly developed stone promenade, anchored merchant ships on the horizon, and vibrant evening street food.", "bn": "চট্টগ্রাম শহর থেকে ১৪ কিমি দূরে পতেঙ্গা সৈকতে সূর্যাস্ত ও স্থানীয় কাঁকড়া ভাজা উপভোগ করা যায়।", "hi": "पतेंगा बीच शाम के समय टहलने और स्थानीय स्ट्रीट फूड के लिए बेहतरीन है।" },
+    "coordinates": {
+      "lat": 22.2355,
+      "lng": 91.7916
+    },
+    "shortDescription": {
+      "en": "Patenga (Bengali: পতেঙ্গা) is a sea beach of the Bay of Bengal, located 14 kilometres (8.7 mi) south from the port city of Chattogram, Bangladesh.",
+      "bn": "কর্ণফুলী নদীর মোহনায় চট্টগ্রামের জনপ্রিয় সূর্যাস্ত সৈকত ও প্রমেনেড।",
+      "hi": "चट्टोग्राम का लोकप्रिय सूर्यास्त समुद्र तट।"
+    },
+    "description": {
+      "en": "Patenga (Bengali: পতেঙ্গা) is a sea beach of the Bay of Bengal, located 14 kilometres (8.7 mi) south from the port city of Chattogram, Bangladesh. It is near to the mouth of the Karnaphuli River. The beach is very close to the Bangladesh Naval Academy of the Bangladesh Navy and Shah Amanat International Airport.",
+      "bn": "চট্টগ্রাম শহর থেকে ১৪ কিমি দূরে পতেঙ্গা সৈকতে সূর্যাস্ত ও স্থানীয় কাঁকড়া ভাজা উপভোগ করা যায়।",
+      "hi": "पतेंगा बीच शाम के समय टहलने और स्थानीय स्ट्रीट फूड के लिए बेहतरीन है।"
+    },
     "bestTimeToVisit": "Year-round (late afternoon)",
     "duration": "2–3 Hours",
     "difficulty": "Easy",
     "accessibility": "Paved walkway directly accessible from Chattogram city and airport.",
     "safetyInfo": "Avoid climbing onto slippery seawall blocks during high tide.",
     "photographyInfo": "Sunset silhouettes of ships anchored in the outer anchorage.",
-    "facilities": ["Walkway", "Street Food Stalls", "Speedboat Rides"],
+    "facilities": [
+      "Walkway",
+      "Street Food Stalls",
+      "Speedboat Rides"
+    ],
     "transportation": "40 minutes from Chattogram city center via Elevated Expressway or Airport Road.",
     "accommodationTips": "Stay in Chattogram city hotels.",
     "foodTips": "Famous for spicy fried crab (kakra bhaja) and piyaju.",
     "images": [
-      { "url": "https://images.unsplash.com/photo-1589308078059-be1415eab4c3?auto=format&fit=crop&w=1400&q=80", "caption": "Breezy coastal horizon at Patenga", "attribution": "Unsplash Open License" }
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Sunset_at_Patenga_beach.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "caption": "Patenga Sea Beach",
+        "attribution": "Wikimedia Commons — Sunset_at_Patenga_beach.jpg"
+      }
     ],
-    "verificationStatus": "verified",
-    "source": "Explore Bangladesh Curated Dataset",
+    "verificationStatus": "official_source",
+    "source": "Wikipedia & Wikimedia Commons",
     "lastUpdated": "2026-03-01",
-    "isMockDemo": true
+    "isMockDemo": false
   },
   {
     "id": "chandranath-hill",
     "slug": "chandranath-hill",
-    "name": { "en": "Chandranath Hill", "bn": "চন্দ্রনাথ পাহাড়", "hi": "चंद्रनाथ पहाड़ी" },
+    "name": {
+      "en": "Chandranath Hill",
+      "bn": "চন্দ্রনাথ পাহাড়",
+      "hi": "चंद्रनाथ पहाड़ी"
+    },
     "categoryId": "mountains",
     "divisionId": "chattogram",
     "districtId": "chattogram",
     "upazilaId": "sitakunda",
-    "coordinates": { "lat": 22.6335, "lng": 91.6826 },
-    "shortDescription": { "en": "Iconic 1,020-foot hilltop temple trek in Sitakunda overlooking both mountains and the sea.", "bn": "সীতাকুণ্ডে ১,০২০ ফুট উচ্চতার জনপ্রিয় ট্রেকিং পাহাড় ও ঐতিহাসিক চন্দ্রনাথ মন্দির।", "hi": "सीताकुंडा में 1,020 फीट ऊंची प्रसिद्ध ट्रेकिंग पहाड़ी और मंदिर।" },
-    "description": { "en": "A beloved day-trek from Dhaka and Chattogram, Chandranath Hill offers lush forest trails, panoramic views of the Bay of Bengal, and centuries-old Hindu pilgrimage temples.", "bn": "সবুজ পাহাড়ি পথ বেয়ে চন্দ্রনাথ চূড়ায় উঠলে একপাশে পাহাড় আর অন্যপাশে বঙ্গোপসাগরের অপূর্ব দৃশ্য দেখা যায়।", "hi": "चंद्रनाथ पहाड़ी से पहाड़ और समुद्र दोनों का अद्भुत नजारा दिखता है।" },
+    "coordinates": {
+      "lat": 22.6335,
+      "lng": 91.6826
+    },
+    "shortDescription": {
+      "en": "Chandranath Hill is the highest peak of the Chittagong Western Hill Range.",
+      "bn": "সীতাকুণ্ডে ১,০২০ ফুট উচ্চতার জনপ্রিয় ট্রেকিং পাহাড় ও ঐতিহাসিক চন্দ্রনাথ মন্দির।",
+      "hi": "सीताकुंडा में 1,020 फीट ऊंची प्रसिद्ध ट्रेकिंग पहाड़ी और मंदिर।"
+    },
+    "description": {
+      "en": "Chandranath Hill is the highest peak of the Chittagong Western Hill Range. The hill range is the eastern part of the Himalayas separated from the Himalayas. This hill goes south and south-east of the Himalayas and crosses the Feni River through Assam and Tripura states of India and joins Chittagong District, Bangladesh. From the Feni river to the Chittagong city, it is about 70 kilometers long.",
+      "bn": "সবুজ পাহাড়ি পথ বেয়ে চন্দ্রনাথ চূড়ায় উঠলে একপাশে পাহাড় আর অন্যপাশে বঙ্গোপসাগরের অপূর্ব দৃশ্য দেখা যায়।",
+      "hi": "चंद्रनाथ पहाड़ी से पहाड़ और समुद्र दोनों का अद्भुत नजारा दिखता है।"
+    },
     "bestTimeToVisit": "October to March",
     "duration": "3–4 Hours Trek",
     "difficulty": "Moderate",
     "accessibility": "Steep trail and stone steps; trekking pole helpful.",
     "safetyInfo": "Start early morning to avoid midday heat; carry 2 liters of water.",
     "photographyInfo": "Morning mist rolling across the Sitakunda ridge.",
-    "facilities": ["Local Shops at Base", "Trekking Sticks for Rent"],
+    "facilities": [
+      "Local Shops at Base",
+      "Trekking Sticks for Rent"
+    ],
     "transportation": "15 minutes by CNG from Sitakunda Bazar.",
     "accommodationTips": "Day trip from Dhaka (overnight bus) or Chattogram city.",
     "foodTips": "Fresh coconut water and local lemon juice along the trail.",
     "images": [
-      { "url": "https://images.unsplash.com/photo-1551632811-561732d1e306?auto=format&fit=crop&w=1400&q=80", "caption": "Green ridge ascent in Sitakunda", "attribution": "Unsplash Open License" }
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Chandranath_Hill.jpg/1280px-Chandranath_Hill.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "caption": "Chandranath Hill",
+        "attribution": "Wikimedia Commons — Chandranath_Hill.jpg"
+      }
     ],
-    "verificationStatus": "verified",
-    "source": "Explore Bangladesh Curated Dataset",
+    "verificationStatus": "official_source",
+    "source": "Wikipedia & Wikimedia Commons",
     "lastUpdated": "2026-03-01",
-    "isMockDemo": true
+    "isMockDemo": false
   },
   {
     "id": "lalbagh-fort",
     "slug": "lalbagh-fort",
-    "name": { "en": "Lalbagh Fort", "bn": "লালবাগ কেল্লা", "hi": "लालबाग किला" },
+    "name": {
+      "en": "Lalbagh Fort",
+      "bn": "লালবাগ কেল্লা",
+      "hi": "लालबाग किला"
+    },
     "categoryId": "historical",
     "divisionId": "dhaka",
     "districtId": "dhaka",
-    "coordinates": { "lat": 23.7189, "lng": 90.3882 },
-    "shortDescription": { "en": "17th-century Mughal fort complex in Old Dhaka featuring Pari Bibi's Tomb and lush gardens.", "bn": "সপ্তদশ শতকের ঐতিহাসিক মুঘল দুর্গ—পরীবিবির মাজার, দেওয়ান-ই-আম ও সুদৃশ্য উদ্যান।", "hi": "17वीं शताब्दी का ऐतिहासिक मुगल किला और सुंदर उद्यान।" },
-    "description": { "en": "Commissioned in 1678 by Prince Muhammad Azam and continued by Shaista Khan, Lalbagh Fort stands as Dhaka's most iconic Mughal architectural landmark.", "bn": "১৬৭৮ সালে নির্মিত লালবাগ কেল্লা পুরান ঢাকার অন্যতম প্রধান মুঘল স্থাপত্য নিদর্শন।", "hi": "लालबाग किला पुरानी ढाका का सबसे प्रसिद्ध मुगल स्मारक है।" },
+    "coordinates": {
+      "lat": 23.7189,
+      "lng": 90.3882
+    },
+    "shortDescription": {
+      "en": "The Lalbagh Fort (Bengali: লালবাগ কেল্লা, romanized: Lālbāg Kēllā) is a historic fort situated in the old city of Dhaka, Bangladesh.",
+      "bn": "সপ্তদশ শতকের ঐতিহাসিক মুঘল দুর্গ—পরীবিবির মাজার, দেওয়ান-ই-আম ও সুদৃশ্য উদ্যান।",
+      "hi": "17वीं शताब्दी का ऐतिहासिक मुगल किला और सुंदर उद्यान।"
+    },
+    "description": {
+      "en": "The Lalbagh Fort (Bengali: লালবাগ কেল্লা, romanized: Lālbāg Kēllā) is a historic fort situated in the old city of Dhaka, Bangladesh. Its name is derived from its neighbourhood, Lalbagh, which means Red Garden. The term Lalbagh refers to reddish and pinkish hues in the Mughal architecture. The original fort was called Fort Aurangabad.",
+      "bn": "১৬৭৮ সালে নির্মিত লালবাগ কেল্লা পুরান ঢাকার অন্যতম প্রধান মুঘল স্থাপত্য নিদর্শন।",
+      "hi": "लालबाग किला पुरानी ढाका का सबसे प्रसिद्ध मुगल स्मारक है।"
+    },
     "history": "Begun in 1678 by Prince Muhammad Azam, son of Emperor Aurangzeb, and left incomplete after the untimely death of Pari Bibi.",
     "bestTimeToVisit": "November to February (morning or late afternoon)",
     "duration": "2 Hours",
@@ -563,118 +994,211 @@
     "accessibility": "Flat manicured garden paths throughout the courtyard.",
     "safetyInfo": "Standard urban awareness in Old Dhaka traffic.",
     "photographyInfo": "Late afternoon golden light on the red-brick Mughal arches.",
-    "facilities": ["Museum", "Gardens", "Ticket Counter", "Restrooms"],
+    "facilities": [
+      "Museum",
+      "Gardens",
+      "Ticket Counter",
+      "Restrooms"
+    ],
     "transportation": "Accessible by rickshaw, CNG, or ride-hailing from anywhere in Dhaka.",
     "accommodationTips": "Wide range of hotels across Dhaka.",
     "foodTips": "Pair with Old Dhaka Kacchi Biryani or Bakarkhani nearby.",
     "images": [
-      { "url": "https://images.unsplash.com/photo-1623676681048-845f5077313d?auto=format&fit=crop&w=1400&q=80", "caption": "Mughal heritage arches and gardens", "attribution": "Unsplash Open License" }
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/%E0%A6%B2%E0%A6%BE%E0%A6%B2_%E0%A6%95%E0%A7%87%E0%A6%B2%E0%A7%8D%E0%A6%B2%E0%A6%BE%E0%A6%B0_%E0%A6%AE%E0%A6%BE%E0%A6%AF%E0%A6%BC%E0%A6%BE.jpg/1280px-%E0%A6%B2%E0%A6%BE%E0%A6%B2_%E0%A6%95%E0%A7%87%E0%A6%B2%E0%A7%8D%E0%A6%B2%E0%A6%BE%E0%A6%B0_%E0%A6%AE%E0%A6%BE%E0%A6%AF%E0%A6%BC%E0%A6%BE.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "caption": "Lalbagh Fort",
+        "attribution": "Wikimedia Commons — লাল_কেল্লার_মায়া.jpg"
+      }
     ],
     "isFeatured": true,
-    "verificationStatus": "verified",
-    "source": "Explore Bangladesh Curated Dataset",
+    "verificationStatus": "official_source",
+    "source": "Wikipedia & Wikimedia Commons",
     "lastUpdated": "2026-03-01",
-    "isMockDemo": true
+    "isMockDemo": false
   },
   {
     "id": "ahsan-manzil",
     "slug": "ahsan-manzil",
-    "name": { "en": "Ahsan Manzil (Pink Palace)", "bn": "আহসান মঞ্জিল", "hi": "अहसान मंजिल" },
+    "name": {
+      "en": "Ahsan Manzil (Pink Palace)",
+      "bn": "আহসান মঞ্জিল",
+      "hi": "अहसान मंजिल"
+    },
     "categoryId": "historical",
     "divisionId": "dhaka",
     "districtId": "dhaka",
-    "coordinates": { "lat": 23.7086, "lng": 90.4060 },
-    "shortDescription": { "en": "The iconic 19th-century Pink Palace of the Dhaka Nawabs overlooking the Buriganga River.", "bn": "বুড়িগঙ্গার তীরে অবস্থিত ঢাকার নবাবদের ঐতিহাসিক গোলাপি প্রাসাদ ও জাদুঘর।", "hi": "बुरीगंगा नदी के किनारे ढाका के नवाबों का प्रसिद्ध गुलाबी महल।" },
-    "description": { "en": "Completed in 1872, Ahsan Manzil's grand staircase, soaring dome, and 23 museum galleries narrate the regal history of 19th-century Dhaka.", "bn": "১৮৭২ সালে নির্মিত আহসান মঞ্জিলের বিশাল গম্বুজ, সিঁড়ি এবং জাদুঘর ঢাকার নবাবী ঐতিহ্য তুলে ধরে।", "hi": "अहसान मंजिल 19वीं सदी के ढाका की शाही विरासत को दर्शाता है।" },
+    "coordinates": {
+      "lat": 23.7086,
+      "lng": 90.406
+    },
+    "shortDescription": {
+      "en": "Ahsan Manzil (Bengali: আহসান মঞ্জিল, romanized: Ahsān Mônjil) is a historic palace situated in Kumartoli along the banks of Buriganga River in Dhaka, Bangladesh.",
+      "bn": "বুড়িগঙ্গার তীরে অবস্থিত ঢাকার নবাবদের ঐতিহাসিক গোলাপি প্রাসাদ ও জাদুঘর।",
+      "hi": "बुरीगंगा नदी के किनारे ढाका के नवाबों का प्रसिद्ध गुलाबी महल।"
+    },
+    "description": {
+      "en": "Ahsan Manzil (Bengali: আহসান মঞ্জিল, romanized: Ahsān Mônjil) is a historic palace situated in Kumartoli along the banks of Buriganga River in Dhaka, Bangladesh. It served as the official residence and administrative seat of the Nawab of Dhaka during the late 19th and early 20th centuries. Constructed in the Indo-Saracenic architectural style, the palace has been designated an Old Dhaka Heritage Site. It is currently preserved and operated as a museum under the Bangladesh National Museum, exhibiting artefacts and historical materials related to the Nawab family and the socio-political history of Dhaka.",
+      "bn": "১৮৭২ সালে নির্মিত আহসান মঞ্জিলের বিশাল গম্বুজ, সিঁড়ি এবং জাদুঘর ঢাকার নবাবী ঐতিহ্য তুলে ধরে।",
+      "hi": "अहसान मंजिल 19वीं सदी के ढाका की शाही विरासत को दर्शाता है।"
+    },
     "bestTimeToVisit": "November to February",
     "duration": "2 Hours",
     "difficulty": "Easy",
     "accessibility": "Ground courtyard accessible; upper galleries via grand staircase.",
     "safetyInfo": "Narrow Old Dhaka streets near Sadarghat are busy; allow extra travel time.",
     "photographyInfo": "Morning sunlight directly illuminates the pink southern facade.",
-    "facilities": ["National Museum Galleries", "Gardens", "Ticket Booth"],
+    "facilities": [
+      "National Museum Galleries",
+      "Gardens",
+      "Ticket Booth"
+    ],
     "transportation": "Located at Kumartoli near Sadarghat in Old Dhaka.",
     "accommodationTips": "Stay in central Dhaka.",
     "foodTips": "Try Beauty Boarding or Haji Biryani nearby in Old Dhaka.",
     "images": [
-      { "url": "https://images.unsplash.com/photo-1564507592333-c60657eea523?auto=format&fit=crop&w=1400&q=80", "caption": "Historic palace architecture", "attribution": "Unsplash Open License" }
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Ahsan_Manzil-Front_View.jpg/1280px-Ahsan_Manzil-Front_View.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "caption": "Ahsan Manzil (Pink Palace)",
+        "attribution": "Wikimedia Commons — Ahsan_Manzil-Front_View.jpg"
+      }
     ],
-    "verificationStatus": "verified",
-    "source": "Explore Bangladesh Curated Dataset",
+    "verificationStatus": "official_source",
+    "source": "Wikipedia & Wikimedia Commons",
     "lastUpdated": "2026-03-01",
-    "isMockDemo": true
+    "isMockDemo": false
   },
   {
     "id": "panam-city",
     "slug": "panam-city-sonargaon",
-    "name": { "en": "Panam City & Sonargaon", "bn": "পানাম নগর ও সোনারগাঁও", "hi": "पनाम सिटी और सोनारगांव" },
+    "name": {
+      "en": "Panam City & Sonargaon",
+      "bn": "পানাম নগর ও সোনারগাঁও",
+      "hi": "पनाम सिटी और सोनारगांव"
+    },
     "categoryId": "archaeological",
     "divisionId": "dhaka",
     "districtId": "narayanganj",
     "upazilaId": "sonargaon",
-    "coordinates": { "lat": 23.6540, "lng": 90.6012 },
-    "shortDescription": { "en": "Atmospheric abandoned 19th-century merchant street of 52 ornate colonial mansions in historic Sonargaon.", "bn": "প্রাচীন সোনারগাঁওয়ের ৫২টি কারুকার্যময় ঐতিহাসিক ভবন নিয়ে গঠিত মনোমুগ্ধকর পানাম নগর।", "hi": "ऐतिहासिक सोनारगांव में 52 भव्य प्राचीन हवेलियों की अद्भुत गली।" },
-    "description": { "en": "Once a prosperous cotton-trading enclave of medieval Bengal's capital Sonargaon, Panam City preserves 52 weathered brick mansions lining a single heritage lane.", "bn": "মধ্যযুগীয় বাংলার রাজধানী সোনারগাঁওয়ে অবস্থিত পানাম নগর ও লোকশিল্প জাদুঘর ঢাকার কাছে সেরা ঐতিহ্য ভ্রমণ।", "hi": "पनाम सिटी फोटोग्राफी और इतिहास प्रेमियों के लिए एक अद्भुत स्थल है।" },
+    "coordinates": {
+      "lat": 23.654,
+      "lng": 90.6012
+    },
+    "shortDescription": {
+      "en": "Panam Nagar (Bengali: পানাম নগর, romanized: panam nogor, lit.",
+      "bn": "প্রাচীন সোনারগাঁওয়ের ৫২টি কারুকার্যময় ঐতিহাসিক ভবন নিয়ে গঠিত মনোমুগ্ধকর পানাম নগর।",
+      "hi": "ऐतिहासिक सोनारगांव में 52 भव्य प्राचीन हवेलियों की अद्भुत गली।"
+    },
+    "description": {
+      "en": "Panam Nagar (Bengali: পানাম নগর, romanized: panam nogor, lit. 'Panam City') was an ancient settlement in Bangladesh, a portion of archaeological remains of which is situated at Sonargaon Upazila in Narayanganj District. Panam Nagar traces its origins to the 13th century. Once a thriving commercial centre, it declined in the 17th century following the relocation of the capital from Sonargaon. The area experienced a revival in the 19th century when wealthy Hindu merchants redeveloped it during the British colonial period, revitalising its commercial importance as a hub for cotton fabric trade.",
+      "bn": "মধ্যযুগীয় বাংলার রাজধানী সোনারগাঁওয়ে অবস্থিত পানাম নগর ও লোকশিল্প জাদুঘর ঢাকার কাছে সেরা ঐতিহ্য ভ্রমণ।",
+      "hi": "पनाम सिटी फोटोग्राफी और इतिहास प्रेमियों के लिए एक अद्भुत स्थल है।"
+    },
     "bestTimeToVisit": "October to March",
     "duration": "Half Day",
     "difficulty": "Easy",
     "accessibility": "Flat paved heritage street easy to walk.",
     "safetyInfo": "Do not enter cordoned-off fragile upper floors.",
     "photographyInfo": "Morning or late afternoon shadows create dramatic textures along the brick facades.",
-    "facilities": ["Nearby Folk Art Museum", "Parking", "Local Craft Stalls"],
+    "facilities": [
+      "Nearby Folk Art Museum",
+      "Parking",
+      "Local Craft Stalls"
+    ],
     "transportation": "1.5 hours from Dhaka (Gulistan) via Dhaka–Chattogram Highway.",
     "accommodationTips": "Easy half-day trip from Dhaka.",
     "foodTips": "Traditional Bengali lunch near Sonargaon Museum.",
     "images": [
-      { "url": "https://images.unsplash.com/photo-1582510003544-4d00b7f74220?auto=format&fit=crop&w=1400&q=80", "caption": "Historic brick architecture of ancient Bengal", "attribution": "Unsplash Open License" }
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/%E0%A6%B8%E0%A7%8B%E0%A6%A8%E0%A6%BE%E0%A6%B0%E0%A6%97%E0%A6%BE%E0%A6%81%E0%A6%93_%E0%A6%AA%E0%A6%BE%E0%A6%A8%E0%A6%BE%E0%A6%AE_%E0%A6%A8%E0%A6%97%E0%A6%B0_%E0%A6%AA%E0%A7%81%E0%A6%B0%E0%A6%BE%E0%A6%A4%E0%A6%A8_%E0%A6%B8%E0%A7%8D%E0%A6%A5%E0%A6%BE%E0%A6%AA%E0%A6%A8%E0%A6%BE-2.jpg/1280px-%E0%A6%B8%E0%A7%8B%E0%A6%A8%E0%A6%BE%E0%A6%B0%E0%A6%97%E0%A6%BE%E0%A6%81%E0%A6%93_%E0%A6%AA%E0%A6%BE%E0%A6%A8%E0%A6%BE%E0%A6%AE_%E0%A6%A8%E0%A6%97%E0%A6%B0_%E0%A6%AA%E0%A7%81%E0%A6%B0%E0%A6%BE%E0%A6%A4%E0%A6%A8_%E0%A6%B8%E0%A7%8D%E0%A6%A5%E0%A6%BE%E0%A6%AA%E0%A6%A8%E0%A6%BE-2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "caption": "Panam City & Sonargaon",
+        "attribution": "Wikimedia Commons — সোনারগাঁও_পানাম_নগর_পুরাতন_স্থাপনা-2.jpg"
+      }
     ],
     "isFeatured": true,
-    "verificationStatus": "verified",
-    "source": "Explore Bangladesh Curated Dataset",
+    "verificationStatus": "official_source",
+    "source": "Wikipedia & Wikimedia Commons",
     "lastUpdated": "2026-03-01",
-    "isMockDemo": true
+    "isMockDemo": false
   },
   {
     "id": "sundarbans",
     "slug": "sundarbans-mangrove-forest",
-    "name": { "en": "The Sundarbans", "bn": "সুন্দরবন", "hi": "सुंदरबन मैंग्रोव वन" },
+    "name": {
+      "en": "The Sundarbans",
+      "bn": "সুন্দরবন",
+      "hi": "सुंदरबन मैंग्रोव वन"
+    },
     "categoryId": "wildlife",
     "divisionId": "khulna",
     "districtId": "khulna",
-    "coordinates": { "lat": 21.9497, "lng": 89.1833 },
-    "shortDescription": { "en": "UNESCO World Heritage—the world's largest mangrove forest and sanctuary of the Royal Bengal Tiger.", "bn": "ইউনেস্কো বিশ্ব ঐতিহ্য—বিশ্বের বৃহত্তম ম্যানগ্রোভ বন এবং রয়েল বেঙ্গল টাইগারের আবাসস্থল।", "hi": "यूनेस्को विश्व धरोहर—दुनिया का सबसे बड़ा मैंग्रोव वन और रॉयल बंगाल टाइगर का घर।" },
-    "description": { "en": "Spanning an intricate network of tidal rivers and emerald Sundari trees, the Sundarbans offers multi-day river cruises to Kotka, Kochikhali, Harbaria, and Karamjal.", "bn": "অসংখ্য খাল, সুন্দরী গাছ, চিত্রা হরিণ, কুমির এবং রয়েল বেঙ্গল টাইগারের এই ম্যানগ্রোভ অরণ্য বিশ্বের অন্যতম প্রাকৃতিক বিস্ময়।", "hi": "सुंदरबन की नाव यात्रा में हिरण, मगरमच्छ और दुर्लभ पक्षी देखने को मिलते हैं।" },
+    "coordinates": {
+      "lat": 21.9497,
+      "lng": 89.1833
+    },
+    "shortDescription": {
+      "en": "Sundarbans is a mangrove forest area in the Ganges Delta formed by the confluence of the Ganges, Brahmaputra and Meghna Rivers in the Bay of Bengal.",
+      "bn": "ইউনেস্কো বিশ্ব ঐতিহ্য—বিশ্বের বৃহত্তম ম্যানগ্রোভ বন এবং রয়েল বেঙ্গল টাইগারের আবাসস্থল।",
+      "hi": "यूनेस्को विश्व धरोहर—दुनिया का सबसे बड़ा मैंग्रोव वन और रॉयल बंगाल टाइगर का घर।"
+    },
+    "description": {
+      "en": "Sundarbans is a mangrove forest area in the Ganges Delta formed by the confluence of the Ganges, Brahmaputra and Meghna Rivers in the Bay of Bengal. It spans the area from the Hooghly River in India's state of West Bengal to the Baleswar River in Bangladesh's Khulna Division. It comprises closed and open mangrove forests, land used for agricultural purpose, mudflats and barren land, and is intersected by multiple tidal streams and channels. Spread across 10,277 km2 (3,968 sq mi), it is the world's largest mangrove forest.",
+      "bn": "অসংখ্য খাল, সুন্দরী গাছ, চিত্রা হরিণ, কুমির এবং রয়েল বেঙ্গল টাইগারের এই ম্যানগ্রোভ অরণ্য বিশ্বের অন্যতম প্রাকৃতিক বিস্ময়।",
+      "hi": "सुंदरबन की नाव यात्रा में हिरण, मगरमच्छ और दुर्लभ पक्षी देखने को मिलते हैं।"
+    },
     "bestTimeToVisit": "November to February",
     "duration": "3 Days / 2 Nights Cruise (or Day Trip to Karamjal)",
     "difficulty": "Moderate",
     "accessibility": "Accessible via licensed tour vessels from Khulna or Mongla.",
     "safetyInfo": "Always travel with Forest Department permits and armed forest guards on licensed vessels.",
     "photographyInfo": "Silent morning creek cruises by wooden rowboat offer the best wildlife photography.",
-    "facilities": ["Licensed Cruise Vessels", "Eco-Tourism Watchtowers", "Forest Guides"],
+    "facilities": [
+      "Licensed Cruise Vessels",
+      "Eco-Tourism Watchtowers",
+      "Forest Guides"
+    ],
     "transportation": "Dhaka to Khulna/Mongla via Padma Bridge (4.5–5.5 hrs), then board river vessel.",
     "accommodationTips": "Overnight aboard tourist cruise vessels or eco-resorts near Mongla.",
     "foodTips": "Freshly prepared meals on board; try Chui Jhal in Khulna before departure.",
     "images": [
-      { "url": "https://images.unsplash.com/photo-1544735716-392fe2489ffa?auto=format&fit=crop&w=1400&q=80", "caption": "Tidal mangrove creeks of the Sundarbans", "attribution": "Unsplash Open License" }
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Save_the_sundarbans_20.jpg/1280px-Save_the_sundarbans_20.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "caption": "The Sundarbans",
+        "attribution": "Wikimedia Commons — Save_the_sundarbans_20.jpg"
+      }
     ],
     "has3DView": true,
     "isFeatured": true,
     "isTrending": true,
-    "verificationStatus": "verified",
-    "source": "Explore Bangladesh Curated Dataset",
+    "verificationStatus": "official_source",
+    "source": "Wikipedia & Wikimedia Commons",
     "lastUpdated": "2026-03-01",
-    "isMockDemo": true
+    "isMockDemo": false
   },
   {
     "id": "sixty-dome-mosque",
     "slug": "sixty-dome-mosque",
-    "name": { "en": "Sixty Dome Mosque (Shat Gombuj)", "bn": "ষাটগম্বুজ মসজিদ", "hi": "साठ गुंबद मस्जिद" },
+    "name": {
+      "en": "Sixty Dome Mosque (Shat Gombuj)",
+      "bn": "ষাটগম্বুজ মসজিদ",
+      "hi": "साठ गुंबद मस्जिद"
+    },
     "categoryId": "religious",
     "divisionId": "khulna",
     "districtId": "bagerhat",
-    "coordinates": { "lat": 22.6744, "lng": 89.7419 },
-    "shortDescription": { "en": "UNESCO World Heritage 15th-century Sultanate mosque built by Khan Jahan Ali in Bagerhat.", "bn": "পঞ্চদশ শতকে খান জাহান আলী নির্মিত ইউনেস্কো বিশ্ব ঐতিহ্য ষাটগম্বুজ মসজিদ।", "hi": "15वीं सदी में खान जहां अली द्वारा निर्मित यूनेस्को विश्व धरोहर मस्जिद।" },
-    "description": { "en": "Featuring 77 low terracotta domes and 60 stone pillars, the Sixty Dome Mosque is the largest historic mosque in Bangladesh and the centerpiece of the Mosque City of Bagerhat.", "bn": "৭৭টি গম্বুজ ও ৬০টি স্তম্ভবিশিষ্ট এই প্রাচীন মসজিদ বাংলাদেশের সুলতানি স্থাপত্যের অনন্য নিদর্শন।", "hi": "77 गुंबदों और 60 स्तंभों वाली यह मस्जिद बांग्लादेश की सबसे बड़ी ऐतिहासिक मस्जिद है।" },
+    "coordinates": {
+      "lat": 22.6744,
+      "lng": 89.7419
+    },
+    "shortDescription": {
+      "en": "The Sixty Dome Mosque (Bengali: ষাট গম্বুজ মসজিদ) is a historical mosque, located in Bagerhat, in the Khulna Division of Bangladesh.",
+      "bn": "পঞ্চদশ শতকে খান জাহান আলী নির্মিত ইউনেস্কো বিশ্ব ঐতিহ্য ষাটগম্বুজ মসজিদ।",
+      "hi": "15वीं सदी में खान जहां अली द्वारा निर्मित यूनेस्को विश्व धरोहर मस्जिद।"
+    },
+    "description": {
+      "en": "The Sixty Dome Mosque (Bengali: ষাট গম্বুজ মসজিদ) is a historical mosque, located in Bagerhat, in the Khulna Division of Bangladesh. It is a part of the Mosque City of Bagerhat, a UNESCO World Heritage Site. It is the largest mosque in Bangladesh from the Bengal Sultanate period (1352–1576). It was built by Khan Jahan Ali, the governor of the Sundarbans.",
+      "bn": "৭৭টি গম্বুজ ও ৬০টি স্তম্ভবিশিষ্ট এই প্রাচীন মসজিদ বাংলাদেশের সুলতানি স্থাপত্যের অনন্য নিদর্শন।",
+      "hi": "77 गुंबदों और 60 स्तंभों वाली यह मस्जिद बांग्लादेश की सबसे बड़ी ऐतिहासिक मस्जिद है।"
+    },
     "history": "Constructed in the mid-15th century by saint-administrator Ulugh Khan Jahan during the Bengal Sultanate.",
     "bestTimeToVisit": "November to February",
     "duration": "2–3 Hours",
@@ -682,223 +1206,389 @@
     "accessibility": "Flat paved courtyard and nearby Bagerhat Museum.",
     "safetyInfo": "Dress modestly as this is an active historic place of worship.",
     "photographyInfo": "Early morning reflections in the adjacent Ghoradighi pond.",
-    "facilities": ["Archaeological Museum", "Parking", "Restrooms"],
+    "facilities": [
+      "Archaeological Museum",
+      "Parking",
+      "Restrooms"
+    ],
     "transportation": "4.5 hours from Dhaka via Padma Bridge or 1 hour from Khulna.",
     "accommodationTips": "Stay in Khulna city or Bagerhat town.",
     "foodTips": "Try Khulna-Bagerhat Chui Jhal and coconut prawn curry.",
     "images": [
-      { "url": "https://images.unsplash.com/photo-1548013146-72479768bada?auto=format&fit=crop&w=1400&q=80", "caption": "Historic brick domes and arches", "attribution": "Unsplash Open License" }
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Sixty_Dome_Mosque%2CBagerhat.jpg/1280px-Sixty_Dome_Mosque%2CBagerhat.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "caption": "Sixty Dome Mosque (Shat Gombuj)",
+        "attribution": "Wikimedia Commons — Sixty_Dome_Mosque,Bagerhat.jpg"
+      }
     ],
     "isFeatured": true,
-    "verificationStatus": "verified",
-    "source": "Explore Bangladesh Curated Dataset",
+    "verificationStatus": "official_source",
+    "source": "Wikipedia & Wikimedia Commons",
     "lastUpdated": "2026-03-01",
-    "isMockDemo": true
+    "isMockDemo": false
   },
   {
     "id": "kuakata-beach",
     "slug": "kuakata-sea-beach",
-    "name": { "en": "Kuakata Sea Beach", "bn": "কুয়াকাটা সমুদ্র সৈকত", "hi": "कुआकाटा समुद्र तट" },
+    "name": {
+      "en": "Kuakata Sea Beach",
+      "bn": "কুয়াকাটা সমুদ্র সৈকত",
+      "hi": "कुआकाटा समुद्र तट"
+    },
     "categoryId": "beaches",
     "divisionId": "barishal",
     "districtId": "patuakhali",
     "upazilaId": "kalapara",
-    "coordinates": { "lat": 21.8167, "lng": 90.1194 },
-    "shortDescription": { "en": "Known as Sagar Kanya, offering rare panoramic views of both sunrise and sunset over the sea.", "bn": "সাগরকন্যা কুয়াকাটা—যেখান থেকে সমুদ্রের বুকে সূর্যোদয় ও সূর্যাস্ত দুটিই দেখা যায়।", "hi": "सागरकन्या कुआकाटा—जहां समुद्र पर सूर्योदय और सूर्यास्त दोनों दिखते हैं।" },
-    "description": { "en": "Stretching 18 km along Bangladesh's southern coast, Kuakata blends serene beaches with Gangamati sunrise point, Fatrar Char mangrove forest, and Rakhine heritage.", "bn": "১৮ কিমি দীর্ঘ কুয়াকাটা সৈকতে সূর্যোদয়-সূর্যাস্ত, লাল কাঁকড়ার চর, ফাতরার চর ও রাখাইন পল্লী দেখা যায়।", "hi": "कुआकाटा अपने शांत तटों और रखाइन संस्कृति के लिए जाना जाता है।" },
+    "coordinates": {
+      "lat": 21.8167,
+      "lng": 90.1194
+    },
+    "shortDescription": {
+      "en": "Kuakata (Bengali: কুয়াকাটা) is a town of Patuakhali located in southern Bangladesh known for its panoramic sea beach.",
+      "bn": "সাগরকন্যা কুয়াকাটা—যেখান থেকে সমুদ্রের বুকে সূর্যোদয় ও সূর্যাস্ত দুটিই দেখা যায়।",
+      "hi": "सागरकन्या कुआकाटा—जहां समुद्र पर सूर्योदय और सूर्यास्त दोनों दिखते हैं।"
+    },
+    "description": {
+      "en": "Kuakata (Bengali: কুয়াকাটা) is a town of Patuakhali located in southern Bangladesh known for its panoramic sea beach. Kuakata beach is a sandy expanse 18 kilometres (11 mi) long and 3 kilometres (1.9 mi) wide. The beach offers unobstructed views of both the sunrise and sunset over the Bay of Bengal.",
+      "bn": "১৮ কিমি দীর্ঘ কুয়াকাটা সৈকতে সূর্যোদয়-সূর্যাস্ত, লাল কাঁকড়ার চর, ফাতরার চর ও রাখাইন পল্লী দেখা যায়।",
+      "hi": "कुआकाटा अपने शांत तटों और रखाइन संस्कृति के लिए जाना जाता है।"
+    },
     "bestTimeToVisit": "November to March",
     "duration": "2 Days",
     "difficulty": "Easy",
     "accessibility": "Direct highway access via Padma Bridge.",
     "safetyInfo": "Use local motorbikes or beach vehicles carefully on soft sand.",
     "photographyInfo": "Dawn at Gangamati Char and sunset at Lebur Char.",
-    "facilities": ["Beachfront Hotels", "Local Seafood BBQ", "Boat Tours to Fatrar Char"],
+    "facilities": [
+      "Beachfront Hotels",
+      "Local Seafood BBQ",
+      "Boat Tours to Fatrar Char"
+    ],
     "transportation": "6–7 hours direct bus from Dhaka via Padma Bridge.",
     "accommodationTips": "Wide range of coastal hotels along Kuakata Beach Road.",
     "foodTips": "Evening fresh sea-fish BBQ right on the beach.",
     "images": [
-      { "url": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1400&q=80", "caption": "Panoramic sunrise and sunset coast", "attribution": "Unsplash Open License" }
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Sunset%21_Their_best_moment_together.jpg/1280px-Sunset%21_Their_best_moment_together.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "caption": "Kuakata Sea Beach",
+        "attribution": "Wikimedia Commons — Sunset!_Their_best_moment_together.jpg"
+      }
     ],
     "isFeatured": true,
-    "verificationStatus": "verified",
-    "source": "Explore Bangladesh Curated Dataset",
+    "verificationStatus": "official_source",
+    "source": "Wikipedia & Wikimedia Commons",
     "lastUpdated": "2026-03-01",
-    "isMockDemo": true
+    "isMockDemo": false
   },
   {
     "id": "barishal-floating-markets",
     "slug": "barishal-floating-markets",
-    "name": { "en": "Barishal Floating Guava Markets", "bn": "বরিশালের ভাসমান পেয়ারা বাজার", "hi": "बारीसाल के तैरते अमरूद बाजार" },
+    "name": {
+      "en": "Barishal Floating Guava Markets",
+      "bn": "বরিশালের ভাসমান পেয়ারা বাজার",
+      "hi": "बारीसाल के तैरते अमरूद बाजार"
+    },
     "categoryId": "cultural",
     "divisionId": "barishal",
     "districtId": "jhalokati",
-    "coordinates": { "lat": 22.7115, "lng": 90.1745 },
-    "shortDescription": { "en": "Vibrant monsoon canal markets at Bhimruli and Atghar Kuriana packed with country boats of guavas.", "bn": "বর্ষায় ভিমরুলি ও আটঘর কুড়িয়ানার খালে শত শত নৌকায় ভাসমান পেয়ারা বাজার।", "hi": "मानसून में सैकड़ों नावों से सजा भीमरुली का प्रसिद्ध तैरता बाजार।" },
-    "description": { "en": "Each monsoon, farmers paddle wooden dinghies heaped with fresh guavas and hog plums through emerald canals at Bhimruli and Swarupkathi.", "bn": "বর্ষার সকালে ভিমরুলির খালে পেয়ারা ভর্তি শত শত নৌকার দৃশ্য বাংলাদেশের অনন্য সাংস্কৃতিক অভিজ্ঞতা।", "hi": "भीमरुली का तैरता बाजार फोटोग्राफी और ग्रामीण संस्कृति के लिए अद्भुत है।" },
+    "coordinates": {
+      "lat": 22.7115,
+      "lng": 90.1745
+    },
+    "shortDescription": {
+      "en": "Barisal ( or ; Bengali: বরিশাল, pronounced [boɾiʃal] ), officially known as Barishal, is a major city that lies on the banks of the Kirtankhola River in south-centr…",
+      "bn": "বর্ষায় ভিমরুলি ও আটঘর কুড়িয়ানার খালে শত শত নৌকায় ভাসমান পেয়ারা বাজার।",
+      "hi": "मानसून में सैकड़ों नावों से सजा भीमरुली का प्रसिद्ध तैरता बाजार।"
+    },
+    "description": {
+      "en": "Barisal ( or ; Bengali: বরিশাল, pronounced [boɾiʃal] ), officially known as Barishal, is a major city that lies on the banks of the Kirtankhola River in south-central Bangladesh. It is the largest city and the administrative headquarter of both Barisal District and Barisal Division. It is one of the oldest municipalities and river ports of the country. The city was once called the Venice of the East or the Venice of Bengal.",
+      "bn": "বর্ষার সকালে ভিমরুলির খালে পেয়ারা ভর্তি শত শত নৌকার দৃশ্য বাংলাদেশের অনন্য সাংস্কৃতিক অভিজ্ঞতা।",
+      "hi": "भीमरुली का तैरता बाजार फोटोग्राफी और ग्रामीण संस्कृति के लिए अद्भुत है।"
+    },
     "bestTimeToVisit": "July to September (peak guava harvest, 7 AM – 11 AM)",
     "duration": "Half Day",
     "difficulty": "Easy",
     "accessibility": "Reached by road from Barishal city followed by local wooden boat.",
     "safetyInfo": "Carry rain gear and life jackets on canal boats.",
     "photographyInfo": "Morning market hustle from the canal bridge at Bhimruli.",
-    "facilities": ["Local Boat Rentals", "Village Tea Stalls"],
+    "facilities": [
+      "Local Boat Rentals",
+      "Village Tea Stalls"
+    ],
     "transportation": "1 hour from Barishal city; overnight launch or Padma Bridge bus from Dhaka.",
     "accommodationTips": "Stay in Barishal city hotels.",
     "foodTips": "Freshly picked guavas, amra, and Barishal Hilsa.",
     "images": [
-      { "url": "https://images.unsplash.com/photo-1524492412937-b28074a5d7da?auto=format&fit=crop&w=1400&q=80", "caption": "Traditional river market culture", "attribution": "Unsplash Open License" }
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Barisal_Launch_Terninal.jpg/1280px-Barisal_Launch_Terninal.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "caption": "Barishal Floating Guava Markets",
+        "attribution": "Wikimedia Commons — Barisal_Launch_Terninal.jpg"
+      }
     ],
     "isFeatured": true,
-    "verificationStatus": "verified",
-    "source": "Explore Bangladesh Curated Dataset",
+    "verificationStatus": "official_source",
+    "source": "Wikipedia & Wikimedia Commons",
     "lastUpdated": "2026-03-01",
-    "isMockDemo": true
+    "isMockDemo": false
   },
   {
     "id": "puthia-temple-complex",
     "slug": "puthia-temple-complex",
-    "name": { "en": "Puthia Temple Complex", "bn": "পুঠিয়া রাজবাড়ি ও মন্দির কমপ্লেক্স", "hi": "पुठिया मंदिर परिसर" },
+    "name": {
+      "en": "Puthia Temple Complex",
+      "bn": "পুঠিয়া রাজবাড়ি ও মন্দির কমপ্লেক্স",
+      "hi": "पुठिया मंदिर परिसर"
+    },
     "categoryId": "archaeological",
     "divisionId": "rajshahi",
     "districtId": "rajshahi",
     "upazilaId": "puthia",
-    "coordinates": { "lat": 24.3647, "lng": 88.8364 },
-    "shortDescription": { "en": "Exquisite cluster of 16th–19th century terracotta temples and the grand Puthia Rajbari.", "bn": "ষোড়শ থেকে ঊনবিংশ শতকের নান্দনিক টেরাকোটা মন্দির ও ঐতিহাসিক পুঠিয়া রাজবাড়ি।", "hi": "16वीं-19वीं सदी के खूबसूरत टेराकोटा मंदिर और पुठिया राजबाड़ी।" },
-    "description": { "en": "Surrounding a serene courtyard and reflective ponds, Puthia features the monumental Pancharatna Govinda Temple, Shiva Temple, and Indo-Saracenic Rajbari.", "bn": "পঞ্চরত্ন গোবিন্দ মন্দির, শিব মন্দির ও পুঠিয়া রাজবাড়ির স্থাপত্য বাংলাদেশের প্রত্নতাত্ত্বিক রত্ন।", "hi": "पुठिया मंदिर परिसर अपनी टेराकोटा कला के लिए प्रसिद्ध है।" },
+    "coordinates": {
+      "lat": 24.3647,
+      "lng": 88.8364
+    },
+    "shortDescription": {
+      "en": "The Puthia Temple Complex consists of a cluster of notable old Hindu temples in Puthia Upazila, Rajshahi District, Bangladesh.",
+      "bn": "ষোড়শ থেকে ঊনবিংশ শতকের নান্দনিক টেরাকোটা মন্দির ও ঐতিহাসিক পুঠিয়া রাজবাড়ি।",
+      "hi": "16वीं-19वीं सदी के खूबसूरत टेराकोटा मंदिर और पुठिया राजबाड़ी।"
+    },
+    "description": {
+      "en": "The Puthia Temple Complex consists of a cluster of notable old Hindu temples in Puthia Upazila, Rajshahi District, Bangladesh. Located 23 km to the east of Rajshahi city, it has the largest number of historic temples in Bangladesh. The temples were built by Hindu Zamindars Rajas of the Puthia Raj family who were noted philanthropists of Rajshahi. The temples have been built in terracotta in a variety of styles combining the typical Jor-bangla Style architecture with other influences.",
+      "bn": "পঞ্চরত্ন গোবিন্দ মন্দির, শিব মন্দির ও পুঠিয়া রাজবাড়ির স্থাপত্য বাংলাদেশের প্রত্নতাত্ত্বিক রত্ন।",
+      "hi": "पुठिया मंदिर परिसर अपनी टेराकोटा कला के लिए प्रसिद्ध है।"
+    },
     "bestTimeToVisit": "November to February",
     "duration": "3 Hours",
     "difficulty": "Easy",
     "accessibility": "Flat grassy courtyard right off the Dhaka–Rajshahi Highway.",
     "safetyInfo": "Respect heritage masonry and active temple spaces.",
     "photographyInfo": "Warm afternoon light on the red terracotta Govinda Temple.",
-    "facilities": ["Heritage Lawns", "Local Guides", "Parking"],
+    "facilities": [
+      "Heritage Lawns",
+      "Local Guides",
+      "Parking"
+    ],
     "transportation": "45 minutes east of Rajshahi city.",
     "accommodationTips": "Stay in Rajshahi city.",
     "foodTips": "Try Rajshahi Kalai Ruti and seasonal mangoes.",
     "images": [
-      { "url": "https://images.unsplash.com/photo-1582510003544-4d00b7f74220?auto=format&fit=crop&w=1400&q=80", "caption": "Historic terracotta temple heritage", "attribution": "Unsplash Open License" }
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Shiva_temple_at_Puthia%2C_Rajshahi.JPG/1280px-Shiva_temple_at_Puthia%2C_Rajshahi.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "caption": "Puthia Temple Complex",
+        "attribution": "Wikimedia Commons — Shiva_temple_at_Puthia,_Rajshahi.JPG"
+      }
     ],
     "isFeatured": true,
-    "verificationStatus": "verified",
-    "source": "Explore Bangladesh Curated Dataset",
+    "verificationStatus": "official_source",
+    "source": "Wikipedia & Wikimedia Commons",
     "lastUpdated": "2026-03-01",
-    "isMockDemo": true
+    "isMockDemo": false
   },
   {
     "id": "kantajew-temple",
     "slug": "kantajew-temple",
-    "name": { "en": "Kantajew Temple", "bn": "কান্তজিউ মন্দির", "hi": "कांताजी मंदिर" },
+    "name": {
+      "en": "Kantajew Temple",
+      "bn": "কান্তজিউ মন্দির",
+      "hi": "कांताजी मंदिर"
+    },
     "categoryId": "archaeological",
     "divisionId": "rangpur",
     "districtId": "dinajpur",
-    "coordinates": { "lat": 25.7831, "lng": 88.6606 },
-    "shortDescription": { "en": "18th-century terracotta masterpiece covered in thousands of hand-carved epic plaques.", "bn": "অষ্টাদশ শতকের অনন্য টেরাকোটা শিল্পকর্মে সমৃদ্ধ দিনাজপুরের বিশ্বখ্যাত কান্তজিউ মন্দির।", "hi": "हजारों टेराकोटा कलाकृतियों से सजा 18वीं सदी का अद्भुत मंदिर।" },
-    "description": { "en": "Built by Maharaja Pran Nath in Dinajpur, every inch of Kantajew Temple's exterior tells stories from the Ramayana, Mahabharata, and Mughal court life in baked clay.", "bn": "মহারাজা প্রাণনাথ নির্মিত কান্তজিউ মন্দিরের দেয়ালের প্রতিটি টেরাকোটা ফলক প্রাচীন বাংলার শিল্পকলার বিস্ময়।", "hi": "कांताजी मंदिर की दीवारों पर रामायण और महाभारत की कथाएं उकेरी गई हैं।" },
+    "coordinates": {
+      "lat": 25.7831,
+      "lng": 88.6606
+    },
+    "shortDescription": {
+      "en": "Kantanagar Temple, commonly known as Kantaji Temple or Kantajew Temple (Bengali: কান্তজিউ মন্দির) at Kantanagar, is a Hindu temple in Dinajpur, Bangladesh.",
+      "bn": "অষ্টাদশ শতকের অনন্য টেরাকোটা শিল্পকর্মে সমৃদ্ধ দিনাজপুরের বিশ্বখ্যাত কান্তজিউ মন্দির।",
+      "hi": "हजारों टेराकोटा कलाकृतियों से सजा 18वीं सदी का अद्भुत मंदिर।"
+    },
+    "description": {
+      "en": "Kantanagar Temple, commonly known as Kantaji Temple or Kantajew Temple (Bengali: কান্তজিউ মন্দির) at Kantanagar, is a Hindu temple in Dinajpur, Bangladesh. The temple is an 18th century religious edifice. The temple belongs to the Hindu Kanta or Krishna, and is most popular with the Rukmini-Krishna devotees (assembly of memorable love) in Bengal. This temple is dedicated to Krishna and his wife Rukmini.",
+      "bn": "মহারাজা প্রাণনাথ নির্মিত কান্তজিউ মন্দিরের দেয়ালের প্রতিটি টেরাকোটা ফলক প্রাচীন বাংলার শিল্পকলার বিস্ময়।",
+      "hi": "कांताजी मंदिर की दीवारों पर रामायण और महाभारत की कथाएं उकेरी गई हैं।"
+    },
     "bestTimeToVisit": "November to February",
     "duration": "2–3 Hours",
     "difficulty": "Easy",
     "accessibility": "Level temple grounds with easy road access from Dinajpur.",
     "safetyInfo": "Avoid touching delicate 300-year-old terracotta panels.",
     "photographyInfo": "Morning and late afternoon side-light highlights the intricate carvings.",
-    "facilities": ["Parking", "Local Craft Stalls", "Nearby Nayabad Mosque"],
+    "facilities": [
+      "Parking",
+      "Local Craft Stalls",
+      "Nearby Nayabad Mosque"
+    ],
     "transportation": "40 minutes north of Dinajpur town via highway.",
     "accommodationTips": "Stay in Dinajpur town or Parjatan Motel.",
     "foodTips": "Try Dinajpur Kataribhog rice meals and seasonal litchis.",
     "images": [
-      { "url": "https://images.unsplash.com/photo-1582510003544-4d00b7f74220?auto=format&fit=crop&w=1400&q=80", "caption": "Intricate terracotta architectural details", "attribution": "Unsplash Open License" }
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Kantaji_Temple_Dinajpur_Bangladesh_%2812%29.JPG/1280px-Kantaji_Temple_Dinajpur_Bangladesh_%2812%29.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "caption": "Kantajew Temple",
+        "attribution": "Wikimedia Commons — Kantaji_Temple_Dinajpur_Bangladesh_(12).JPG"
+      }
     ],
     "isFeatured": true,
-    "verificationStatus": "verified",
-    "source": "Explore Bangladesh Curated Dataset",
+    "verificationStatus": "official_source",
+    "source": "Wikipedia & Wikimedia Commons",
     "lastUpdated": "2026-03-01",
-    "isMockDemo": true
+    "isMockDemo": false
   },
   {
     "id": "tajhat-palace",
     "slug": "tajhat-palace",
-    "name": { "en": "Tajhat Palace", "bn": "তাজহাট জমিদার বাড়ি", "hi": "ताजहाट पैलेस" },
+    "name": {
+      "en": "Tajhat Palace",
+      "bn": "তাজহাট জমিদার বাড়ি",
+      "hi": "ताजहाट पैलेस"
+    },
     "categoryId": "historical",
     "divisionId": "rangpur",
     "districtId": "rangpur",
-    "coordinates": { "lat": 25.7204, "lng": 89.2806 },
-    "shortDescription": { "en": "Majestic early-20th-century white marble-staircase palace and archaeological museum in Rangpur.", "bn": "রংপুরের ঐতিহাসিক শ্বেতপাথরের সিঁড়িবিশিষ্ট তাজহাট প্রাসাদ ও জাদুঘর।", "hi": "रंगपुर का भव्य ऐतिहासिक महल और पुरातत्व संग्रहालय।" },
-    "description": { "en": "Built by Maharaja Kumar Gopal Lal Roy, Tajhat Palace showcases grand neoclassical columns, Italian marble stairs, and a museum of ancient Bengal sculptures.", "bn": "মহারাজা গোপাল লাল রায় নির্মিত তাজহাট প্রাসাদ ও এর জাদুঘর উত্তরবঙ্গের অন্যতম প্রধান ঐতিহাসিক নিদর্শন।", "hi": "ताजहाट पैलेस उत्तर बंगाल की सबसे भव्य ऐतिहासिक इमारतों में से एक है।" },
+    "coordinates": {
+      "lat": 25.7204,
+      "lng": 89.2806
+    },
+    "shortDescription": {
+      "en": "Tajhat Palace (Bengali: তাজহাট রাজবাড়ী Tājahāṭa Rājabāṛī) or Tajhat Rajbari is a historic palace in Rangpur, Bangladesh.",
+      "bn": "রংপুরের ঐতিহাসিক শ্বেতপাথরের সিঁড়িবিশিষ্ট তাজহাট প্রাসাদ ও জাদুঘর।",
+      "hi": "रंगपुर का भव्य ऐतिहासिक महल और पुरातत्व संग्रहालय।"
+    },
+    "description": {
+      "en": "Tajhat Palace (Bengali: তাজহাট রাজবাড়ী Tājahāṭa Rājabāṛī) or Tajhat Rajbari is a historic palace in Rangpur, Bangladesh. This palace now holds the Rangpur museum. Tajhat Palace is situated six km south-east of the city of Rangpur, on the outskirts of town.",
+      "bn": "মহারাজা গোপাল লাল রায় নির্মিত তাজহাট প্রাসাদ ও এর জাদুঘর উত্তরবঙ্গের অন্যতম প্রধান ঐতিহাসিক নিদর্শন।",
+      "hi": "ताजहाट पैलेस उत्तर बंगाल की सबसे भव्य ऐतिहासिक इमारतों में से एक है।"
+    },
     "bestTimeToVisit": "October to March",
     "duration": "2 Hours",
     "difficulty": "Easy",
     "accessibility": "Wide landscaped lawn and accessible ground floor.",
     "safetyInfo": "Photography rules apply inside museum galleries.",
     "photographyInfo": "Symmetrical front lawn view framed by royal palms.",
-    "facilities": ["Museum", "Gardens", "Parking"],
+    "facilities": [
+      "Museum",
+      "Gardens",
+      "Parking"
+    ],
     "transportation": "15 minutes from Rangpur city center.",
     "accommodationTips": "Hotels in Rangpur city.",
     "foodTips": "Try Haribhanga mango in June–July and northern winter pitha.",
     "images": [
-      { "url": "https://images.unsplash.com/photo-1564507592333-c60657eea523?auto=format&fit=crop&w=1400&q=80", "caption": "Grand colonial-era palace facade", "attribution": "Unsplash Open License" }
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Tajhat_Palace_Rangpur_city.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "caption": "Tajhat Palace",
+        "attribution": "Wikimedia Commons — Tajhat_Palace_Rangpur_city.jpg"
+      }
     ],
-    "verificationStatus": "verified",
-    "source": "Explore Bangladesh Curated Dataset",
+    "verificationStatus": "official_source",
+    "source": "Wikipedia & Wikimedia Commons",
     "lastUpdated": "2026-03-01",
-    "isMockDemo": true
+    "isMockDemo": false
   },
   {
     "id": "shashi-lodge",
     "slug": "shashi-lodge",
-    "name": { "en": "Shashi Lodge", "bn": "শশীলজ", "hi": "शशि लॉज" },
+    "name": {
+      "en": "Shashi Lodge",
+      "bn": "শশীলজ",
+      "hi": "शशि लॉज"
+    },
     "categoryId": "historical",
     "divisionId": "mymensingh",
     "districtId": "mymensingh",
-    "coordinates": { "lat": 24.7568, "lng": 90.4055 },
-    "shortDescription": { "en": "Elegant 19th-century Maharaja palace with Greek-inspired marble fountain garden in Mymensingh.", "bn": "ময়মনসিংহের ঐতিহ্যবাহী শশীলজ—নান্দনিক প্রাসাদ ও ফোয়ারা উদ্যান।", "hi": "मैमनसिंह का ऐतिहासिक शाही महल और सुंदर उद्यान।" },
-    "description": { "en": "Built by Maharaja Suryakanta Acharya Chowdhury, Shashi Lodge enchants visitors with its neoclassical facade, marble Venus fountain, and nearby Brahmaputra riverfront.", "bn": "মহারাজা সূর্যকান্ত আচার্য চৌধুরী নির্মিত শশীলজ ময়মনসিংহের ঐতিহাসিক ও স্থাপত্য গৌরবের প্রতীক।", "hi": "शशि लॉज अपनी सुंदर वास्तुकला और शांत बगीचे के लिए प्रसिद्ध है।" },
+    "coordinates": {
+      "lat": 24.7568,
+      "lng": 90.4055
+    },
+    "shortDescription": {
+      "en": "The Shashi Lodge (Bengali: শশী লজ), also known as the Rajbari of Mymensingh, was the palace-residence of Maharaja Shashikant Acharya, who was the Maharaja of the Mu…",
+      "bn": "ময়মনসিংহের ঐতিহ্যবাহী শশীলজ—নান্দনিক প্রাসাদ ও ফোয়ারা উদ্যান।",
+      "hi": "मैमनसिंह का ऐतिहासिक शाही महल और सुंदर उद्यान।"
+    },
+    "description": {
+      "en": "The Shashi Lodge (Bengali: শশী লজ), also known as the Rajbari of Mymensingh, was the palace-residence of Maharaja Shashikant Acharya, who was the Maharaja of the Muktagacha Zamindari Estate in Mymensingh of East Bengal during the time of the British Raj in India. The palace is located by the river Brahmaputra, in the heart of Mymensingh, Bangladesh. Through the end of the British Raj and the partition of India in 1947, East Bengal became the eastern wing of the independent state of Pakistan. After the passing of the East Bengal State Acquisition and Tenancy Act of 1950 by the democratic Government of East Bengal in the Dominion of Pakistan, the zamindari system was abolished.",
+      "bn": "মহারাজা সূর্যকান্ত আচার্য চৌধুরী নির্মিত শশীলজ ময়মনসিংহের ঐতিহাসিক ও স্থাপত্য গৌরবের প্রতীক।",
+      "hi": "शशि लॉज अपनी सुंदर वास्तुकला और शांत बगीचे के लिए प्रसिद्ध है।"
+    },
     "bestTimeToVisit": "October to March",
     "duration": "1.5 Hours",
     "difficulty": "Easy",
     "accessibility": "Central Mymensingh city location with flat walkways.",
     "safetyInfo": "Peaceful heritage compound.",
     "photographyInfo": "Morning sunlight on the central fountain and portico.",
-    "facilities": ["Heritage Museum", "Gardens"],
+    "facilities": [
+      "Heritage Museum",
+      "Gardens"
+    ],
     "transportation": "2.5–3 hours from Dhaka by train or bus to Mymensingh.",
     "accommodationTips": "Hotels in Mymensingh city.",
     "foodTips": "Don't miss authentic Muktagacha Monda sweets nearby.",
     "images": [
-      { "url": "https://images.unsplash.com/photo-1564507592333-c60657eea523?auto=format&fit=crop&w=1400&q=80", "caption": "Neoclassical palace heritage in Mymensingh", "attribution": "Unsplash Open License" }
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Shashi_Lodge_best_view.jpg/1280px-Shashi_Lodge_best_view.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "caption": "Shashi Lodge",
+        "attribution": "Wikimedia Commons — Shashi_Lodge_best_view.jpg"
+      }
     ],
-    "verificationStatus": "verified",
-    "source": "Explore Bangladesh Curated Dataset",
+    "verificationStatus": "official_source",
+    "source": "Wikipedia & Wikimedia Commons",
     "lastUpdated": "2026-03-01",
-    "isMockDemo": true
+    "isMockDemo": false
   },
   {
     "id": "tanguar-haor",
     "slug": "tanguar-haor",
-    "name": { "en": "Tanguar Haor", "bn": "টাঙ্গুয়ার হাওর", "hi": "टांगुआर हाओर" },
+    "name": {
+      "en": "Tanguar Haor",
+      "bn": "টাঙ্গুয়ার হাওর",
+      "hi": "टांगुआर हाओर"
+    },
     "categoryId": "rivers",
     "divisionId": "sylhet",
     "districtId": "sunamganj",
-    "coordinates": { "lat": 25.1489, "lng": 91.0725 },
-    "shortDescription": { "en": "Ramsar-listed wetland sea in Sunamganj offering houseboat journeys beneath the Meghalaya hills.", "bn": "সুনামগঞ্জের রামসার স্বীকৃত জলাভূমি—মেঘালয় পাহাড়ের নিচে হাউসবোট ভ্রমণ।", "hi": "सुनामगंज की विशाल आर्द्रभूमि और हाउसबोट यात्रा।" },
-    "description": { "en": "During monsoon, Tanguar Haor expands into a mirror-like inland sea where houseboats drift past watchtowers, submerged swamp trees, Niladri Lake, and Shimul Bagan.", "bn": "বর্ষায় টাঙ্গুয়ার হাওরে হাউসবোটে রাত্রিযাপন, ওয়াচ টাওয়ার ও নীলাদ্রি লেক ভ্রমণ বাংলাদেশের অন্যতম জনপ্রিয় অভিজ্ঞতা।", "hi": "टांगुआर हाओर में हाउसबोट पर रात बिताना एक अविस्मरणीय अनुभव है।" },
+    "coordinates": {
+      "lat": 25.1489,
+      "lng": 91.0725
+    },
+    "shortDescription": {
+      "en": "Tanguar Haor (Bengali: টাঙ্গুয়ার হাওর) is a wetland ecosystem located in the Dharmapasha and Tahirpur upazilas of Sunamganj District in Bangladesh.",
+      "bn": "সুনামগঞ্জের রামসার স্বীকৃত জলাভূমি—মেঘালয় পাহাড়ের নিচে হাউসবোট ভ্রমণ।",
+      "hi": "सुनामगंज की विशाल आर्द्रभूमि और हाउसबोट यात्रा।"
+    },
+    "description": {
+      "en": "Tanguar Haor (Bengali: টাঙ্গুয়ার হাওর) is a wetland ecosystem located in the Dharmapasha and Tahirpur upazilas of Sunamganj District in Bangladesh. The area of Tanguar Haor including 46 villages within the haor is about 100 square kilometres (39 sq mi) of which 2,802.36 ha2 is wetland. It is the source of livelihood for more than 40,000 people. Bangladesh declared it an Ecologically Critical Area in 1999, considering its critical condition as a result of overexploitation of its natural resources.",
+      "bn": "বর্ষায় টাঙ্গুয়ার হাওরে হাউসবোটে রাত্রিযাপন, ওয়াচ টাওয়ার ও নীলাদ্রি লেক ভ্রমণ বাংলাদেশের অন্যতম জনপ্রিয় অভিজ্ঞতা।",
+      "hi": "टांगुआर हाओर में हाउसबोट पर रात बिताना एक अविस्मरणीय अनुभव है।"
+    },
     "bestTimeToVisit": "July to October (Houseboats) / Dec–Feb (Migratory Birds)",
     "duration": "2 Days / 1 Night",
     "difficulty": "Easy",
     "accessibility": "Houseboats depart from Sunamganj Saheb Bari Ghat or Tahirpur.",
     "safetyInfo": "Always wear life jackets when swimming; avoid single-use plastics in the Ramsar sanctuary.",
     "photographyInfo": "Sunset clouds reflecting on the calm haor water with Meghalaya silhouettes.",
-    "facilities": ["Wooden Houseboats", "Watchtower", "Local Guides"],
+    "facilities": [
+      "Wooden Houseboats",
+      "Watchtower",
+      "Local Guides"
+    ],
     "transportation": "Overnight bus Dhaka to Sunamganj (~6–7 hrs), then board houseboat.",
     "accommodationTips": "Book traditional or AC houseboats in advance for weekends.",
     "foodTips": "Freshly cooked haor boal, Pabda fish, and duck curry aboard houseboats.",
     "images": [
-      { "url": "https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=1400&q=80", "caption": "Expansive wetland horizon beneath misty hills", "attribution": "Unsplash Open License" }
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Tanguar_Haor_1.jpg/1280px-Tanguar_Haor_1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "caption": "Tanguar Haor",
+        "attribution": "Wikimedia Commons — Tanguar_Haor_1.jpg"
+      }
     ],
     "has3DView": true,
     "isFeatured": true,
     "isTrending": true,
-    "verificationStatus": "verified",
-    "source": "Explore Bangladesh Curated Dataset",
+    "verificationStatus": "official_source",
+    "source": "Wikipedia & Wikimedia Commons",
     "lastUpdated": "2026-03-01",
-    "isMockDemo": true
+    "isMockDemo": false
   }
 ]
-

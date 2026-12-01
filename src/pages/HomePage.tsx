@@ -33,25 +33,25 @@ const EXPERIENCES = [
   {
     title: 'Sunrise at Kuakata & Cox\'s Bazar',
     subtitle: 'Golden coastal mornings along the Bay of Bengal',
-    image: 'https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=800&q=80',
+    image: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/A_dusk_at_Cox%27s_Bazar_sea_beach.jpg/1280px-A_dusk_at_Cox%27s_Bazar_sea_beach.jpg',
     to: '/category/beaches',
   },
   {
     title: 'Tea Garden Walking in Sreemangal',
     subtitle: 'Emerald slopes, rainforest trails & Seven Layer Tea',
-    image: 'https://images.unsplash.com/photo-1596401057633-54a8fe8ef647?auto=format&fit=crop&w=800&q=80',
+    image: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Sreemangal_tea_garden_2017-08-20.jpg/1280px-Sreemangal_tea_garden_2017-08-20.jpg',
     to: '/category/tea-gardens',
   },
   {
     title: 'Haor & Swamp Boat Expeditions',
     subtitle: 'Drift through Ratargul and Tanguar Haor wetlands',
-    image: 'https://images.unsplash.com/photo-1448375240586-882707db888b?auto=format&fit=crop&w=800&q=80',
+    image: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/%E0%A6%AA%E0%A6%BE%E0%A6%A8%E0%A6%BF%E0%A6%A4%E0%A7%87_%E0%A6%A8%E0%A6%BF%E0%A6%AE%E0%A6%9C%E0%A7%8D%E0%A6%9C%E0%A6%BF%E0%A6%A4_%E0%A6%B0%E0%A6%BE%E0%A6%A4%E0%A6%BE%E0%A6%B0%E0%A6%97%E0%A7%81%E0%A6%B2_%E0%A6%9C%E0%A6%B2%E0%A6%BE%E0%A6%AC%E0%A6%A8%E0%A7%87%E0%A6%B0_%E0%A6%97%E0%A6%BE%E0%A6%9B.jpg/1280px-%E0%A6%AA%E0%A6%BE%E0%A6%A8%E0%A6%BF%E0%A6%A4%E0%A7%87_%E0%A6%A8%E0%A6%BF%E0%A6%AE%E0%A6%9C%E0%A7%8D%E0%A6%9C%E0%A6%BF%E0%A6%A4_%E0%A6%B0%E0%A6%BE%E0%A6%A4%E0%A6%BE%E0%A6%B0%E0%A6%97%E0%A7%81%E0%A6%B2_%E0%A6%9C%E0%A6%B2%E0%A6%BE%E0%A6%AC%E0%A6%A8%E0%A7%87%E0%A6%B0_%E0%A6%97%E0%A6%BE%E0%A6%9B.jpg',
     to: '/category/rivers',
   },
   {
     title: 'Hill Tracts Trekking & Clouds',
     subtitle: 'Sajek Valley, Nilgiri, and Sangu River trails',
-    image: 'https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=800&q=80',
+    image: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Sajek_Valley_2_%28cropped%29.jpg/1280px-Sajek_Valley_2_%28cropped%29.jpg',
     to: '/category/mountains',
   },
 ];
@@ -94,8 +94,8 @@ export const HomePage: React.FC = () => {
       {/* Section 2 — Hero */}
       <section className="relative min-h-[580px] lg:min-h-[640px] flex items-center overflow-hidden">
         <img
-          src="https://images.unsplash.com/photo-1596401057633-54a8fe8ef647?auto=format&fit=crop&w=1920&q=85"
-          alt="Lush green landscapes of Bangladesh"
+          src="https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Sajek_Valley_2_%28cropped%29.jpg/1280px-Sajek_Valley_2_%28cropped%29.jpg"
+          alt="Sajek Valley, Bangladesh — Wikimedia Commons"
           className="absolute inset-0 h-full w-full object-cover"
         />
         <div className="absolute inset-0 bg-gradient-to-br from-forest-900/85 via-forest-800/70 to-forest-700/50" />

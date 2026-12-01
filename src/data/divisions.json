@@ -2,186 +2,321 @@
   {
     "id": "dhaka",
     "slug": "dhaka",
-    "name": { "en": "Dhaka", "bn": "ঢাকা", "hi": "ढाका" },
+    "name": {
+      "en": "Dhaka",
+      "bn": "ঢাকা",
+      "hi": "ढाका"
+    },
     "color": "#16845B",
     "districtCount": 13,
-    "coordinates": { "lat": 23.8103, "lng": 90.4125 },
-    "coverImage": "https://images.unsplash.com/photo-1623676681048-845f5077313d?auto=format&fit=crop&w=1400&q=80",
-    "imageAttribution": "Unsplash Open License",
+    "coordinates": {
+      "lat": 23.8103,
+      "lng": 90.4125
+    },
+    "coverImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Dhaka_April_%2833244268934%29.jpg/1280px-Dhaka_April_%2833244268934%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageAttribution": "Wikimedia Commons — Dhaka_April_(33244268934).jpg",
     "shortDescription": {
-      "en": "The vibrant capital region blending Mughal heritage, historic river ports, and ancient Bengal capitals.",
+      "en": "Dhaka Division (Bengali: ঢাকা বিভাগ, romanized: Ḍhaka Bibhag) is an administrative division of Bangladesh.",
       "bn": "মুঘল ঐতিহ্য, ঐতিহাসিক নদীবন্দর এবং প্রাচীন বাংলার রাজধানী নিয়ে গঠিত প্রাণবন্ত কেন্দ্রীয় বিভাগ।",
       "hi": "मुगल विरासत, ऐतिहासिक नदी बंदरगाहों और प्राचीन बंगाल की राजधानी वाला जीवंत केंद्रीय मंडल।"
     },
     "longDescription": {
-      "en": "Dhaka Division sits at the geographic and cultural heart of Bangladesh. Beyond the bustling metropolis of Dhaka, the division encompasses historic Sonargaon, Panam City, the Padma wetlands, Bhawal forests, and artisan weaving towns across 13 districts.",
-      "bn": "ঢাকা বিভাগ বাংলাদেশের ভৌগোলিক ও সাংস্কৃতিক কেন্দ্রবিন্দু। প্রাণবন্ত ঢাকা মহানগরীর পাশাপাশি এই বিভাগের ১৩টি জেলায় রয়েছে ঐতিহাসিক সোনারগাঁও, পানাম নগর, ভাওয়াল বন এবং ঐতিহ্যবাহী তাঁতশিল্প।",
+      "en": "Dhaka Division (Bengali: ঢাকা বিভাগ, romanized: Ḍhaka Bibhag) is an administrative division of Bangladesh. Dhaka serves as the capital city of Dhaka Division, the Dhaka District and Bangladesh. The division remains a population magnet, and covers an area of 21,000 km2 with a population in excess of 44 million, it is one of the fastest growing populous administrative divisions of the world, growing at a rate of 1.94% since prior count, compared with the national average of 1.22%. Dhaka Division borders every other division in the country except Rangpur Division.",
+      "bn": "ঢাকা বিভাগ বাংলাদেশ এর আটটি প্রশাসনিক বিভাগের মধ্যে অন্যতম। এটি বাংলাদেশের কেন্দ্রীয় অঞ্চলে অবস্থিত।",
       "hi": "ढाका मंडल बांग्लादेश के भौगोलिक और सांस्कृतिक केंद्र में स्थित है। इसमें ऐतिहासिक सोनारगांव, पनाम सिटी और 13 जिले शामिल हैं।"
     },
-    "highlights": ["Lalbagh Fort", "Ahsan Manzil", "National Parliament", "Sonargaon & Panam City"],
-    "famousFoods": ["Old Dhaka Kacchi Biryani", "Bakarkhani", "Morog Polao", "Tangail Chomchom"],
+    "highlights": [
+      "Lalbagh Fort",
+      "Ahsan Manzil",
+      "National Parliament",
+      "Sonargaon & Panam City"
+    ],
+    "famousFoods": [
+      "Old Dhaka Kacchi Biryani",
+      "Bakarkhani",
+      "Morog Polao",
+      "Tangail Chomchom"
+    ],
     "bestSeason": "November to February"
   },
   {
     "id": "chattogram",
     "slug": "chattogram",
-    "name": { "en": "Chattogram", "bn": "চট্টগ্রাম", "hi": "चट्टोग्राम" },
+    "name": {
+      "en": "Chattogram",
+      "bn": "চট্টগ্রাম",
+      "hi": "चट्टोग्राम"
+    },
     "color": "#1D6FA5",
     "districtCount": 11,
-    "coordinates": { "lat": 22.3569, "lng": 91.7832 },
-    "coverImage": "https://images.unsplash.com/photo-1589308078059-be1415eab4c3?auto=format&fit=crop&w=1400&q=80",
-    "imageAttribution": "Unsplash Open License",
+    "coordinates": {
+      "lat": 22.3569,
+      "lng": 91.7832
+    },
+    "coverImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Chittagong_Port.jpg/1280px-Chittagong_Port.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageAttribution": "Wikimedia Commons — Chittagong_Port.jpg",
     "shortDescription": {
-      "en": "Home to the world's longest natural sea beach, misty hill tracts, coral islands, and Kaptai Lake.",
+      "en": "Chittagong Division (Bengali: চট্টগ্রাম বিভাগ), officially Chattogram Division, is geographically the largest of the eight administrative Divisions of Bangladesh.",
       "bn": "বিশ্বের দীর্ঘতম প্রাকৃতিক সমুদ্র সৈকত, মেঘের পাহাড়, প্রবাল দ্বীপ এবং কাপ্তাই লেকের বিভাগ।",
       "hi": "दुनिया के सबसे लंबे प्राकृतिक समुद्र तट, पहाड़ियों, प्रवाल द्वीप और कप्तई झील का घर।"
     },
     "longDescription": {
-      "en": "Chattogram Division offers Bangladesh's most dramatic geographic contrast—from the sweeping golden shoreline of Cox's Bazar and St. Martin's Island to the misty peaks of Bandarban, Rangamati, and Khagrachhari.",
-      "bn": "চট্টগ্রাম বিভাগে রয়েছে বাংলাদেশের সবচেয়ে বৈচিত্র্যময় প্রকৃতি—কক্সবাজার সমুদ্র সৈকত ও সেন্ট মার্টিন দ্বীপ থেকে বান্দরবান, রাঙ্গামাটি ও খাগড়াছড়ির সবুজ পাহাড়।",
+      "en": "Chittagong Division (Bengali: চট্টগ্রাম বিভাগ), officially Chattogram Division, is geographically the largest of the eight administrative Divisions of Bangladesh. It covers the southeasternmost areas of the country, with a total area of 34,529.97 km2 (13,332.10 sq mi) and a population according to the 2022 census of 33,202,326, which made it the second most populous division of Bangladesh and the 45th most populous subnational entity in the world — more populous than all but 43 other countries. Chittagong Division is home to Cox's Bazar, the longest natural sea beach in the world; as well as St. Martin's Island, Bangladesh's sole coral reef.",
+      "bn": "চট্টগ্রাম বিভাগ:- বাংলাদেশের দক্ষিণ-পূর্বাঞ্চলের একটি বিভাগ। বাংলাদেশের আটটি প্রশাসনিক বিভাগের মধ্যে এটি বৃহত্তম বিভাগ। ৩৪,৫২৭.৯৭ কিমি২ (১৩,৩৩১.৩২ মা২) এলাকার এই বিভাগটি সিলেট ব্যতীত বাংলাদেশের পূর্বাঞ্চল (সিলেট ব্যতীত) গঠন করে। এর বিভাগীয় সদরদপ্তর চট্টগ্রাম জেলায় অবস্থিত।",
       "hi": "चट्टोग्राम मंडल कॉक्स बाजार के समुद्र तटों से लेकर बंदरबन और रंगामती की पहाड़ियों तक अद्वितीय विविधता प्रदान करता है।"
     },
-    "highlights": ["Cox's Bazar Sea Beach", "Sajek Valley", "Nilgiri Hills", "Kaptai Lake"],
-    "famousFoods": ["Mezbani Beef", "Kala Bhuna", "Dry Fish Bhorta (Shutki)", "Bamboo Chicken"],
+    "highlights": [
+      "Cox's Bazar Sea Beach",
+      "Sajek Valley",
+      "Nilgiri Hills",
+      "Kaptai Lake"
+    ],
+    "famousFoods": [
+      "Mezbani Beef",
+      "Kala Bhuna",
+      "Dry Fish Bhorta (Shutki)",
+      "Bamboo Chicken"
+    ],
     "bestSeason": "October to March"
   },
   {
     "id": "sylhet",
     "slug": "sylhet",
-    "name": { "en": "Sylhet", "bn": "সিলেট", "hi": "सिलहट" },
+    "name": {
+      "en": "Sylhet",
+      "bn": "সিলেট",
+      "hi": "सिलहट"
+    },
     "color": "#2E8B57",
     "districtCount": 4,
-    "coordinates": { "lat": 24.8949, "lng": 91.8687 },
-    "coverImage": "https://images.unsplash.com/photo-1596401057633-54a8fe8ef647?auto=format&fit=crop&w=1400&q=80",
-    "imageAttribution": "Unsplash Open License",
+    "coordinates": {
+      "lat": 24.8949,
+      "lng": 91.8687
+    },
+    "coverImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Jaflong_Sylhet.jpg/1280px-Jaflong_Sylhet.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageAttribution": "Wikimedia Commons — Jaflong_Sylhet.jpg",
     "shortDescription": {
-      "en": "Emerald tea gardens, freshwater swamp forests, crystal rivers, waterfalls, and vast haor wetlands.",
+      "en": "Sylhet Division (Bengali: সিলেট বিভাগ, pronounced [sileʈ bibʱaɡ] ) is the northeastern division of Bangladesh.",
       "bn": "সবুজ চা-বাগান, মিঠাপানির জলাবন, স্বচ্ছ নদী, ঝর্ণা এবং বিশাল হাওরের সৌন্দর্যে ঘেরা বিভাগ।",
       "hi": "हरे चाय बागान, मीठे पानी के दलदली जंगल, क्रिस्टल नदियां, झरने और विशाल हाओर आर्द्रभूमि।"
     },
     "longDescription": {
-      "en": "Nestled in northeastern Bangladesh along the Meghalaya foothills, Sylhet Division is famed for rolling tea estates in Sreemangal, the submerged forest of Ratargul, stone-lined rivers of Jaflong and Bichanakandi, and the vast Tanguar Haor.",
-      "bn": "উত্তর-পূর্ব বাংলাদেশে অবস্থিত সিলেট বিভাগ শ্রীমঙ্গলের চা-বাগান, রাতারগুল জলাবন, জাফলং ও বিছানাকান্দির পাথুরে নদী এবং টাঙ্গুয়ার হাওরের জন্য বিখ্যাত।",
+      "en": "Sylhet Division (Bengali: সিলেট বিভাগ, pronounced [sileʈ bibʱaɡ] ) is the northeastern division of Bangladesh. It covers an area of approximately 12,298 km2 (4,748 sq mi), and shares international borders with the Indian states of Meghalaya, Assam and Tripura to the north, east and south respectively—while domestically it adjoins the divisions of Chattogram to the southwest and Dhaka and Mymensingh to the west. Sylhet's eponymous capital is the fifth-largest urban agglomeration in Bangladesh. Prior to Partition in 1947, it included Karimganj subdivision (presently in Barak Valley, Assam, India).",
+      "bn": "সিলেট বিভাগ বাংলাদেশের উত্তর-পূর্ব প্রান্তে অবস্থিত একটি প্রশাসনিক অঞ্চল, যা সিলেট, মৌলভীবাজার, সুনামগঞ্জ ও হবিগঞ্জ জেলা নিয়ে গঠিত। এই চারটি জেলাই বাংলাদেশের ‘এ’ শ্রেণিভুক্ত জেলা।",
       "hi": "उत्तर-पूर्वी बांग्लादेश में स्थित सिलहट मंडल श्रीमंगल के चाय बागानों, रातारगुल वन और टांगुआर हाओर के लिए प्रसिद्ध है।"
     },
-    "highlights": ["Ratargul Swamp Forest", "Jaflong", "Sreemangal Tea Gardens", "Tanguar Haor"],
-    "famousFoods": ["Seven Layer Tea", "Shatkora Beef", "Akhni Polao", "Haor Fresh Fish"],
+    "highlights": [
+      "Ratargul Swamp Forest",
+      "Jaflong",
+      "Sreemangal Tea Gardens",
+      "Tanguar Haor"
+    ],
+    "famousFoods": [
+      "Seven Layer Tea",
+      "Shatkora Beef",
+      "Akhni Polao",
+      "Haor Fresh Fish"
+    ],
     "bestSeason": "June–September (Water & Haor) / November–February (Tea Gardens)"
   },
   {
     "id": "khulna",
     "slug": "khulna",
-    "name": { "en": "Khulna", "bn": "খুলনা", "hi": "खुलना" },
+    "name": {
+      "en": "Khulna",
+      "bn": "খুলনা",
+      "hi": "खुलना"
+    },
     "color": "#0F766E",
     "districtCount": 10,
-    "coordinates": { "lat": 22.8456, "lng": 89.5403 },
-    "coverImage": "https://images.unsplash.com/photo-1544735716-392fe2489ffa?auto=format&fit=crop&w=1400&q=80",
-    "imageAttribution": "Unsplash Open License",
+    "coordinates": {
+      "lat": 22.8456,
+      "lng": 89.5403
+    },
+    "coverImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/%E0%A6%B7%E0%A6%BE%E0%A6%9F-%E0%A6%97%E0%A6%AE%E0%A7%8D%E0%A6%AC%E0%A7%81%E0%A6%9C-%E0%A6%AE%E0%A6%B8%E0%A6%9C%E0%A6%BF%E0%A6%A6.jpg/1280px-%E0%A6%B7%E0%A6%BE%E0%A6%9F-%E0%A6%97%E0%A6%AE%E0%A7%8D%E0%A6%AC%E0%A7%81%E0%A6%9C-%E0%A6%AE%E0%A6%B8%E0%A6%9C%E0%A6%BF%E0%A6%A6.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageAttribution": "Wikimedia Commons — ষাট-গম্বুজ-মসজিদ.jpg",
     "shortDescription": {
-      "en": "Gateway to the UNESCO Sundarbans mangrove forest and the historic Mosque City of Bagerhat.",
+      "en": "Khulna Division (Bengali: খুলনা বিভাগ) is the second largest of the eight divisions of Bangladesh.",
       "bn": "ইউনেস্কো বিশ্ব ঐতিহ্য সুন্দরবন ম্যানগ্রোভ বন এবং বাগেরহাটের ঐতিহাসিক ষাটগম্বুজ মসজিদের প্রবেশদ্বার।",
       "hi": "यूनेस्को सुंदरबन मैंग्रोव वन और बागेरहाट के ऐतिहासिक मस्जिद शहर का प्रवेश द्वार।"
     },
     "longDescription": {
-      "en": "Khulna Division in southwestern Bangladesh is home to the world's largest mangrove forest, the Sundarbans, alongside 15th-century Sultanate architecture in Bagerhat, Lalon Shah's shrine in Kushtia, and tranquil delta rivers.",
-      "bn": "দক্ষিণ-পশ্চিমাঞ্চলের খুলনা বিভাগে রয়েছে বিশ্বের বৃহত্তম ম্যানগ্রোভ বন সুন্দরবন, বাগেরহাটের ঐতিহাসিক সুলতানি স্থাপত্য এবং কুষ্টিয়ায় লালন শাহের আখড়া।",
+      "en": "Khulna Division (Bengali: খুলনা বিভাগ) is the second largest of the eight divisions of Bangladesh. It has an area of 22,285 km2 (8,604 sq mi) and a population of 17,416,645 at the 2022 Bangladesh census (preliminary returns). Its headquarters and largest city is Khulna city in Khulna District.",
+      "bn": "খুলনা বিভাগ বাংলাদেশের আটটি বিভাগের মধ্যে একটি এবং এটি দেশের দক্ষিণ পশ্চিম দিকে অবস্থিত। ১৯৬০ সালে বর্তমানের ১৬টি (তৎকালীন ৪টি) জেলা নিয়ে খুলনা বিভাগ প্রতিষ্ঠিত হয়। বর্তমানে খুলনা বিভাগের আয়তন ২২,২৮৫ বর্গকিলোমিটার (৮,৬০৪ বর্গমাইল)। ২০২২ সালের আদমশুমারী অনুয়ায়ী খুলনা বিভাগের জনসংখ্যা ১,৭৪,১৫,৯২৪।",
       "hi": "खुलना मंडल दुनिया के सबसे बड़े मैंग्रोव वन सुंदरबन और 15वीं शताब्दी की वास्तुकला के लिए जाना जाता है।"
     },
-    "highlights": ["The Sundarbans", "Sixty Dome Mosque", "Karamjal Eco-Park", "Lalon Akhra"],
-    "famousFoods": ["Chui Jhal Beef", "Sundarbans Honey", "Bagda Chingri (Tiger Prawns)", "Narkel Pitha"],
+    "highlights": [
+      "The Sundarbans",
+      "Sixty Dome Mosque",
+      "Karamjal Eco-Park",
+      "Lalon Akhra"
+    ],
+    "famousFoods": [
+      "Chui Jhal Beef",
+      "Sundarbans Honey",
+      "Bagda Chingri (Tiger Prawns)",
+      "Narkel Pitha"
+    ],
     "bestSeason": "November to February"
   },
   {
     "id": "rajshahi",
     "slug": "rajshahi",
-    "name": { "en": "Rajshahi", "bn": "রাজশাহী", "hi": "राजशाही" },
+    "name": {
+      "en": "Rajshahi",
+      "bn": "রাজশাহী",
+      "hi": "राजशाही"
+    },
     "color": "#D97706",
     "districtCount": 8,
-    "coordinates": { "lat": 24.3745, "lng": 88.6042 },
-    "coverImage": "https://images.unsplash.com/photo-1582510003544-4d00b7f74220?auto=format&fit=crop&w=1400&q=80",
-    "imageAttribution": "Unsplash Open License",
+    "coordinates": {
+      "lat": 24.3745,
+      "lng": 88.6042
+    },
+    "coverImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Ruppur_Nuclear_Power_Plant_2024.jpg/1280px-Ruppur_Nuclear_Power_Plant_2024.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageAttribution": "Wikimedia Commons — Ruppur_Nuclear_Power_Plant_2024.jpg",
     "shortDescription": {
-      "en": "Ancient terracotta temples, Buddhist monasteries, silk weaving heritage, and Padma riverbanks.",
+      "en": "Rajshahi Division (Bengali: রাজশাহী বিভাগ) is one of the eight first-level administrative divisions of Bangladesh.",
       "bn": "প্রাচীন টেরাকোটা মন্দির, বৌদ্ধ বিহার, রেশম ঐতিহ্য, আমের বাগান এবং পদ্মার তীর।",
       "hi": "प्राचीन टेराकोटा मंदिर, बौद्ध विहार, रेशम विरासत और पद्मा नदी के तट।"
     },
     "longDescription": {
-      "en": "Known as Silk City and the archaeological heartland of ancient Pundravardhana, Rajshahi Division features UNESCO-listed Somapura Mahavihara in Paharpur, Mahasthangarh, Puthia Temple Complex, and Varendra Research Museum.",
-      "bn": "প্রাচীন পুণ্ড্রবর্ধনের প্রত্নতাত্ত্বিক ভূমি রাজশাহী বিভাগে রয়েছে পাহাড়পুর বৌদ্ধ বিহার, মহাস্থানগড়, পুঠিয়া রাজবাড়ি ও বরেন্দ্র গবেষণা জাদুঘর।",
+      "en": "Rajshahi Division (Bengali: রাজশাহী বিভাগ) is one of the eight first-level administrative divisions of Bangladesh. It has an area of 18,174.4 square kilometres (7,017.2 sq mi) and a population at the 2022 Census of 20,353,119. Rajshahi Division consists of 8 districts, 70 upazilas (the next lower administrative tier) and 1,092 unions (the lowest administrative tier). The region has historically been dominated by various feudal Rajas, Maharajas and Zamindars.",
+      "bn": "রাজশাহী বিভাগ বাংলাদেশের উত্তরবঙ্গের একটি প্রশাসনিক অঞ্চল। ঢাকা বিভাগ ও চট্টগ্রাম বিভাগের পর এটি বাংলাদেশের তৃতীয় জনবহুল বিভাগ। এবং আয়তনে চতুর্থ বৃহত্তম বিভাগ। ২০২২ সালের জনশুমারি অনুযায়ী জনসংখ‍্যা ২ কোটি ৩৩ লাখ ৫৩ হাজার ১১৯ জন। এবং আয়তন ১৮,১৫৪ বর্গ কিলোমিটার। রাজশাহী বিভাগটি একটি প্রাচীন এলাকা হ‌ওয়ার সুবাদে এখানে বাংলাদেশের সবচেয়ে বেশি প্রত্নস্থান দেখা যায়। প্রত্নতত্ত্ব অধিদপ্তরের তথ্য অনুযায়ী রাজশাহী বিভাগে ১৩৪ টি প্রত্নতাত্ত্বিক নিদর্শন রয়েছে। এরমধ্যে বৃহত্তর রাজশাহীর বর্তমান ন‌ওগাঁর পাহাড়পুর বৌদ্ধ বিহার বিশ্ব ঐতিহ্যের তালিকায় স্থান করে নিয়েছে। এছাড়া এই বিভাগে বাংলাদেশের সবচেয়ে বেশি আম ও পান চাষ হয়। মিঠা পানির মাছ চাষে প্রথম সারির বিভাগ রাজশাহী। এছাড়া গবাদি পশুর চাহিদার সবচেয়ে বড় অবদান রাখে রাজশাহী বিভাগ। সিরাজগঞ্জ জেলাতে দেশের সবচেয়ে বেশি গবাদিপশু পালন করা হয় এবং এখানে দেশের সবচেয়ে বড় গোচারণ ভূমিও অবস্থিত। রাজশাহী বিভাগে আয়তনে সবচেয়ে বড় জেলা ন‌ওগাঁ জেলা। এবং জনসংখ্যার দিক দিয়ে সবচেয়ে বড় বগুড়া জেলা। রাজশাহী ও বগুড়া শহর বাংলাদেশের প্রথম সারির শহর। রাজশাহী শহরে দেশের কিছু গুরুত্বপূর্ণ প্রধান কার্যালয় অবস্থিত ‌ যেমন রাজশাহী কৃষি উন্নয়ন ব্যাংক, বাংলাদেশ রেশম গবেষণা ইনস্টিটিউট, বাংলাদেশ পোস্টাল একাডেমী, বাংলাদেশ স্টাডিজ ইনস্টিটিউট, বাংলাদেশের রেলওয়ে পশ্চিমাঞ্চল সদর দপ্তর, বাংলাদেশ পুলিশ এডাকেমী, ইত্যাদি। রাজশাহী বিভাগে আটটি জেলা, ৬৮টি উপজেলা,২টি সিটি কর্পোরেশন (রাজশাহী সিটি ও বগুড়া সিটি),৬১টি পৌরসভা এবং ৫৬৫টি ইউনিয়ন নিয়ে গঠিত। রাজশাহী, বগুড়া, সিরাজগঞ্জ এবং পাবনা রাজশাহী বিভাগের চারটি প্রধান বাণিজ্যকেন্দ্র এবং বড় শহর। নাটোর, নওগাঁ, চাঁপাইনবাবগঞ্জ, জয়পুরহাট প্রধান কৃষি এলাকা।",
       "hi": "राजशाही मंडल में पहाड़पुर बौद्ध विहार, महास्थानगढ़, पुठिया मंदिर परिसर और वरेंद्र संग्रहालय स्थित हैं।"
     },
-    "highlights": ["Puthia Temple Complex", "Varendra Museum", "Somapura Mahavihara", "Padma Riverfront"],
-    "famousFoods": ["Rajshahi Mangoes", "Bogura Doi (Yogurt)", "Kalai Ruti", "Natore Kachagolla"],
+    "highlights": [
+      "Puthia Temple Complex",
+      "Varendra Museum",
+      "Somapura Mahavihara",
+      "Padma Riverfront"
+    ],
+    "famousFoods": [
+      "Rajshahi Mangoes",
+      "Bogura Doi (Yogurt)",
+      "Kalai Ruti",
+      "Natore Kachagolla"
+    ],
     "bestSeason": "November to February (Heritage) / May–July (Mango Season)"
   },
   {
     "id": "barishal",
     "slug": "barishal",
-    "name": { "en": "Barishal", "bn": "বরিশাল", "hi": "बारीसाल" },
+    "name": {
+      "en": "Barishal",
+      "bn": "বরিশাল",
+      "hi": "बारीसाल"
+    },
     "color": "#0284C7",
     "districtCount": 6,
-    "coordinates": { "lat": 22.701, "lng": 90.3535 },
-    "coverImage": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1400&q=80",
-    "imageAttribution": "Unsplash Open License",
+    "coordinates": {
+      "lat": 22.701,
+      "lng": 90.3535
+    },
+    "coverImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/%E0%A6%95%E0%A7%81%E0%A6%AF%E0%A6%BC%E0%A6%BE%E0%A6%95%E0%A6%BE%E0%A6%9F%E0%A6%BE_%E0%A6%B8%E0%A6%AE%E0%A7%81%E0%A6%A6%E0%A7%8D%E0%A6%B0_%E0%A6%B8%E0%A7%88%E0%A6%95%E0%A6%A4_05.jpg/1280px-%E0%A6%95%E0%A7%81%E0%A6%AF%E0%A6%BC%E0%A6%BE%E0%A6%95%E0%A6%BE%E0%A6%9F%E0%A6%BE_%E0%A6%B8%E0%A6%AE%E0%A7%81%E0%A6%A6%E0%A7%8D%E0%A6%B0_%E0%A6%B8%E0%A7%88%E0%A6%95%E0%A6%A4_05.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageAttribution": "Wikimedia Commons — কুয়াকাটা_সমুদ্র_সৈকত_05.jpg",
     "shortDescription": {
-      "en": "Land of rivers, floating guava markets, overnight paddle-steamer journeys, and Kuakata Beach.",
+      "en": "Barisal Division (Bengali: বরিশাল বিভাগ, romanized: Borishal Bibhag; Bengali pronunciation: [boriʃal bibʱag]) is one of the eight administrative divisions of Bangladesh.",
       "bn": "নদীমাতৃক প্রকৃতি, ভাসমান পেয়ারা বাজার, লঞ্চ ভ্রমণ এবং সূর্যোদয়-সূর্যাস্তের কুয়াকাটা সৈকত।",
       "hi": "नदियों, तैरते अमरूद बाजारों और सूर्योदय-सूर्यास्त वाले कुआकाटा समुद्र तट की भूमि।"
     },
     "longDescription": {
-      "en": "Criss-crossed by tranquil canals and wide estuarine rivers, Barishal Division is famous for its vibrant floating guava and rice markets in Swarupkathi, the historic Durga Sagar Dighi, and Kuakata—where both sunrise and sunset unfold over the sea.",
-      "bn": "খাল ও নদীর জালিকায় ঘেরা বরিশাল বিভাগ স্বরূপকাঠির ভাসমান পেয়ারা বাজার, দুর্গাসাগর দিঘি এবং সূর্যোদয় ও সূর্যাস্ত দেখার কুয়াকাটা সমুদ্র সৈকতের জন্য অনন্য।",
+      "en": "Barisal Division (Bengali: বরিশাল বিভাগ, romanized: Borishal Bibhag; Bengali pronunciation: [boriʃal bibʱag]) is one of the eight administrative divisions of Bangladesh. Located in the south-central part of the country, it has an area of 13,225 km2 (5,106 sq mi), and a population of 9,325,820 at the 2022 census. It is the least populous division in Bangladesh. It is bounded by Dhaka Division on the north, the Bay of Bengal on the south, Chittagong Division on the east and Khulna Division on the west.",
+      "bn": "বরিশাল বিভাগ বাংলাদেশের আটটি প্রশাসনিক বিভাগের একটি। ১৯৯৩ সালে দেশের দক্ষিণাঞ্চলের ছয়টি জেলা নিয়ে এই বিভাগের যাত্রা শুরু হয়। এ প্রশাসনিক অঞ্চল পূর্বে ঢাকা বিভাগ (১৮২৯-১৯৬০) ও খুলনা বিভাগ (১৯৬০-১৯৯২) এর অন্তর্গত ছিল। এই বিভাগের সর্বোচ্চ বিদ্যাপীঠ বরিশাল বিশ্ববিদ্যালয়। বরিশাল বিভাগের গুরুত্বপূর্ণ ও বড় জেলা গুলো যথাক্রমে বরিশাল, পটুয়াখালী, ভোলা, বরগুনা, ঝালকাঠি ও পিরোজপুর, এ বিভাগে বরগুনাকে ইলিশের জেলা বলা হয় আর পটুয়াখালী কে সাগরকন্যা বলা হয়।",
       "hi": "बारीसाल मंडल अपने तैरते बाजारों, दुर्गा सागर झील और कुआकाटा समुद्र तट के लिए प्रसिद्ध है।"
     },
-    "highlights": ["Kuakata Sea Beach", "Barishal Floating Markets", "Durga Sagar", "Guthia Mosque"],
-    "famousFoods": ["Barishal Ilish (Hilsa)", "Amra & Guava", "Maldah / Patishapta Pitha", "Narikel Naru"],
+    "highlights": [
+      "Kuakata Sea Beach",
+      "Barishal Floating Markets",
+      "Durga Sagar",
+      "Guthia Mosque"
+    ],
+    "famousFoods": [
+      "Barishal Ilish (Hilsa)",
+      "Amra & Guava",
+      "Maldah / Patishapta Pitha",
+      "Narikel Naru"
+    ],
     "bestSeason": "July–September (Floating Markets) / November–February (Kuakata)"
   },
   {
     "id": "rangpur",
     "slug": "rangpur",
-    "name": { "en": "Rangpur", "bn": "রংপুর", "hi": "रंगपुर" },
+    "name": {
+      "en": "Rangpur",
+      "bn": "রংপুর",
+      "hi": "रंगपुर"
+    },
     "color": "#7C3AED",
     "districtCount": 8,
-    "coordinates": { "lat": 25.7439, "lng": 89.2752 },
-    "coverImage": "https://images.unsplash.com/photo-1564507592333-c60657eea523?auto=format&fit=crop&w=1400&q=80",
-    "imageAttribution": "Unsplash Open License",
+    "coordinates": {
+      "lat": 25.7439,
+      "lng": 89.2752
+    },
+    "coverImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Teesta_Barrage_Bangladesh.jpg/1280px-Teesta_Barrage_Bangladesh.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageAttribution": "Wikimedia Commons — Teesta_Barrage_Bangladesh.jpg",
     "shortDescription": {
-      "en": "Exquisite terracotta temples, royal zamindar palaces, plain-land tea gardens, and Himalayan views.",
+      "en": "Rangpur Division (; Bengali: রংপুর বিভাগ, romanized: Rongpur Bivag; pronounced [rɔŋpuɾ bibʱag] ) is a first-level administrative division of Bangladesh.",
       "bn": "অনন্য টেরাকোটা মন্দির, জমিদার প্রাসাদ, সমতলের চা-বাগান এবং হিমালয়ের দৃশ্য।",
       "hi": "उत्कृष्ट टेराकोटा मंदिर, शाही महल, मैदानी चाय बागान और हिमालय के दृश्य।"
     },
     "longDescription": {
-      "en": "Located in northernmost Bangladesh, Rangpur Division offers the intricate 18th-century Kantajew Temple in Dinajpur, Tajhat Palace, the Teesta river plains, and clear autumn views of Kanchenjunga from Tetulia in Panchagarh.",
-      "bn": "উত্তরবঙ্গের রংপুর বিভাগে রয়েছে দিনাজপুরের কান্তজিউ মন্দির, তাজহাট জমিদার বাড়ি, তিস্তা ব্যারেজ এবং পঞ্চগড়ের তেঁতুলিয়া থেকে কাঞ্চনজঙ্ঘা দেখার সুযোগ।",
+      "en": "Rangpur Division (; Bengali: রংপুর বিভাগ, romanized: Rongpur Bivag; pronounced [rɔŋpuɾ bibʱag] ) is a first-level administrative division of Bangladesh. It covers the northernmost part of the country with a population of about 18 million inhabitants within an area of around 16,000 km2 (6,200 sq mi). Rangpur Division shares borders with the Rajshahi and Mymensingh divisions. It is also bordered by the Indian states of West Bengal, Assam and Meghalaya and separated from Bhutan and Nepal by the Siliguri Corridor, and from China by the Indian state of Sikkim.",
+      "bn": "রংপুর বিভাগ বাংলাদেশের আটটি প্রশাসনিক বিভাগের একটি। এটি বাংলাদেশের উত্তরাঞ্চলের ৮টি জেলা নিয়ে গঠিত। ২০১০ খ্রিষ্টাব্দের ২৫ জানুয়ারিতে বাংলাদেশের সপ্তম বিভাগ হিসেবে ঘোষিত হয়। রংপুর বিভাগের পূর্বে ভারতের আসাম ও মেঘালয় রাজ্য এবং ময়মনসিংহ বিভাগের জামালপুর জেলা, পশ্চিম ও উত্তরে ভারতের পশ্চিমবঙ্গ রাজ্য এবং দক্ষিণে রাজশাহী বিভাগ অবস্থিত।",
       "hi": "उत्तरी बांग्लादेश में स्थित रंगपुर मंडल में कांताजी मंदिर, ताजहाट पैलेस और तेतुलिया से कंचनजंगा के दृश्य देखने को मिलते हैं।"
     },
-    "highlights": ["Kantajew Temple", "Tajhat Palace", "Teesta Barrage", "Tetulia Tea Gardens"],
-    "famousFoods": ["Dinajpur Kataribhog Rice", "Shatranji Heritage", "Bhapa Pitha", "Haribhanga Mango"],
+    "highlights": [
+      "Kantajew Temple",
+      "Tajhat Palace",
+      "Teesta Barrage",
+      "Tetulia Tea Gardens"
+    ],
+    "famousFoods": [
+      "Dinajpur Kataribhog Rice",
+      "Shatranji Heritage",
+      "Bhapa Pitha",
+      "Haribhanga Mango"
+    ],
     "bestSeason": "October to February"
   },
   {
     "id": "mymensingh",
     "slug": "mymensingh",
-    "name": { "en": "Mymensingh", "bn": "ময়মনসিংহ", "hi": "मैमनसिंह" },
+    "name": {
+      "en": "Mymensingh",
+      "bn": "ময়মনসিংহ",
+      "hi": "मैमनसिंह"
+    },
     "color": "#059669",
     "districtCount": 4,
-    "coordinates": { "lat": 24.7471, "lng": 90.4203 },
-    "coverImage": "https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=1400&q=80",
-    "imageAttribution": "Unsplash Open License",
+    "coordinates": {
+      "lat": 24.7471,
+      "lng": 90.4203
+    },
+    "coverImage": "https://upload.wikimedia.org/wikipedia/commons/e/ed/Bangladesh_Agricultural_University_%28BAU%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "imageAttribution": "Wikimedia Commons — Bangladesh_Agricultural_University_(BAU).jpg",
     "shortDescription": {
-      "en": "Brahmaputra riverbanks, neoclassical zamindar palaces, Garo Hills foothills, and folk heritage.",
+      "en": "Mymensingh Division (Bengali: ময়মনসিংহ বিভাগ; Bengali pronunciation: [mɔ͡ɛmonʃiŋ bibʰag]) is one of the eight administrative divisions of Bangladesh.",
       "bn": "ব্রহ্মপুত্র নদ, ঐতিহাসিক জমিদার প্রাসাদ, গারো পাহাড়ের পাদদেশ এবং লোকসংস্কৃতির পীঠস্থান।",
       "hi": "ब्रह्मपुत्र नदी के तट, शाही महल, गारो पहाड़ियों की तलहटी और लोक विरासत।"
     },
     "longDescription": {
-      "en": "Stretching along the Old Brahmaputra River toward the Garo Hills border, Mymensingh Division is rich in literary folklore, colonial-era palaces like Shashi Lodge and Muktagacha Zamindar Bari, and the ceramic hills of Birisiri.",
-      "bn": "পুরাতন ব্রহ্মপুত্র নদ ও গারো পাহাড়ের পাদদেশে বিস্তৃত ময়মনসিংহ বিভাগ শশীলজ, মুক্তাগাছা জমিদার বাড়ি, বিরিশিরির চীনামাটির পাহাড় এবং ময়মনসিংহ গীতিকার জন্য পরিচিত।",
+      "en": "Mymensingh Division (Bengali: ময়মনসিংহ বিভাগ; Bengali pronunciation: [mɔ͡ɛmonʃiŋ bibʰag]) is one of the eight administrative divisions of Bangladesh. It has an area of 10,485 square kilometres (4,048 sq mi) and a population of 12,225,498 as of the 2022 census. It was formed in 2015 from districts previously composing the northern part of Dhaka Division. Its headquarters are in Mymensingh city in Mymensingh District.",
+      "bn": "ময়মনসিংহ বিভাগ বাংলাদেশের অষ্টম প্রশাসনিক বিভাগ। ময়মনসিংহ, জামালপুর, শেরপুর ও নেত্রকোণা নিয়ে এই বিভাগ গঠিত। এ বিভাগের আয়তন ১০,৬৬৮ বর্গকিলোমিটার ও জনসংখ্যা ১,৩২,৫৫,৬৪৯ জন।",
       "hi": "मैमनसिंह मंडल शशि लॉज, मुक्तगाछा जमींदार बाड़ी और बिरिशिरी की पहाड़ियों के लिए प्रसिद्ध है।"
     },
-    "highlights": ["Shashi Lodge", "Muktagacha Zamindar Bari", "Birisiri Ceramic Hills", "Zainul Abedin Museum"],
-    "famousFoods": ["Muktagacha Monda", "Brahmaputra Small Fish", "Chepa Shutki", "Pitha Platter"],
+    "highlights": [
+      "Shashi Lodge",
+      "Muktagacha Zamindar Bari",
+      "Birisiri Ceramic Hills",
+      "Zainul Abedin Museum"
+    ],
+    "famousFoods": [
+      "Muktagacha Monda",
+      "Brahmaputra Small Fish",
+      "Chepa Shutki",
+      "Pitha Platter"
+    ],
     "bestSeason": "October to March"
   }
 ]
-

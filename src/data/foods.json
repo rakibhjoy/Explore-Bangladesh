@@ -1,7 +1,11 @@
 [
   {
     "id": "food-kacchi",
-    "name": { "en": "Old Dhaka Kacchi Biryani", "bn": "পুরান ঢাকার কাচ্চি বিরিয়ানি", "hi": "पुरानी ढाका कच्ची बिरयानी" },
+    "name": {
+      "en": "Old Dhaka Kacchi Biryani",
+      "bn": "পুরান ঢাকার কাচ্চি বিরিয়ানি",
+      "hi": "पुरानी ढाका कच्ची बिरयानी"
+    },
     "districtId": "dhaka",
     "divisionId": "dhaka",
     "origin": "Old Dhaka",
@@ -9,13 +13,17 @@
     "whereToTry": "Nazirabazar, Chawkbazar, and historic Old Dhaka eateries.",
     "priceRangeBdt": "280 – 550 BDT (Est.)",
     "type": "Traditional",
-    "image": "https://images.unsplash.com/photo-1563379091339-03b21ab4a4f8?auto=format&fit=crop&w=900&q=80",
-    "imageAttribution": "Unsplash Open License",
-    "verificationStatus": "verified"
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Kacchi_Biryani.jpg/1280px-Kacchi_Biryani.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "imageAttribution": "Wikimedia Commons — Kacchi Biryani.jpg (CC BY-SA 4.0)",
+    "verificationStatus": "official_source"
   },
   {
     "id": "food-mezban",
-    "name": { "en": "Chattogram Mezbani Beef", "bn": "চট্টগ্রামের মেজবানি মাংস", "hi": "चट्टोग्राम मेजबानी व्यंजन" },
+    "name": {
+      "en": "Chattogram Mezbani Beef",
+      "bn": "চট্টগ্রামের মেজবানি মাংস",
+      "hi": "चट्टोग्राम मेजबानी व्यंजन"
+    },
     "districtId": "chattogram",
     "divisionId": "chattogram",
     "origin": "Chattogram",
@@ -23,13 +31,17 @@
     "whereToTry": "Traditional Mezban restaurants in Agrabad, GEC Circle, and Muradpur.",
     "priceRangeBdt": "250 – 450 BDT (Est.)",
     "type": "Traditional",
-    "image": "https://images.unsplash.com/photo-1585937421612-70a008356fbe?auto=format&fit=crop&w=900&q=80",
-    "imageAttribution": "Unsplash Open License",
-    "verificationStatus": "verified"
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Mejban_Beef_and_Rice-Chittagong.jpg/1280px-Mejban_Beef_and_Rice-Chittagong.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "imageAttribution": "Wikimedia Commons — Mejban Beef and Rice-Chittagong.jpg (CC BY-SA 4.0)",
+    "verificationStatus": "official_source"
   },
   {
     "id": "food-seven-layer-tea",
-    "name": { "en": "Sreemangal Seven Layer Tea", "bn": "শ্রীমঙ্গলের সাতরঙা চা", "hi": "श्रीमंगल सात परत वाली चाय" },
+    "name": {
+      "en": "Sreemangal Seven Layer Tea",
+      "bn": "শ্রীমঙ্গলের সাতরঙা চা",
+      "hi": "श्रीमंगल सात परत वाली चाय"
+    },
     "districtId": "moulvibazar",
     "divisionId": "sylhet",
     "origin": "Sreemangal, Moulvibazar",
@@ -37,13 +49,17 @@
     "whereToTry": "Nilkantha Tea Cabin, Ramnagar & Kalighat Road, Sreemangal.",
     "priceRangeBdt": "70 – 100 BDT (Est.)",
     "type": "Beverage",
-    "image": "https://images.unsplash.com/photo-1544787219-7f47ccb76574?auto=format&fit=crop&w=900&q=80",
-    "imageAttribution": "Unsplash Open License",
-    "verificationStatus": "verified"
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Seven_Layers_Tea_%2801%29.jpg/1280px-Seven_Layers_Tea_%2801%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "imageAttribution": "Wikimedia Commons — Seven Layers Tea (01).jpg (CC BY-SA 4.0)",
+    "verificationStatus": "official_source"
   },
   {
     "id": "food-chui-jhal",
-    "name": { "en": "Khulna Chui Jhal", "bn": "খুলনার চুইঝাল মাংস", "hi": "खुलना चुई झाल करी" },
+    "name": {
+      "en": "Khulna Chui Jhal",
+      "bn": "খুলনার চুইঝাল মাংস",
+      "hi": "खुलना चुई झाल करी"
+    },
     "districtId": "khulna",
     "divisionId": "khulna",
     "origin": "Khulna & Bagerhat",
@@ -51,13 +67,17 @@
     "whereToTry": "Chuknagar, Zero Point, and Khulna city traditional eateries.",
     "priceRangeBdt": "260 – 500 BDT (Est.)",
     "type": "Traditional",
-    "image": "https://images.unsplash.com/photo-1546833999-b9f581a1996d?auto=format&fit=crop&w=900&q=80",
-    "imageAttribution": "Unsplash Open License",
-    "verificationStatus": "verified"
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/%E0%A6%96%E0%A6%BE%E0%A6%B8%E0%A6%BF%E0%A6%B0_%E0%A6%9A%E0%A7%81%E0%A6%87%E0%A6%9D%E0%A6%BE%E0%A6%B2.jpg/1280px-%E0%A6%96%E0%A6%BE%E0%A6%B8%E0%A6%BF%E0%A6%B0_%E0%A6%9A%E0%A7%81%E0%A6%87%E0%A6%9D%E0%A6%BE%E0%A6%B2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "imageAttribution": "Wikimedia Commons — খাসির চুইঝাল.jpg (CC BY-SA 4.0)",
+    "verificationStatus": "official_source"
   },
   {
     "id": "food-bogura-doi",
-    "name": { "en": "Bogura Doi (Sweet Curd)", "bn": "বগুড়ার দই", "hi": "बोगरा दही" },
+    "name": {
+      "en": "Bogura Doi (Sweet Curd)",
+      "bn": "বগুড়ার দই",
+      "hi": "बोगरा दही"
+    },
     "districtId": "bogura",
     "divisionId": "rajshahi",
     "origin": "Sherpur, Bogura",
@@ -65,13 +85,17 @@
     "whereToTry": "Satmatha and Sherpur sweet shops in Bogura.",
     "priceRangeBdt": "280 – 400 BDT / pot (Est.)",
     "type": "Sweet",
-    "image": "https://images.unsplash.com/photo-1488477181946-6428a0291777?auto=format&fit=crop&w=900&q=80",
-    "imageAttribution": "Unsplash Open License",
-    "verificationStatus": "verified"
+    "image": "https://upload.wikimedia.org/wikipedia/commons/3/34/Mishti_Doi.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "imageAttribution": "Wikimedia Commons — Mishti_Doi.jpg",
+    "verificationStatus": "official_source"
   },
   {
     "id": "food-ilish",
-    "name": { "en": "Padma & Barishal Shorshe Ilish", "bn": "সরিষা ইলিশ", "hi": "सरसों हिलसा" },
+    "name": {
+      "en": "Padma & Barishal Shorshe Ilish",
+      "bn": "সরিষা ইলিশ",
+      "hi": "सरसों हिलसा"
+    },
     "districtId": "barishal",
     "divisionId": "barishal",
     "origin": "Barishal, Chandpur & Mawa",
@@ -79,13 +103,17 @@
     "whereToTry": "Mawa Ghat, Chandpur Boro Station, and Barishal riverside eateries.",
     "priceRangeBdt": "350 – 750 BDT (Est.)",
     "type": "Seafood",
-    "image": "https://images.unsplash.com/photo-1519708227418-c8fd9a32b7a2?auto=format&fit=crop&w=900&q=80",
-    "imageAttribution": "Unsplash Open License",
-    "verificationStatus": "verified"
+    "image": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Smoked_Hilsa_cooked_with_Mustard_seeds.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "imageAttribution": "Wikimedia Commons — Smoked Hilsa cooked with Mustard seeds.jpg (CC BY-SA 3.0)",
+    "verificationStatus": "official_source"
   },
   {
     "id": "food-monda",
-    "name": { "en": "Muktagacha Monda", "bn": "মুক্তাগাছার মণ্ডা", "hi": "मुक्तगाछा मोंडा" },
+    "name": {
+      "en": "Muktagacha Monda",
+      "bn": "মুক্তাগাছার মণ্ডা",
+      "hi": "मुक्तगाछा मोंडा"
+    },
     "districtId": "mymensingh",
     "divisionId": "mymensingh",
     "origin": "Muktagacha, Mymensingh",
@@ -93,23 +121,26 @@
     "whereToTry": "Gopal Pal's historic Monda shop in Muktagacha.",
     "priceRangeBdt": "35 – 50 BDT / piece (Est.)",
     "type": "Sweet",
-    "image": "https://images.unsplash.com/photo-1551024601-bec78aea704b?auto=format&fit=crop&w=900&q=80",
-    "imageAttribution": "Unsplash Open License",
-    "verificationStatus": "verified"
+    "image": "https://upload.wikimedia.org/wikipedia/commons/4/43/Traditional_pearl_mound_of_Muktagacha.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "imageAttribution": "Wikimedia Commons — Ferdous (CC BY-SA 4.0)",
+    "verificationStatus": "official_source"
   },
   {
     "id": "food-roshmalai",
-    "name": { "en": "Cumilla Roshmalai", "bn": "কুমিল্লার রসমালাই", "hi": "कुमिल्ला रसमलाई" },
+    "name": {
+      "en": "Cumilla Roshmalai",
+      "bn": "কুমিল্লার রসমালাই",
+      "hi": "कुमिल्ला रसमलाई"
+    },
     "districtId": "cumilla",
     "divisionId": "chattogram",
     "origin": "Cumilla",
-    "description": "Delicate bite-sized chhana dumplings soaked in thick, slow-reduced saffron-tinted malai milk.",
+    "description": "Ras malai, also known as rasamalei or roshmalai, is a dessert that originated in the Bengal region of the Indian subcontinent.",
     "whereToTry": "Monoharpur, Cumilla town.",
     "priceRangeBdt": "320 – 450 BDT / kg (Est.)",
     "type": "Sweet",
-    "image": "https://images.unsplash.com/photo-1551024506-0bccd828d307?auto=format&fit=crop&w=900&q=80",
-    "imageAttribution": "Unsplash Open License",
-    "verificationStatus": "verified"
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Ras_Malai_2.JPG/1280px-Ras_Malai_2.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageAttribution": "Wikimedia Commons — Ras_Malai_2.JPG",
+    "verificationStatus": "official_source"
   }
 ]
-
