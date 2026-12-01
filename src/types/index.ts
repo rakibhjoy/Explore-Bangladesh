@@ -29,6 +29,14 @@ export interface Division {
   bestSeason: string;
 }
 
+export interface DistrictAttraction {
+  name: string;
+  description: string;
+  image: string;
+  imageAttribution: string;
+  wikiUrl?: string;
+}
+
 export interface District {
   id: string;
   slug: string;
@@ -41,6 +49,7 @@ export interface District {
   shortDescription: LocalizedText;
   longDescription: LocalizedText;
   famousAttractions: string[];
+  attractionDetails?: DistrictAttraction[];
   popularFood: string[];
   transportFromDhaka: string;
   estimatedDailyBudgetBdt?: string;

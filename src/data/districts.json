@@ -42,7 +42,35 @@
     "localCulture": "Rickshaw art, Pohela Boishakh, Old Dhaka culinary heritage.",
     "history": "Founded as Mughal capital Jahangirnagar in 1608.",
     "safetyNote": "Plan around peak city traffic hours; use licensed ride apps or metro rail.",
-    "verificationStatus": "official_source"
+    "verificationStatus": "official_source",
+    "attractionDetails": [
+      {
+        "name": "Lalbagh Fort",
+        "description": "The Lalbagh Fort (Bengali: লালবাগ কেল্লা, romanized: Lālbāg Kēllā) is a historic fort situated in the old city of Dhaka, Bangladesh.",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/%E0%A6%B2%E0%A6%BE%E0%A6%B2_%E0%A6%95%E0%A7%87%E0%A6%B2%E0%A7%8D%E0%A6%B2%E0%A6%BE%E0%A6%B0_%E0%A6%AE%E0%A6%BE%E0%A6%AF%E0%A6%BC%E0%A6%BE.jpg/1280px-%E0%A6%B2%E0%A6%BE%E0%A6%B2_%E0%A6%95%E0%A7%87%E0%A6%B2%E0%A7%8D%E0%A6%B2%E0%A6%BE%E0%A6%B0_%E0%A6%AE%E0%A6%BE%E0%A6%AF%E0%A6%BC%E0%A6%BE.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "imageAttribution": "Wikimedia Commons — লাল_কেল্লার_মায়া.jpg"
+      },
+      {
+        "name": "Ahsan Manzil",
+        "description": "Ahsan Manzil (Bengali: আহসান মঞ্জিল, romanized: Ahsān Mônjil) is a historic palace situated in Kumartoli along the banks of Buriganga River in Dhaka, Bangladesh.",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Ahsan_Manzil-Front_View.jpg/1280px-Ahsan_Manzil-Front_View.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "imageAttribution": "Wikimedia Commons — Ahsan_Manzil-Front_View.jpg"
+      },
+      {
+        "name": "National Parliament House",
+        "description": "A member of parliament in Bangladesh is a member of the Jatiya Sangsad, or House of the Nation, the unicameral legislature of Bangladesh.  A majority of members are elected directly in general elections, while…",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Bangladesh_National_Parliament_House_2.jpg/960px-Bangladesh_National_Parliament_House_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "imageAttribution": "Wikimedia Commons — Bangladesh National Parliament House 2.jpg (CC0)",
+        "wikiUrl": "https://en.wikipedia.org/wiki/Member_of_Parliament_(Bangladesh)"
+      },
+      {
+        "name": "Star Mosque",
+        "description": "Star Mosque (also known as Tara Masjid) is a mosque located in Armanitola area, Dhaka, Bangladesh.  The mosque has ornate designs and is decorated with motifs of blue stars.",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Star_Mosque_2023.jpg/960px-Star_Mosque_2023.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "imageAttribution": "Wikimedia Commons — Star_Mosque_2023.jpg",
+        "wikiUrl": "https://en.wikipedia.org/wiki/Star_Mosque"
+      }
+    ]
   },
   {
     "id": "gazipur",
@@ -82,7 +110,30 @@
     "transportFromDhaka": "1–1.5 hours north of Dhaka by bus, train, or car.",
     "estimatedDailyBudgetBdt": "2,000 – 7,500 BDT",
     "bestTimeToVisit": "October to March",
-    "verificationStatus": "official_source"
+    "verificationStatus": "official_source",
+    "attractionDetails": [
+      {
+        "name": "Bhawal National Park",
+        "description": "Bhawal National Park (Bengali: ভাওয়াল জাতীয় উদ্যান) is a nature reserve and national park of Bangladesh.",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/A_Road_of_Bhawal_Nationa_Park%2C_Gazipur.jpg/960px-A_Road_of_Bhawal_Nationa_Park%2C_Gazipur.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "imageAttribution": "Wikimedia Commons — A_Road_of_Bhawal_Nationa_Park,_Gazipur.jpg",
+        "wikiUrl": "https://en.wikipedia.org/wiki/Bhawal_National_Park"
+      },
+      {
+        "name": "Bangabandhu Safari Park",
+        "description": "Gazipur Safari Park or Safari Park, Gazipur is a safari park in Gazipur, Bangladesh.  This safari park is spread over 3,810 acres (1,540 ha) of Sal Forest which makes it one of the largest safari parks in the…",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Aerial_view_of_Gazipur_Safari_Park.jpg/960px-Aerial_view_of_Gazipur_Safari_Park.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "imageAttribution": "Wikimedia Commons — Aerial_view_of_Gazipur_Safari_Park.jpg",
+        "wikiUrl": "https://en.wikipedia.org/wiki/Gazipur_Safari_Park"
+      },
+      {
+        "name": "Nuhash Polli",
+        "description": "Gazipur District (Bengali: গাজীপুর জেলা) is a district in central Bangladesh, that is part of the Dhaka Division.  It has an area of 1806.",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/IUT_Lake_Auditorium.jpg/960px-IUT_Lake_Auditorium.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "imageAttribution": "Wikimedia Commons — IUT_Lake_Auditorium.jpg",
+        "wikiUrl": "https://en.wikipedia.org/wiki/Gazipur_District"
+      }
+    ]
   },
   {
     "id": "narayanganj",
@@ -122,7 +173,29 @@
     "transportFromDhaka": "1 hour southeast of Dhaka by bus or car.",
     "estimatedDailyBudgetBdt": "1,200 – 3,000 BDT",
     "bestTimeToVisit": "October to March",
-    "verificationStatus": "official_source"
+    "verificationStatus": "official_source",
+    "attractionDetails": [
+      {
+        "name": "Panam City",
+        "description": "Panam Nagar (Bengali: পানাম নগর, romanized: panam nogor, lit.",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/%E0%A6%B8%E0%A7%8B%E0%A6%A8%E0%A6%BE%E0%A6%B0%E0%A6%97%E0%A6%BE%E0%A6%81%E0%A6%93_%E0%A6%AA%E0%A6%BE%E0%A6%A8%E0%A6%BE%E0%A6%AE_%E0%A6%A8%E0%A6%97%E0%A6%B0_%E0%A6%AA%E0%A7%81%E0%A6%B0%E0%A6%BE%E0%A6%A4%E0%A6%A8_%E0%A6%B8%E0%A7%8D%E0%A6%A5%E0%A6%BE%E0%A6%AA%E0%A6%A8%E0%A6%BE-2.jpg/1280px-%E0%A6%B8%E0%A7%8B%E0%A6%A8%E0%A6%BE%E0%A6%B0%E0%A6%97%E0%A6%BE%E0%A6%81%E0%A6%93_%E0%A6%AA%E0%A6%BE%E0%A6%A8%E0%A6%BE%E0%A6%AE_%E0%A6%A8%E0%A6%97%E0%A6%B0_%E0%A6%AA%E0%A7%81%E0%A6%B0%E0%A6%BE%E0%A6%A4%E0%A6%A8_%E0%A6%B8%E0%A7%8D%E0%A6%A5%E0%A6%BE%E0%A6%AA%E0%A6%A8%E0%A6%BE-2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "imageAttribution": "Wikimedia Commons — সোনারগাঁও_পানাম_নগর_পুরাতন_স্থাপনা-2.jpg"
+      },
+      {
+        "name": "Sonargaon Folk Art Museum",
+        "description": "Sonargaon or Șonargă (Bengali: সোনারগাঁও; Bengali pronunciation: [ˈʃonaɾɡãʋ]; lit.  Golden Hamlet) is a historic city in central Bangladesh.",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/%E0%A6%97%E0%A7%8B%E0%A6%AF%E0%A6%BC%E0%A6%BE%E0%A6%B2%E0%A6%A6%E0%A6%BF_%E0%A6%AE%E0%A6%B8%E0%A6%9C%E0%A6%BF%E0%A6%A6_3.jpg/960px-%E0%A6%97%E0%A7%8B%E0%A6%AF%E0%A6%BC%E0%A6%BE%E0%A6%B2%E0%A6%A6%E0%A6%BF_%E0%A6%AE%E0%A6%B8%E0%A6%9C%E0%A6%BF%E0%A6%A6_3.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "imageAttribution": "Wikimedia Commons — গোয়ালদি_মসজিদ_3.jpg",
+        "wikiUrl": "https://en.wikipedia.org/wiki/Sonargaon"
+      },
+      {
+        "name": "Goaldi Mosque",
+        "description": "The Goaldi Mosque (Bengali: গোয়ালদি মসজিদ) is a mosque in the historic Bengali capital of Sonargaon, in Narayanganj District, in the Dhaka Division of Bangladesh.  The Sultanate period mosque was built during…",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/%E0%A6%97%E0%A7%8B%E0%A6%AF%E0%A6%BC%E0%A6%BE%E0%A6%B2%E0%A6%A6%E0%A6%BF_%E0%A6%AE%E0%A6%B8%E0%A6%9C%E0%A6%BF%E0%A6%A6_3.jpg/960px-%E0%A6%97%E0%A7%8B%E0%A6%AF%E0%A6%BC%E0%A6%BE%E0%A6%B2%E0%A6%A6%E0%A6%BF_%E0%A6%AE%E0%A6%B8%E0%A6%9C%E0%A6%BF%E0%A6%A6_3.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "imageAttribution": "Wikimedia Commons — গোয়ালদি_মসজিদ_3.jpg",
+        "wikiUrl": "https://en.wikipedia.org/wiki/Goaldi_Mosque"
+      }
+    ]
   },
   {
     "id": "tangail",
@@ -162,7 +235,30 @@
     "transportFromDhaka": "2.5–3 hours by bus or train via Jamuna Highway.",
     "estimatedDailyBudgetBdt": "1,500 – 3,500 BDT",
     "bestTimeToVisit": "November to February",
-    "verificationStatus": "official_source"
+    "verificationStatus": "official_source",
+    "attractionDetails": [
+      {
+        "name": "Mohera Zamindar Bari",
+        "description": "Mohera Zamindar Bari is a 19th-century Zamidari palace in Mirzapur, Tangail District, Bangladesh.  The estate was established by a prominent zamindar family who settled in the area prior to the 1890s.",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Mohera_Jamidar_House%2C_Tangail.jpg/960px-Mohera_Jamidar_House%2C_Tangail.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "imageAttribution": "Wikimedia Commons — Mohera_Jamidar_House,_Tangail.jpg",
+        "wikiUrl": "https://en.wikipedia.org/wiki/Mohera_Zamindar_Bari"
+      },
+      {
+        "name": "Atia Mosque",
+        "description": "Atia Mosque (Bengali: আতিয়া মসজিদ, Arabic: مسجد عطية) is a four-domed mosque located in Tangail District, Bangladesh.  It was built in the 17th century during the Mughal period and lies on the eastern banks o…",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Atia_Mosque%2C_Tangail%2C_Bangladesh.jpg/960px-Atia_Mosque%2C_Tangail%2C_Bangladesh.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "imageAttribution": "Wikimedia Commons — Atia_Mosque,_Tangail,_Bangladesh.jpg",
+        "wikiUrl": "https://en.wikipedia.org/wiki/Atia_Mosque"
+      },
+      {
+        "name": "Madhupur National Park",
+        "description": "Madhupur National Park (Bengali: মধুপুর জাতীয় উদ্যান) is a major and one of the earliest national park in Bangladesh.",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Madhupur_forest.jpg/960px-Madhupur_forest.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "imageAttribution": "Wikimedia Commons — Madhupur_forest.jpg",
+        "wikiUrl": "https://en.wikipedia.org/wiki/Madhupur_National_Park"
+      }
+    ]
   },
   {
     "id": "kishoreganj",
@@ -202,7 +298,30 @@
     "transportFromDhaka": "3.5–4 hours by train (Egarosindhur / Kishoreganj Express) or bus.",
     "estimatedDailyBudgetBdt": "1,800 – 4,000 BDT",
     "bestTimeToVisit": "July to October",
-    "verificationStatus": "official_source"
+    "verificationStatus": "official_source",
+    "attractionDetails": [
+      {
+        "name": "Nikli Haor",
+        "description": "Nikli Haor (Bengali: নিকলি হাওর) is a wetland ecosystem located in Nikli Upazila, Kishoreganj, Bangladesh.  It is about 110 km away from country's capital Dhaka.",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Nikli_Haor_Ayon_1.jpg/960px-Nikli_Haor_Ayon_1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "imageAttribution": "Wikimedia Commons — Nikli_Haor_Ayon_1.jpg",
+        "wikiUrl": "https://en.wikipedia.org/wiki/Nikli_Haor"
+      },
+      {
+        "name": "Itna-Mithamoin-Austagram Road",
+        "description": "Nikli Haor (Bengali: নিকলি হাওর) is a wetland ecosystem located in Nikli Upazila, Kishoreganj, Bangladesh.  It is about 110 km away from country's capital Dhaka.",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Nikli_Haor_Ayon_1.jpg/960px-Nikli_Haor_Ayon_1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "imageAttribution": "Wikimedia Commons — Nikli_Haor_Ayon_1.jpg",
+        "wikiUrl": "https://en.wikipedia.org/wiki/Nikli_Haor"
+      },
+      {
+        "name": "Jangalbari Fort",
+        "description": "Kishoreganj District (Bengali: কিশোরগঞ্জ জেলা) is a district in Dhaka Division, Bangladesh.  The establishment of the Kishorganj began with 2495.",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Mosque_of_Junglebari_Fort.jpg/960px-Mosque_of_Junglebari_Fort.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "imageAttribution": "Wikimedia Commons — Mosque_of_Junglebari_Fort.jpg",
+        "wikiUrl": "https://en.wikipedia.org/wiki/Kishoreganj_District"
+      }
+    ]
   },
   {
     "id": "manikganj",
@@ -241,7 +360,30 @@
     ],
     "transportFromDhaka": "1.5–2 hours west of Dhaka via Aricha Highway.",
     "bestTimeToVisit": "November to February",
-    "verificationStatus": "official_source"
+    "verificationStatus": "official_source",
+    "attractionDetails": [
+      {
+        "name": "Baliati Palace",
+        "description": "Manikganj is a town situated in Dhaka Division, Bangladesh.  It serves as the administrative centre of both Manikganj District and Manikganj Sadar Upazila.",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Madrasa_darul_Ulum_Manikganj.jpg/960px-Madrasa_darul_Ulum_Manikganj.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "imageAttribution": "Wikimedia Commons — Madrasa_darul_Ulum_Manikganj.jpg",
+        "wikiUrl": "https://en.wikipedia.org/wiki/Manikganj"
+      },
+      {
+        "name": "Teota Zamindar Bari",
+        "description": "Manikganj District (Bengali: মানিকগঞ্জ জেলা, romanized: Mānikgoñj Jela; Bengali pronunciation: [mɑnɪkˈɡondʒ]) is a district in central Bangladesh and a part of the Dhaka Division.  It was established in 1845 a…",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Baliati_Palace%2C_Saturia%2C_Manikganj_%2832%29.jpg/960px-Baliati_Palace%2C_Saturia%2C_Manikganj_%2832%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "imageAttribution": "Wikimedia Commons — Baliati_Palace,_Saturia,_Manikganj_(32).jpg",
+        "wikiUrl": "https://en.wikipedia.org/wiki/Manikganj_District"
+      },
+      {
+        "name": "Aricha Ghat",
+        "description": "Aricha Ghat is a river port in Bangladesh.  It is situated in Manikganj District.",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Aricha_Ghat%2C_Shivalaya%2C_Manikganj%2C_Bangladesh_%281%29.jpg/960px-Aricha_Ghat%2C_Shivalaya%2C_Manikganj%2C_Bangladesh_%281%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "imageAttribution": "Wikimedia Commons — Aricha_Ghat,_Shivalaya,_Manikganj,_Bangladesh_(1).jpg",
+        "wikiUrl": "https://en.wikipedia.org/wiki/Aricha_Ghat"
+      }
+    ]
   },
   {
     "id": "munshiganj",
@@ -280,7 +422,28 @@
     ],
     "transportFromDhaka": "1–1.5 hours south of Dhaka via Dhaka–Mawa Expressway.",
     "bestTimeToVisit": "October to March",
-    "verificationStatus": "official_source"
+    "verificationStatus": "official_source",
+    "attractionDetails": [
+      {
+        "name": "Idrakpur Fort",
+        "description": "Idrakpur Fort (Bengali: ইদ্রাকপুর দুর্গ) is a river fort situated in Munshiganj, Bangladesh.  The fort was built approximately in 1660 A.",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Idrakpur_kella_28.jpg/960px-Idrakpur_kella_28.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "imageAttribution": "Wikimedia Commons — Idrakpur_kella_28.jpg",
+        "wikiUrl": "https://en.wikipedia.org/wiki/Idrakpur_Fort"
+      },
+      {
+        "name": "Arial Beel",
+        "description": "Arial Beel is one of the notable tourist attractions in Munshiganj District, Bangladesh.",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/%E0%A6%86%E0%A6%A1%E0%A6%BC%E0%A6%BF%E0%A6%AF%E0%A6%BC%E0%A6%BE%E0%A6%B2_%E0%A6%AC%E0%A6%BF%E0%A6%B2.jpg/960px-%E0%A6%86%E0%A6%A1%E0%A6%BC%E0%A6%BF%E0%A6%AF%E0%A6%BC%E0%A6%BE%E0%A6%B2_%E0%A6%AC%E0%A6%BF%E0%A6%B2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "imageAttribution": "Wikimedia Commons — আড়িয়াল বিল.jpg (CC BY-SA 4.0)"
+      },
+      {
+        "name": "Mawa Padma Riverfront",
+        "description": "Mawa Padma Riverfront is one of the notable tourist attractions in Munshiganj District, Bangladesh.",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Historical_Idrakpur_Fort_of_Munshiganj.jpg/1280px-Historical_Idrakpur_Fort_of_Munshiganj.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "imageAttribution": "Wikimedia Commons — Historical_Idrakpur_Fort_of_Munshiganj.jpg"
+      }
+    ]
   },
   {
     "id": "narsingdi",
@@ -319,7 +482,29 @@
     ],
     "transportFromDhaka": "1.5–2 hours northeast of Dhaka by bus or train.",
     "bestTimeToVisit": "November to February",
-    "verificationStatus": "official_source"
+    "verificationStatus": "official_source",
+    "attractionDetails": [
+      {
+        "name": "Wari-Bateshwar Ruins",
+        "description": "The Wari-Bateshwar (Bengali: উয়ারী-বটেশ্বর, Bengali pronunciation: [u̯aɾi bɔʈeʃʃɔɾ]) ruins in Narsingdi, Dhaka Division, Bangladesh is one of the oldest urban archaeological sites in Bangladesh.  Excavation i…",
+        "image": "https://thumb.wikimedia.org/wikipedia/en/thumb/f/fc/Pope1880BengalPres2.jpg/960px-Pope1880BengalPres2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "imageAttribution": "Wikimedia Commons — Pope1880BengalPres2.jpg",
+        "wikiUrl": "https://en.wikipedia.org/wiki/Wari-Bateshwar_ruins"
+      },
+      {
+        "name": "Dream Holiday Park",
+        "description": "The following outline is provided as an overview of and topical guide to Bangladesh: Bangladesh, officially the People's Republic of Bangladesh, is a country in South Asia.  It is the eighth-most populous coun…",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Two_Cup_of_Tea.jpg/960px-Two_Cup_of_Tea.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "imageAttribution": "Wikimedia Commons — Two Cup of Tea.jpg (CC BY-SA 4.0)",
+        "wikiUrl": "https://en.wikipedia.org/wiki/Outline_of_Bangladesh"
+      },
+      {
+        "name": "Meghna Riverfront",
+        "description": "Meghna Riverfront is one of the notable tourist attractions in Narsingdi District, Bangladesh.",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/%E0%A6%AA%E0%A6%BE%E0%A6%B0%E0%A7%81%E0%A6%B2%E0%A6%BF%E0%A6%AF%E0%A6%BC%E0%A6%BE_%E0%A6%B6%E0%A6%BE%E0%A6%B9%E0%A7%80_%E0%A6%AE%E0%A6%B8%E0%A6%9C%E0%A6%BF%E0%A6%A6_03_%28cropped%29.jpg/1280px-%E0%A6%AA%E0%A6%BE%E0%A6%B0%E0%A7%81%E0%A6%B2%E0%A6%BF%E0%A6%AF%E0%A6%BC%E0%A6%BE_%E0%A6%B6%E0%A6%BE%E0%A6%B9%E0%A7%80_%E0%A6%AE%E0%A6%B8%E0%A6%9C%E0%A6%BF%E0%A6%A6_03_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "imageAttribution": "Wikimedia Commons — পারুলিয়া_শাহী_মসজিদ_03_(cropped).jpg"
+      }
+    ]
   },
   {
     "id": "faridpur",
@@ -358,7 +543,30 @@
     ],
     "transportFromDhaka": "2.5–3 hours via Padma Bridge Expressway.",
     "bestTimeToVisit": "November to February",
-    "verificationStatus": "official_source"
+    "verificationStatus": "official_source",
+    "attractionDetails": [
+      {
+        "name": "Jasimuddin Museum",
+        "description": "Jasimuddin (Bengali: জসীম উদ্‌দীন, pronounced [d͡ʒoʃimud̪ːin]; 1 January 1903 – 14 March 1976), popularly called Palli Kabi (lit.  'Pastoral Poet'), was a Bangladeshi poet, lyricist, composer and writer widely…",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/5/51/Jasimuddin_Lomax_1951_%282%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "imageAttribution": "Wikimedia Commons — Jasimuddin_Lomax_1951_(2).jpg",
+        "wikiUrl": "https://en.wikipedia.org/wiki/Jasimuddin"
+      },
+      {
+        "name": "Kanaipur Zamindar Bari",
+        "description": "Serampore (Bengali: [ʃriɾampuɾ]) is a city in Hooghly district of the Indian state of West Bengal.  It serves as the headquarters of the Srirampore subdivision and is part of the area covered by Kolkata Metrop…",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/%E0%A6%AC%E0%A6%9F%E0%A6%A4%E0%A6%B2%E0%A6%BE_%E0%A6%AA%E0%A6%BE%E0%A6%81%E0%A6%9A_%E0%A6%AE%E0%A6%BE%E0%A6%A5%E0%A6%BE%E0%A6%B0_%E0%A6%AE%E0%A7%8B%E0%A6%A1%E0%A6%BC%2C_%E0%A6%B6%E0%A7%8D%E0%A6%B0%E0%A7%80%E0%A6%B0%E0%A6%BE%E0%A6%AE%E0%A6%AA%E0%A7%81%E0%A6%B0.jpg/960px-%E0%A6%AC%E0%A6%9F%E0%A6%A4%E0%A6%B2%E0%A6%BE_%E0%A6%AA%E0%A6%BE%E0%A6%81%E0%A6%9A_%E0%A6%AE%E0%A6%BE%E0%A6%A5%E0%A6%BE%E0%A6%B0_%E0%A6%AE%E0%A7%8B%E0%A6%A1%E0%A6%BC%2C_%E0%A6%B6%E0%A7%8D%E0%A6%B0%E0%A7%80%E0%A6%B0%E0%A6%BE%E0%A6%AE%E0%A6%AA%E0%A7%81%E0%A6%B0.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "imageAttribution": "Wikimedia Commons — বটতলা_পাঁচ_মাথার_মোড়,_শ্রীরামপুর.jpg",
+        "wikiUrl": "https://en.wikipedia.org/wiki/Serampore"
+      },
+      {
+        "name": "Padma Riverbank",
+        "description": "Prabhu Jagadbandhu was a Hindu religious person from Bengal.  He spent much of his life meditating and preaching at the Sri Angan ashram in modern India and Bangladesh.",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Prabhu_Jagadbandhu.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "imageAttribution": "Wikimedia Commons — Prabhu_Jagadbandhu.jpg",
+        "wikiUrl": "https://en.wikipedia.org/wiki/Prabhu_Jagadbandhu"
+      }
+    ]
   },
   {
     "id": "gopalganj",
@@ -397,7 +605,30 @@
     ],
     "transportFromDhaka": "3 hours via Padma Bridge.",
     "bestTimeToVisit": "November to February",
-    "verificationStatus": "official_source"
+    "verificationStatus": "official_source",
+    "attractionDetails": [
+      {
+        "name": "Tungipara Memorial",
+        "description": "Tungipara (Bengali: টুঙ্গিপাড়া) is an upazila of Gopalganj District in Dhaka Division, Bangladesh.  It is the birthplace of Sheikh Mujibur Rahman, the first President of Bangladesh, as well as his daughter, S…",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Residence_of_Bangabandhu_Sheikh_Mujibur_Rahman_front_view.jpg/960px-Residence_of_Bangabandhu_Sheikh_Mujibur_Rahman_front_view.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "imageAttribution": "Wikimedia Commons — Residence_of_Bangabandhu_Sheikh_Mujibur_Rahman_front_view.jpg",
+        "wikiUrl": "https://en.wikipedia.org/wiki/Tungipara_Upazila"
+      },
+      {
+        "name": "Ulpur Zamindar Bari",
+        "description": "Gopalganj Sadar (Bengali: গোপালগঞ্জ সদর) is an upazila of Gopalganj District in Dhaka Division, Bangladesh.",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Administrative_Building_of_BSMRRTU.jpg/960px-Administrative_Building_of_BSMRRTU.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "imageAttribution": "Wikimedia Commons — Administrative_Building_of_BSMRRTU.jpg",
+        "wikiUrl": "https://en.wikipedia.org/wiki/Gopalganj_Sadar_Upazila"
+      },
+      {
+        "name": "Beel Route",
+        "description": "Pabna (Bengali: পাবনা) is a city on the north bank of the Padma river in the Rajshahi Division.  It is the headquarters of the Pabna District and the Pabna Sadar Upazila.",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Tarash_Bhaban_Pabna.jpg/960px-Tarash_Bhaban_Pabna.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "imageAttribution": "Wikimedia Commons — Tarash_Bhaban_Pabna.jpg",
+        "wikiUrl": "https://en.wikipedia.org/wiki/Pabna"
+      }
+    ]
   },
   {
     "id": "madaripur",
@@ -436,7 +667,30 @@
     ],
     "transportFromDhaka": "2–2.5 hours via Padma Bridge.",
     "bestTimeToVisit": "November to February",
-    "verificationStatus": "official_source"
+    "verificationStatus": "official_source",
+    "attractionDetails": [
+      {
+        "name": "Shakuni Lake",
+        "description": "Madaripur is a town in Dhaka Division in south-central Bangladesh.  It is the headquarters of Madaripur District.",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/%E0%A6%AE%E0%A6%BE%E0%A6%A6%E0%A6%BE%E0%A6%B0%E0%A7%80%E0%A6%AA%E0%A7%81%E0%A6%B0_%E0%A6%B6%E0%A6%95%E0%A7%81%E0%A6%A8%E0%A6%BF_%E0%A6%B2%E0%A7%87%E0%A6%95.jpg/960px-%E0%A6%AE%E0%A6%BE%E0%A6%A6%E0%A6%BE%E0%A6%B0%E0%A7%80%E0%A6%AA%E0%A7%81%E0%A6%B0_%E0%A6%B6%E0%A6%95%E0%A7%81%E0%A6%A8%E0%A6%BF_%E0%A6%B2%E0%A7%87%E0%A6%95.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "imageAttribution": "Wikimedia Commons — মাদারীপুর_শকুনি_লেক.jpg",
+        "wikiUrl": "https://en.wikipedia.org/wiki/Madaripur"
+      },
+      {
+        "name": "Senapati Dighi",
+        "description": "Madaripur District (Bengali: মাদারীপুর জেলা) is a district in central Bangladesh and a part of the Dhaka Division.",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Madaripur_RajaramMondir_19Feb16_MG_2664.jpg/960px-Madaripur_RajaramMondir_19Feb16_MG_2664.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "imageAttribution": "Wikimedia Commons — Madaripur_RajaramMondir_19Feb16_MG_2664.jpg",
+        "wikiUrl": "https://en.wikipedia.org/wiki/Madaripur_District"
+      },
+      {
+        "name": "Arial Khan River",
+        "description": "Ariyal Khan (Bengali: আড়িয়াল খাঁ, romanized: Āṛiẏāl Khā̃, Bengali pronunciation: [aɽijal kʰã]) is a major distributary of the Padma River in the districts of Faridpur, Madaripur, and Barisal.  The river is 1…",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/%E0%A6%86%E0%A6%A1%E0%A6%BC%E0%A6%BF%E0%A6%AF%E0%A6%BC%E0%A6%BE%E0%A6%B2_%E0%A6%96%E0%A6%BE%E0%A6%81_%E0%A6%A8%E0%A6%A6%E0%A7%80%E0%A6%B0_%E0%A6%A4%E0%A7%80%E0%A6%B0%E0%A7%87_%E0%A6%AE%E0%A6%BE%E0%A6%9B_%E0%A6%A7%E0%A6%B0%E0%A6%BE%E0%A6%B0_%E0%A6%A6%E0%A7%83%E0%A6%B6%E0%A7%8D%E0%A6%AF.jpg/960px-%E0%A6%86%E0%A6%A1%E0%A6%BC%E0%A6%BF%E0%A6%AF%E0%A6%BC%E0%A6%BE%E0%A6%B2_%E0%A6%96%E0%A6%BE%E0%A6%81_%E0%A6%A8%E0%A6%A6%E0%A7%80%E0%A6%B0_%E0%A6%A4%E0%A7%80%E0%A6%B0%E0%A7%87_%E0%A6%AE%E0%A6%BE%E0%A6%9B_%E0%A6%A7%E0%A6%B0%E0%A6%BE%E0%A6%B0_%E0%A6%A6%E0%A7%83%E0%A6%B6%E0%A7%8D%E0%A6%AF.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "imageAttribution": "Wikimedia Commons — আড়িয়াল_খাঁ_নদীর_তীরে_মাছ_ধরার_দৃশ্য.jpg",
+        "wikiUrl": "https://en.wikipedia.org/wiki/Arial_Khan_River"
+      }
+    ]
   },
   {
     "id": "rajbari",
@@ -475,7 +729,30 @@
     ],
     "transportFromDhaka": "3–3.5 hours via Padma Bridge or Paturia Ferry.",
     "bestTimeToVisit": "November to February",
-    "verificationStatus": "official_source"
+    "verificationStatus": "official_source",
+    "attractionDetails": [
+      {
+        "name": "Goalanda Ghat",
+        "description": "Goalundo Ghat (also spelled Goalanda and Goalondo; Bengali: গোয়ালন্দঘাট) is a small town and pourasabha in Goalandaghat Upazila, Rajbari District, Dhaka Division, Bangladesh.  There are two railway stops in t…",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Goalanda_Ghat_Faridpur_Bangladesh_%282%29.JPG/960px-Goalanda_Ghat_Faridpur_Bangladesh_%282%29.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "imageAttribution": "Wikimedia Commons — Goalanda_Ghat_Faridpur_Bangladesh_(2).JPG",
+        "wikiUrl": "https://en.wikipedia.org/wiki/Goalundo_Ghat"
+      },
+      {
+        "name": "Mir Mosharraf Hossain Memorial",
+        "description": "Bangladesh, officially the People's Republic of Bangladesh, is a country in South Asia.  It is the eighth-most populous country in the world with a population of almost 180 million within an area of 148,461 sq…",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Beside_Railway_in_Rajbari.JPG/1280px-Beside_Railway_in_Rajbari.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "imageAttribution": "Wikimedia Commons — Beside_Railway_in_Rajbari.JPG",
+        "wikiUrl": "https://en.wikipedia.org/wiki/Bangladesh"
+      },
+      {
+        "name": "Godar Bazar",
+        "description": "Rajbari District (Bengali: রাজবাড়ী জেলা) is a district in central Bangladesh, located in Dhaka Division.",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Beside_Railway_in_Rajbari.JPG/960px-Beside_Railway_in_Rajbari.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "imageAttribution": "Wikimedia Commons — Beside_Railway_in_Rajbari.JPG",
+        "wikiUrl": "https://en.wikipedia.org/wiki/Rajbari_District"
+      }
+    ]
   },
   {
     "id": "shariatpur",
@@ -514,7 +791,28 @@
     ],
     "transportFromDhaka": "1.5–2 hours via Padma Bridge.",
     "bestTimeToVisit": "November to February",
-    "verificationStatus": "official_source"
+    "verificationStatus": "official_source",
+    "attractionDetails": [
+      {
+        "name": "Padma Bridge Zajira Point",
+        "description": "Padma Bridge Zajira Point is one of the notable tourist attractions in Shariatpur District, Bangladesh.",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Padma_Bridge_first_span_installation_Zajira_Point_2017-09-30_%28PID-0047526%29.jpg/960px-Padma_Bridge_first_span_installation_Zajira_Point_2017-09-30_%28PID-0047526%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "imageAttribution": "Wikimedia Commons — Padma Bridge first span installation Zajira Point 2017-09-30 (PID-0047526).jpg (Public domain)"
+      },
+      {
+        "name": "Fatehjungpur Fort",
+        "description": "Fatehjungpur Fort is one of the notable tourist attractions in Shariatpur District, Bangladesh.",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Chishtinagar.jpg/1280px-Chishtinagar.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "imageAttribution": "Wikimedia Commons — Chishtinagar.jpg"
+      },
+      {
+        "name": "Kartikpur",
+        "description": "Naria (Bengali: নড়িয়া) is an upazila of Shariatpur District of the Dhaka Division of Bangladesh.  It is named after its administrative centre, the town of Naria.",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Sureswar_Darbar_Sharif_%2802%29.jpg/960px-Sureswar_Darbar_Sharif_%2802%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "imageAttribution": "Wikimedia Commons — Sureswar_Darbar_Sharif_(02).jpg",
+        "wikiUrl": "https://en.wikipedia.org/wiki/Naria_Upazila"
+      }
+    ]
   },
   {
     "id": "coxs-bazar",
@@ -562,7 +860,46 @@
     "localCulture": "Coastal fishing communities, Rakhine weaving, and vibrant beach sunsets.",
     "history": "Named after Captain Hiram Cox in the late 18th century.",
     "safetyNote": "Observe red-flag tidal warnings when swimming; stay within lifeguard zones.",
-    "verificationStatus": "official_source"
+    "verificationStatus": "official_source",
+    "attractionDetails": [
+      {
+        "name": "Cox's Bazar Sea Beach",
+        "description": "Cox's Bazar is a city, fishing port, tourism centre, and the headquarters of the Cox's Bazar District and Cox's Bazar Sadar Upazila in south-eastern Bangladesh.",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/A_dusk_at_Cox%27s_Bazar_sea_beach.jpg/1280px-A_dusk_at_Cox%27s_Bazar_sea_beach.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "imageAttribution": "Wikimedia Commons — A_dusk_at_Cox's_Bazar_sea_beach.jpg"
+      },
+      {
+        "name": "Himchari National Park",
+        "description": "Himchari National Park (Bengali: হিমছড়ি জাতীয় উদ্যান) is a national park in Bangladesh, located at Ramu and Cox's Bazar Sadar Upazila, Cox's Bazar District, in th…",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Himchari_National_Park%2C_Cox%27s_Bazar%2C_Bangladesh_25.jpg/1280px-Himchari_National_Park%2C_Cox%27s_Bazar%2C_Bangladesh_25.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "imageAttribution": "Wikimedia Commons — Himchari_National_Park,_Cox's_Bazar,_Bangladesh_25.jpg"
+      },
+      {
+        "name": "Inani Beach",
+        "description": "Inani Beach (Bengali: ইনানী সৈকত), part of Cox's Bazar Beach, is an 18-kilometre-long (11 mi) sea beach in Ukhia Upazila of Cox's Bazar District, Bangladesh.",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Sunset_at_the_Inani_sea_beach_Cox%27s_bazar.jpg/1280px-Sunset_at_the_Inani_sea_beach_Cox%27s_bazar.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "imageAttribution": "Wikimedia Commons — Sunset_at_the_Inani_sea_beach_Cox's_bazar.jpg"
+      },
+      {
+        "name": "Marine Drive",
+        "description": "Cox’s Bazar–Teknaf Marine Drive (Bengali: কক্সবাজার–টেকনাফ মেরিন ড্রাইভ) is an 80 km (50 mi) long road from Cox’s Bazar to Teknaf along the Bay of Bengal and it is…",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Cox%27s_bazar_marine_drive.JPG/1280px-Cox%27s_bazar_marine_drive.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "imageAttribution": "Wikimedia Commons — Cox's_bazar_marine_drive.JPG"
+      },
+      {
+        "name": "Ramu Buddhist Temples",
+        "description": "Cox's Bazar is a city, fishing port, tourism centre, and the headquarters of the Cox's Bazar District and Cox's Bazar Sadar Upazila in south-eastern Bangladesh.  The city has a population of about 196,000.",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/A_dusk_at_Cox%27s_Bazar_sea_beach.jpg/960px-A_dusk_at_Cox%27s_Bazar_sea_beach.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "imageAttribution": "Wikimedia Commons — A_dusk_at_Cox's_Bazar_sea_beach.jpg",
+        "wikiUrl": "https://en.wikipedia.org/wiki/Cox%27s_Bazar"
+      },
+      {
+        "name": "St. Martin's Island",
+        "description": "Saint Martin's Island (Bengali: সেন্টমার্টিন দ্বীপ, romanized: Sēnṭmārṭin Dbīp) is a small coral island in the north-eastern part of the Bay of Bengal, about 9 km s…",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/d/db/Saint_Martins_Island_with_boats_in_foreground.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "imageAttribution": "Wikimedia Commons — Saint_Martins_Island_with_boats_in_foreground.jpg"
+      }
+    ]
   },
   {
     "id": "chattogram",
@@ -605,7 +942,42 @@
     "transportFromDhaka": "50 min by air, 5–6 hours by Suborna/Sonar Bangla Express train or highway bus.",
     "estimatedDailyBudgetBdt": "2,500 – 7,500 BDT",
     "bestTimeToVisit": "October to March",
-    "verificationStatus": "official_source"
+    "verificationStatus": "official_source",
+    "attractionDetails": [
+      {
+        "name": "Patenga Sea Beach",
+        "description": "Patenga (Bengali: পতেঙ্গা) is a sea beach of the Bay of Bengal, located 14 kilometres (8.7 mi) south from the port city of Chattogram, Bangladesh.",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Sunset_at_Patenga_beach.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "imageAttribution": "Wikimedia Commons — Sunset_at_Patenga_beach.jpg"
+      },
+      {
+        "name": "Foy's Lake",
+        "description": "Foy’s Lake Concord Amusement World is an amusement park in Bangladesh, located at Foy’s Lake in the Pahartali neighborhood of Chittagong.  It was established on 19 February 2004 by Concord Entertainment Compan…",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Foy%27s_Lake_Concord_%282Q7A0334%29.jpg/960px-Foy%27s_Lake_Concord_%282Q7A0334%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "imageAttribution": "Wikimedia Commons — Foy's_Lake_Concord_(2Q7A0334).jpg",
+        "wikiUrl": "https://en.wikipedia.org/wiki/Foy%27s_Lake_Concord"
+      },
+      {
+        "name": "Sitakunda Eco Park",
+        "description": "Sitakunda or Sitakunda Town (Bengali: সীতাকুণ্ড শহর) is an administrative centre and the sole municipality (Paurashava) of Sitakunda Upazila in Chattogram District, located in Chattogram Division, Bangladesh.…",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Sitakunda_and_Nature.jpg/960px-Sitakunda_and_Nature.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "imageAttribution": "Wikimedia Commons — Sitakunda_and_Nature.jpg",
+        "wikiUrl": "https://en.wikipedia.org/wiki/Sitakunda"
+      },
+      {
+        "name": "Chandranath Hill",
+        "description": "Chandranath Hill is the highest peak of the Chittagong Western Hill Range.",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Chandranath_Hill.jpg/1280px-Chandranath_Hill.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "imageAttribution": "Wikimedia Commons — Chandranath_Hill.jpg"
+      },
+      {
+        "name": "War Cemetery",
+        "description": "The Chittagong Commonwealth War Cemetery or Chittagong War Cemetery is a Commonwealth War Graves Commission cemetery in Chittagong, Bangladesh.",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/War_cemetery%2C_Chattogram_04.jpg/960px-War_cemetery%2C_Chattogram_04.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "imageAttribution": "Wikimedia Commons — War_cemetery,_Chattogram_04.jpg",
+        "wikiUrl": "https://en.wikipedia.org/wiki/Chittagong_War_Cemetery"
+      }
+    ]
   },
   {
     "id": "bandarban",
@@ -650,7 +1022,48 @@
     "estimatedDailyBudgetBdt": "2,500 – 7,000 BDT",
     "bestTimeToVisit": "October to February (Hills) / Aug–Oct (Waterfalls)",
     "safetyNote": "Check current hill-tract travel advisories and register with local authorities for remote treks.",
-    "verificationStatus": "official_source"
+    "verificationStatus": "official_source",
+    "attractionDetails": [
+      {
+        "name": "Nilgiri",
+        "description": "Bandarban District (Bengali: বান্দরবান জেলা), officially Bandarban Hill District, is a district in South-Eastern Bangladesh, and a part of the Chittagong Division.",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Buddha_Dhatu_Jadi_06.jpg/1280px-Buddha_Dhatu_Jadi_06.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "imageAttribution": "Wikimedia Commons — Buddha_Dhatu_Jadi_06.jpg"
+      },
+      {
+        "name": "Nilachal",
+        "description": "Bandarban District (Bengali: বান্দরবান জেলা), officially Bandarban Hill District, is a district in South-Eastern Bangladesh, and a part of the Chittagong Division.",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Buddha_Dhatu_Jadi_06.jpg/1280px-Buddha_Dhatu_Jadi_06.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "imageAttribution": "Wikimedia Commons — Buddha_Dhatu_Jadi_06.jpg"
+      },
+      {
+        "name": "Chimbuk Hill",
+        "description": "Bandarban District (Bengali: বান্দরবান জেলা), officially Bandarban Hill District, is a district in South-Eastern Bangladesh, and a part of the Chittagong Division.  It is one of the three hill districts of Ban…",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Buddha_Dhatu_Jadi_06.jpg/960px-Buddha_Dhatu_Jadi_06.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "imageAttribution": "Wikimedia Commons — Buddha_Dhatu_Jadi_06.jpg",
+        "wikiUrl": "https://en.wikipedia.org/wiki/Bandarban_District"
+      },
+      {
+        "name": "Nafakhum Waterfall",
+        "description": "Nafa-khum (Bengali: নাফাখুম) is a waterfall in Bangladesh on the Remaikree River, a tributary of the Sangu River.",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Nafakhum_Falls.JPG/1280px-Nafakhum_Falls.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "imageAttribution": "Wikimedia Commons — Nafakhum Falls.JPG (Public domain)"
+      },
+      {
+        "name": "Sangu River",
+        "description": "The Sangu River (Bengali: সাঙ্গু নদী; [ʃaŋɡu nod̪i]) is a river in Myanmar and Bangladesh.  Its source is in the North Arakan Hills of Myanmar, located at 21°13´N 92°37´E.",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Sangu_River_from_Bandarban_Town%2C_18_Nov%2C_2004.JPG/960px-Sangu_River_from_Bandarban_Town%2C_18_Nov%2C_2004.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "imageAttribution": "Wikimedia Commons — Sangu_River_from_Bandarban_Town,_18_Nov,_2004.JPG",
+        "wikiUrl": "https://en.wikipedia.org/wiki/Sangu_River"
+      },
+      {
+        "name": "Boga Lake",
+        "description": "Boga Lake (Bengali: বগা হ্রদ), is a lake located in Ruma Upazila in the hill district Bandarban, Bangladesh.  It is a natural deep freshwater lake.",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/%E0%A6%AC%E0%A6%97%E0%A6%BE_%E0%A6%B2%E0%A7%87%E0%A6%95.jpg/960px-%E0%A6%AC%E0%A6%97%E0%A6%BE_%E0%A6%B2%E0%A7%87%E0%A6%95.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "imageAttribution": "Wikimedia Commons — বগা_লেক.jpg",
+        "wikiUrl": "https://en.wikipedia.org/wiki/Boga_Lake_(Bangladesh)"
+      }
+    ]
   },
   {
     "id": "rangamati",
@@ -692,7 +1105,34 @@
     "transportFromDhaka": "7–8 hours by direct bus from Dhaka or 2.5 hours from Chattogram.",
     "estimatedDailyBudgetBdt": "2,200 – 6,500 BDT",
     "bestTimeToVisit": "September to March",
-    "verificationStatus": "official_source"
+    "verificationStatus": "official_source",
+    "attractionDetails": [
+      {
+        "name": "Kaptai Lake",
+        "description": "Kaptai Lake is the largest man-made lake in Bangladesh.",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Kaptai_Lake_in_Karnafuly%2C_Rangamati.jpg/1280px-Kaptai_Lake_in_Karnafuly%2C_Rangamati.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "imageAttribution": "Wikimedia Commons — Kaptai_Lake_in_Karnafuly,_Rangamati.jpg"
+      },
+      {
+        "name": "Hanging Bridge",
+        "description": "Kaptai Lake is the largest man-made lake in Bangladesh.",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Kaptai_Lake_in_Karnafuly%2C_Rangamati.jpg/1280px-Kaptai_Lake_in_Karnafuly%2C_Rangamati.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "imageAttribution": "Wikimedia Commons — Kaptai_Lake_in_Karnafuly,_Rangamati.jpg"
+      },
+      {
+        "name": "Shuvolong Waterfall",
+        "description": "Shuvolong Waterfall is a tall hill waterfall in Bangladesh.  It is located in Chilar Dak area of Subolong Union No.",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Shuvolong_waterfall.jpg/960px-Shuvolong_waterfall.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "imageAttribution": "Wikimedia Commons — Shuvolong_waterfall.jpg",
+        "wikiUrl": "https://en.wikipedia.org/wiki/Shuvolong_Waterfall"
+      },
+      {
+        "name": "Sajek Valley",
+        "description": "Sajek Valley (Bengali: সাজেক উপত্যকা) is a popular tourist spot in Bangladesh, situated among the hills of the Kasalong range of mountains in the northern area of t…",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Sajek_Valley_2_%28cropped%29.jpg/1280px-Sajek_Valley_2_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "imageAttribution": "Wikimedia Commons — Sajek_Valley_2_(cropped).jpg"
+      }
+    ]
   },
   {
     "id": "khagrachhari",
@@ -733,7 +1173,29 @@
     "transportFromDhaka": "7–8 hours by overnight bus from Dhaka.",
     "estimatedDailyBudgetBdt": "2,000 – 5,500 BDT",
     "bestTimeToVisit": "October to March",
-    "verificationStatus": "official_source"
+    "verificationStatus": "official_source",
+    "attractionDetails": [
+      {
+        "name": "Alutila Mystery Cave",
+        "description": "Alutila Mystery Cave is one of the notable tourist attractions in Khagrachhari District, Bangladesh.",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Midway_to_Konglak_Hill%2C_Khagrachari%2C_Bangladesh.jpg/1280px-Midway_to_Konglak_Hill%2C_Khagrachari%2C_Bangladesh.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "imageAttribution": "Wikimedia Commons — Midway_to_Konglak_Hill,_Khagrachari,_Bangladesh.jpg"
+      },
+      {
+        "name": "Risang Waterfall",
+        "description": "Risang Waterfall (also known as Sapmara Risang Waterfall) is a hill waterfall located in Sapmara village of Matiranga Upazila in Khagrachari District.  It is about 10 km away from Khagrachari town.",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Risang_02.jpg/960px-Risang_02.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "imageAttribution": "Wikimedia Commons — Risang_02.jpg",
+        "wikiUrl": "https://en.wikipedia.org/wiki/Risang_Waterfall"
+      },
+      {
+        "name": "Horticulture Park",
+        "description": "The Bengal Presidency, officially the Presidency of Fort William in Bengal until 1937, later the Bengal Province, was the largest of all three presidencies of British India during Company rule and later a prov…",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Khagrachari_HDCH_Park_%2801%29.jpg/960px-Khagrachari_HDCH_Park_%2801%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "imageAttribution": "Wikimedia Commons — Khagrachari HDCH Park (01).jpg (CC BY-SA 4.0)",
+        "wikiUrl": "https://en.wikipedia.org/wiki/Bengal_Presidency"
+      }
+    ]
   },
   {
     "id": "cumilla",
@@ -774,7 +1236,37 @@
     "transportFromDhaka": "2–2.5 hours via Dhaka–Chattogram Highway or intercity train.",
     "estimatedDailyBudgetBdt": "1,500 – 3,500 BDT",
     "bestTimeToVisit": "November to February",
-    "verificationStatus": "official_source"
+    "verificationStatus": "official_source",
+    "attractionDetails": [
+      {
+        "name": "Shalban Vihara",
+        "description": "Comilla District, officially known as Cumilla District, (Bengali: কুমিল্লা জেলা) is a district located in southeastern Bangladesh.  It is a part of the Chittagong Division.",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Aerial_view_of_Comilla_city_from_a_high-rise_building_2.jpg/960px-Aerial_view_of_Comilla_city_from_a_high-rise_building_2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "imageAttribution": "Wikimedia Commons — Aerial_view_of_Comilla_city_from_a_high-rise_building_2.jpg",
+        "wikiUrl": "https://en.wikipedia.org/wiki/Comilla_District"
+      },
+      {
+        "name": "Mainamati Museum",
+        "description": "Comilla (Bengali: কুমিল্লা), officially spelled Cumilla, is the seat of Comilla District and the second-largest city in Chittagong Division of Bangladesh.  It is located on the banks of the Gumti River in the…",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Cumilla_City_Night.jpg/960px-Cumilla_City_Night.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "imageAttribution": "Wikimedia Commons — Cumilla_City_Night.jpg",
+        "wikiUrl": "https://en.wikipedia.org/wiki/Comilla"
+      },
+      {
+        "name": "Maynamati War Cemetery",
+        "description": "Comilla District, officially known as Cumilla District, (Bengali: কুমিল্লা জেলা) is a district located in southeastern Bangladesh.  It is a part of the Chittagong Division.",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Aerial_view_of_Comilla_city_from_a_high-rise_building_2.jpg/960px-Aerial_view_of_Comilla_city_from_a_high-rise_building_2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "imageAttribution": "Wikimedia Commons — Aerial_view_of_Comilla_city_from_a_high-rise_building_2.jpg",
+        "wikiUrl": "https://en.wikipedia.org/wiki/Comilla_District"
+      },
+      {
+        "name": "Dharmasagar",
+        "description": "Dharmasagar is a man-made water body in Comilla, Bangladesh.  The pond was dug by the Tripura king Dharma Manikya I in 1458.",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Partial_View_of_Dharmasagar_in_Morning_June_2009.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "imageAttribution": "Wikimedia Commons — Partial_View_of_Dharmasagar_in_Morning_June_2009.jpg",
+        "wikiUrl": "https://en.wikipedia.org/wiki/Dharmasagar_(pond)"
+      }
+    ]
   },
   {
     "id": "brahmanbaria",
@@ -813,7 +1305,30 @@
     ],
     "transportFromDhaka": "2.5–3 hours by train or highway bus.",
     "bestTimeToVisit": "November to February",
-    "verificationStatus": "official_source"
+    "verificationStatus": "official_source",
+    "attractionDetails": [
+      {
+        "name": "Arifail Mosque",
+        "description": "This is a list of mosques and eidgahs in Bangladesh.",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Arifail_Mosque_10.jpg/960px-Arifail_Mosque_10.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "imageAttribution": "Wikimedia Commons — Arifail Mosque 10.jpg (CC BY-SA 4.0)",
+        "wikiUrl": "https://en.wikipedia.org/wiki/List_of_mosques_in_Bangladesh"
+      },
+      {
+        "name": "Titas River",
+        "description": "Brahmanbaria (Bengali: ব্রাহ্মণবাড়িয়া, romanized: Brāhmaṇabāṛiẏā) is a city of Bangladesh and the capital of Brahmanbaria Sadar Upazila as well as Brahmanbaria District.  It is the second largest city after…",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/%E0%A6%B9%E0%A6%B0%E0%A6%BF%E0%A6%AA%E0%A7%81%E0%A6%B0_%E0%A6%AC%E0%A6%A1%E0%A6%BC%E0%A6%AC%E0%A6%BE%E0%A6%A1%E0%A6%BC%E0%A6%BF_02.jpg/960px-%E0%A6%B9%E0%A6%B0%E0%A6%BF%E0%A6%AA%E0%A7%81%E0%A6%B0_%E0%A6%AC%E0%A6%A1%E0%A6%BC%E0%A6%AC%E0%A6%BE%E0%A6%A1%E0%A6%BC%E0%A6%BF_02.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "imageAttribution": "Wikimedia Commons — হরিপুর_বড়বাড়ি_02.jpg",
+        "wikiUrl": "https://en.wikipedia.org/wiki/Brahmanbaria"
+      },
+      {
+        "name": "Haripur Zamindar Bari",
+        "description": "Brahmanbaria District (Bengali: ব্রাহ্মণবাড়িয়া জেলা, romanized: Brammôṇbaṛiya) is a district in eastern Bangladesh located in the Chittagong Division.  Geographically, it is mostly farmland and is topographi…",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Jamia_Younocia_Brahmanbaria.jpg/960px-Jamia_Younocia_Brahmanbaria.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "imageAttribution": "Wikimedia Commons — Jamia_Younocia_Brahmanbaria.jpg",
+        "wikiUrl": "https://en.wikipedia.org/wiki/Brahmanbaria_District"
+      }
+    ]
   },
   {
     "id": "chandpur",
@@ -852,7 +1367,29 @@
     ],
     "transportFromDhaka": "3.5 hours by passenger launch from Sadarghat.",
     "bestTimeToVisit": "August to October (Hilsa) / Nov–Feb",
-    "verificationStatus": "official_source"
+    "verificationStatus": "official_source",
+    "attractionDetails": [
+      {
+        "name": "Boro Station Mohona (Molehead)",
+        "description": "Tourism in Bangladesh includes tourism to World Heritage Sites, historical monuments, resorts, beaches, picnic spots, forests, tribal people, and wildlife of various species.  Activities for tourists include a…",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/%E0%A6%AC%E0%A6%BF%E0%A6%B7%E0%A7%8D%E0%A6%AE%E0%A6%AF%E0%A6%BC%E0%A6%95%E0%A6%B0_%E0%A6%B8%E0%A7%81%E0%A6%A8%E0%A7%8D%E0%A6%A6%E0%A6%B0%E0%A6%AC%E0%A6%A8.jpg/960px-%E0%A6%AC%E0%A6%BF%E0%A6%B7%E0%A7%8D%E0%A6%AE%E0%A6%AF%E0%A6%BC%E0%A6%95%E0%A6%B0_%E0%A6%B8%E0%A7%81%E0%A6%A8%E0%A7%8D%E0%A6%A6%E0%A6%B0%E0%A6%AC%E0%A6%A8.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "imageAttribution": "Wikimedia Commons — বিষ্ময়কর_সুন্দরবন.jpg",
+        "wikiUrl": "https://en.wikipedia.org/wiki/Tourism_in_Bangladesh"
+      },
+      {
+        "name": "Mini Cox's Bazar Char",
+        "description": "Meghna Char is a tourist spot located at the confluence of the Padma, Meghna, and Dakatia rivers in Rajrajeshwar Union, Chandpur District, Bangladesh.  Locally, it is also known as Balu Char, Padma Char, and M…",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Mini_Cox%27s_Bazar_Chandpur.jpg/960px-Mini_Cox%27s_Bazar_Chandpur.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "imageAttribution": "Wikimedia Commons — Mini_Cox's_Bazar_Chandpur.jpg",
+        "wikiUrl": "https://en.wikipedia.org/wiki/Mini_Cox%27s_Bazar"
+      },
+      {
+        "name": "Lohagoria Math",
+        "description": "Lohagoria Math is one of the notable tourist attractions in Chandpur District, Bangladesh.",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/%E0%A6%B0%E0%A7%82%E0%A6%AA%E0%A6%B8%E0%A6%BE_%E0%A6%9C%E0%A6%AE%E0%A6%BF%E0%A6%A6%E0%A6%BE%E0%A6%B0_%E0%A6%AC%E0%A6%BE%E0%A6%A1%E0%A6%BC%E0%A6%BF%E0%A6%B0_%E0%A6%AE%E0%A7%82%E0%A6%B2_%E0%A6%AD%E0%A6%AC%E0%A6%A8_%E0%A7%A6%E0%A7%A8.jpg/1280px-%E0%A6%B0%E0%A7%82%E0%A6%AA%E0%A6%B8%E0%A6%BE_%E0%A6%9C%E0%A6%AE%E0%A6%BF%E0%A6%A6%E0%A6%BE%E0%A6%B0_%E0%A6%AC%E0%A6%BE%E0%A6%A1%E0%A6%BC%E0%A6%BF%E0%A6%B0_%E0%A6%AE%E0%A7%82%E0%A6%B2_%E0%A6%AD%E0%A6%AC%E0%A6%A8_%E0%A7%A6%E0%A7%A8.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "imageAttribution": "Wikimedia Commons — রূপসা_জমিদার_বাড়ির_মূল_ভবন_০২.jpg"
+      }
+    ]
   },
   {
     "id": "feni",
@@ -891,7 +1428,28 @@
     ],
     "transportFromDhaka": "3–3.5 hours via Dhaka–Chattogram Highway or train.",
     "bestTimeToVisit": "November to February",
-    "verificationStatus": "official_source"
+    "verificationStatus": "official_source",
+    "attractionDetails": [
+      {
+        "name": "Muhuri Project",
+        "description": "The Muhuri is a transnational river that flows in India and Bangladesh.  Rising in Tripura, it flows into Bangladesh where it merges with the Feni near the latter's mouth to the Bay of Bengal.",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/DinggiNaiaka.jpg/960px-DinggiNaiaka.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "imageAttribution": "Wikimedia Commons — DinggiNaiaka.jpg",
+        "wikiUrl": "https://en.wikipedia.org/wiki/Muhuri_River"
+      },
+      {
+        "name": "Bijoy Singh Dighi",
+        "description": "Bijoy Singh Dighi is one of the notable tourist attractions in Feni District, Bangladesh.",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/%E0%A6%AB%E0%A7%87%E0%A6%A8%E0%A7%80%E0%A6%B0_%E0%A6%AC%E0%A6%BF%E0%A6%9C%E0%A6%AF%E0%A6%BC_%E0%A6%B8%E0%A6%BF%E0%A6%82%E0%A6%B9_%E0%A6%A6%E0%A7%80%E0%A6%98%E0%A6%BF_%E0%A6%8F%E0%A6%B2%E0%A6%BE%E0%A6%95%E0%A6%BE.jpg/960px-%E0%A6%AB%E0%A7%87%E0%A6%A8%E0%A7%80%E0%A6%B0_%E0%A6%AC%E0%A6%BF%E0%A6%9C%E0%A6%AF%E0%A6%BC_%E0%A6%B8%E0%A6%BF%E0%A6%82%E0%A6%B9_%E0%A6%A6%E0%A7%80%E0%A6%98%E0%A6%BF_%E0%A6%8F%E0%A6%B2%E0%A6%BE%E0%A6%95%E0%A6%BE.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "imageAttribution": "Wikimedia Commons — ফেনীর বিজয় সিংহ দীঘি এলাকা.jpg (CC BY-SA 4.0)"
+      },
+      {
+        "name": "Chandgazi Bhuiyan Mosque",
+        "description": "Chandgazi Bhuiyan Mosque is one of the notable tourist attractions in Feni District, Bangladesh.",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Chandgazi_bhuiyan_mosque-2.jpg/960px-Chandgazi_bhuiyan_mosque-2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "imageAttribution": "Wikimedia Commons — Chandgazi bhuiyan mosque-2.jpg (CC BY-SA 4.0)"
+      }
+    ]
   },
   {
     "id": "lakshmipur",
@@ -930,7 +1488,30 @@
     ],
     "transportFromDhaka": "4.5–5 hours by bus via Chandpur/Cumilla.",
     "bestTimeToVisit": "November to February",
-    "verificationStatus": "official_source"
+    "verificationStatus": "official_source",
+    "attractionDetails": [
+      {
+        "name": "Dalal Bazar Zamindar Bari",
+        "description": "This article lists the ancient sites in Bangladesh.  Below is a division-wise overview of some notable archaeological sites.",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/%E0%A6%A6%E0%A6%BE%E0%A6%B2%E0%A6%BE%E0%A6%B2%E0%A6%AC%E0%A6%BE%E0%A6%9C%E0%A6%BE%E0%A6%B0_%E0%A6%9C%E0%A6%AE%E0%A6%BF%E0%A6%A6%E0%A6%BE%E0%A6%B0_%E0%A6%AC%E0%A6%BE%E0%A6%A1%E0%A6%BC%E0%A6%BF%E0%A6%B0_%E0%A6%AD%E0%A6%BF%E0%A6%A4%E0%A6%B0%E0%A7%87%E0%A6%B0_%E0%A6%85%E0%A6%82%E0%A6%B6%E0%A7%87%E0%A6%B0_%E0%A6%9B%E0%A6%AC%E0%A6%BF%E0%A5%A4.jpg/960px-%E0%A6%A6%E0%A6%BE%E0%A6%B2%E0%A6%BE%E0%A6%B2%E0%A6%AC%E0%A6%BE%E0%A6%9C%E0%A6%BE%E0%A6%B0_%E0%A6%9C%E0%A6%AE%E0%A6%BF%E0%A6%A6%E0%A6%BE%E0%A6%B0_%E0%A6%AC%E0%A6%BE%E0%A6%A1%E0%A6%BC%E0%A6%BF%E0%A6%B0_%E0%A6%AD%E0%A6%BF%E0%A6%A4%E0%A6%B0%E0%A7%87%E0%A6%B0_%E0%A6%85%E0%A6%82%E0%A6%B6%E0%A7%87%E0%A6%B0_%E0%A6%9B%E0%A6%AC%E0%A6%BF%E0%A5%A4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "imageAttribution": "Wikimedia Commons — দালালবাজার জমিদার বাড়ির ভিতরের অংশের ছবি।.jpg (CC BY-SA 4.0)",
+        "wikiUrl": "https://en.wikipedia.org/wiki/List_of_archaeological_sites_in_Bangladesh"
+      },
+      {
+        "name": "Alexander Meghna Beach",
+        "description": "Ramgati (Bengali: রামগতি, romanized: Ramgôti) is an upazila (sub-district) of Lakshmipur District in Bangladesh, part of the Chattogram Division.  The government of Bangladesh plans to build an airport in this…",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Meghna_River_%2C_Ramgoti_3.jpg/960px-Meghna_River_%2C_Ramgoti_3.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "imageAttribution": "Wikimedia Commons — Meghna_River_,_Ramgoti_3.jpg",
+        "wikiUrl": "https://en.wikipedia.org/wiki/Ramgati_Upazila"
+      },
+      {
+        "name": "Khola Masjid",
+        "description": "This article lists the ancient sites in Bangladesh.  Below is a division-wise overview of some notable archaeological sites.",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/A_Road_to_Dhaka_from_Lakshmipur_at_dust%2C_Photo--_Ahsan.jpg/1280px-A_Road_to_Dhaka_from_Lakshmipur_at_dust%2C_Photo--_Ahsan.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "imageAttribution": "Wikimedia Commons — A_Road_to_Dhaka_from_Lakshmipur_at_dust,_Photo--_Ahsan.jpg",
+        "wikiUrl": "https://en.wikipedia.org/wiki/List_of_archaeological_sites_in_Bangladesh"
+      }
+    ]
   },
   {
     "id": "noakhali",
@@ -970,7 +1551,30 @@
     ],
     "transportFromDhaka": "4.5–5 hours by bus or train (Upakul Express); launch to Hatiya for Nijhum Dwip.",
     "bestTimeToVisit": "November to February",
-    "verificationStatus": "official_source"
+    "verificationStatus": "official_source",
+    "attractionDetails": [
+      {
+        "name": "Nijhum Dwip National Park",
+        "description": "Nijhum Dwip (Bengali: নিঝুম দ্বীপ, lit.  'Silent Island') is a small island under Hatiya upazila.",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Nijhum_Dwip.jpg/960px-Nijhum_Dwip.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "imageAttribution": "Wikimedia Commons — Nijhum_Dwip.jpg",
+        "wikiUrl": "https://en.wikipedia.org/wiki/Nijhum_Dwip"
+      },
+      {
+        "name": "Bajra Shahi Mosque",
+        "description": "The Bajra Shahi Mosque (Bengali: বজরা শাহী মসজিদ, romanized: Bojra Shahi Mosjid, Arabic: شاهي مسجد بجرا) is an 18th-century mosque located in the Bazra Union under Sonaimuri Upazila of Noakhali District, in th…",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Noakhali_BojraShahi_MG_3908.jpg/960px-Noakhali_BojraShahi_MG_3908.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "imageAttribution": "Wikimedia Commons — Noakhali_BojraShahi_MG_3908.jpg",
+        "wikiUrl": "https://en.wikipedia.org/wiki/Bajra_Shahi_Mosque"
+      },
+      {
+        "name": "Gandhi Ashram",
+        "description": "Gandhi Ashram refers to Sabarmati Ashram, in Ahmedabad, India, one of the residences of Mahatma Gandhi.",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Planning_Minister_A_H_M_Mustafa_Kamal_delivering_speech_at_Gandhi_Ashram_Trust_discussion_Dhaka_2016-10-01.jpg/960px-Planning_Minister_A_H_M_Mustafa_Kamal_delivering_speech_at_Gandhi_Ashram_Trust_discussion_Dhaka_2016-10-01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "imageAttribution": "Wikimedia Commons — Planning Minister A H M Mustafa Kamal delivering speech at Gandhi Ashram Trust discussion Dhaka 2016-10-01.jpg (Public domain)",
+        "wikiUrl": "https://en.wikipedia.org/wiki/Gandhi_Ashram"
+      }
+    ]
   },
   {
     "id": "sylhet",
@@ -1013,7 +1617,40 @@
     "transportFromDhaka": "45 min by flight, 6–7 hours by intercity train or AC bus.",
     "estimatedDailyBudgetBdt": "2,500 – 7,500 BDT",
     "bestTimeToVisit": "June–September (Rivers & Swamp) / Nov–Feb (Tea)",
-    "verificationStatus": "official_source"
+    "verificationStatus": "official_source",
+    "attractionDetails": [
+      {
+        "name": "Jaflong",
+        "description": "Jaflong (Bengali: জাফলং) is a hill station and tourist destination in the Division of Sylhet, Bangladesh.",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/6/66/Boat_in_river%2C_Bangladesh.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "imageAttribution": "Wikimedia Commons — Boat_in_river,_Bangladesh.jpg"
+      },
+      {
+        "name": "Ratargul Swamp Forest",
+        "description": "Ratargul Swamp Forest (Bengali: রাতারগুল জলাবন) is a freshwater swamp forest located in Gowain River, Fatehpur Union, Gowainghat, Sylhet, Bangladesh.",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/%E0%A6%AA%E0%A6%BE%E0%A6%A8%E0%A6%BF%E0%A6%A4%E0%A7%87_%E0%A6%A8%E0%A6%BF%E0%A6%AE%E0%A6%9C%E0%A7%8D%E0%A6%9C%E0%A6%BF%E0%A6%A4_%E0%A6%B0%E0%A6%BE%E0%A6%A4%E0%A6%BE%E0%A6%B0%E0%A6%97%E0%A7%81%E0%A6%B2_%E0%A6%9C%E0%A6%B2%E0%A6%BE%E0%A6%AC%E0%A6%A8%E0%A7%87%E0%A6%B0_%E0%A6%97%E0%A6%BE%E0%A6%9B.jpg/1280px-%E0%A6%AA%E0%A6%BE%E0%A6%A8%E0%A6%BF%E0%A6%A4%E0%A7%87_%E0%A6%A8%E0%A6%BF%E0%A6%AE%E0%A6%9C%E0%A7%8D%E0%A6%9C%E0%A6%BF%E0%A6%A4_%E0%A6%B0%E0%A6%BE%E0%A6%A4%E0%A6%BE%E0%A6%B0%E0%A6%97%E0%A7%81%E0%A6%B2_%E0%A6%9C%E0%A6%B2%E0%A6%BE%E0%A6%AC%E0%A6%A8%E0%A7%87%E0%A6%B0_%E0%A6%97%E0%A6%BE%E0%A6%9B.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "imageAttribution": "Wikimedia Commons — পানিতে_নিমজ্জিত_রাতারগুল_জলাবনের_গাছ.jpg"
+      },
+      {
+        "name": "Lalakhal",
+        "description": "Lalakhal (Bengali: লালাখাল) is a tourist spot in Jaintiapur, Sylhet District, Bangladesh.",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/6/63/%E0%A6%B2%E0%A6%BE%E0%A6%B2%E0%A6%BE%E0%A6%96%E0%A6%BE%E0%A6%B2.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "imageAttribution": "Wikimedia Commons — লালাখাল.png"
+      },
+      {
+        "name": "Bichanakandi",
+        "description": "Bichnakandi (Bengali: বিছানাকান্দি, romanized: Bichhanakandi), also known as Bisnakandi, is a village in Rustompur Union, Gowainghat Upazila of Bangladesh's Sylhet…",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/%E0%A6%AC%E0%A6%BF%E0%A6%9B%E0%A6%BE%E0%A6%A8%E0%A6%BE%E0%A6%95%E0%A6%BE%E0%A6%A8%E0%A7%8D%E0%A6%A6%E0%A6%BF_%2828864203963%29.jpg/1280px-%E0%A6%AC%E0%A6%BF%E0%A6%9B%E0%A6%BE%E0%A6%A8%E0%A6%BE%E0%A6%95%E0%A6%BE%E0%A6%A8%E0%A7%8D%E0%A6%A6%E0%A6%BF_%2828864203963%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "imageAttribution": "Wikimedia Commons — বিছানাকান্দি_(28864203963).jpg"
+      },
+      {
+        "name": "Malnicherra Tea Estate",
+        "description": "Sylhet is a metropolitan city in the northeastern region of Bangladesh.  It serves as the administrative centre for both the Sylhet District and the Sylhet Division.",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Sylhet_city_02.jpg/960px-Sylhet_city_02.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "imageAttribution": "Wikimedia Commons — Sylhet_city_02.jpg",
+        "wikiUrl": "https://en.wikipedia.org/wiki/Sylhet"
+      }
+    ]
   },
   {
     "id": "moulvibazar",
@@ -1055,7 +1692,35 @@
     "transportFromDhaka": "4.5–5.5 hours by train to Sreemangal or Kulaura, or direct bus.",
     "estimatedDailyBudgetBdt": "2,500 – 8,000 BDT",
     "bestTimeToVisit": "October to March",
-    "verificationStatus": "official_source"
+    "verificationStatus": "official_source",
+    "attractionDetails": [
+      {
+        "name": "Sreemangal Tea Gardens",
+        "description": "Sreemangal (Bengali: শ্রীমঙ্গল, romanized: Srimongol) is an upazila of Moulvibazar District in Sylhet Division, Bangladesh.",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Sreemangal_tea_garden_2017-08-20.jpg/1280px-Sreemangal_tea_garden_2017-08-20.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "imageAttribution": "Wikimedia Commons — Sreemangal_tea_garden_2017-08-20.jpg"
+      },
+      {
+        "name": "Madhabkunda Waterfall",
+        "description": "Madhabkunda Waterfall (Bengali: মাধবকুন্ড জলপ্রপাত) is one of the highest waterfalls in Bangladesh.",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Madhabkund_Water_Fall.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "imageAttribution": "Wikimedia Commons — Madhabkund_Water_Fall.JPG"
+      },
+      {
+        "name": "Lawachara National Park",
+        "description": "Lawachara National Park (Bengali: লাউয়াছড়া জাতীয় উদ্যান) is a national park and nature reserve in Bangladesh, located in Kamalganj Upazila and Moulvibazar District in the northeastern region of the country.…",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Life_around_jungle.jpg/960px-Life_around_jungle.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "imageAttribution": "Wikimedia Commons — Life_around_jungle.jpg",
+        "wikiUrl": "https://en.wikipedia.org/wiki/Lawachara_National_Park"
+      },
+      {
+        "name": "Baikka Beel",
+        "description": "Sreemangal (Bengali: শ্রীমঙ্গল, romanized: Srimongol) is an upazila of Moulvibazar District in Sylhet Division, Bangladesh.  It is located at the southwest of the district, and borders the Habiganj District to…",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Sreemangal_tea_garden_2017-08-20.jpg/960px-Sreemangal_tea_garden_2017-08-20.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "imageAttribution": "Wikimedia Commons — Sreemangal_tea_garden_2017-08-20.jpg",
+        "wikiUrl": "https://en.wikipedia.org/wiki/Sreemangal_Upazila"
+      }
+    ]
   },
   {
     "id": "sunamganj",
@@ -1096,7 +1761,35 @@
     "transportFromDhaka": "6–7 hours by direct bus from Dhaka.",
     "estimatedDailyBudgetBdt": "2,500 – 6,500 BDT",
     "bestTimeToVisit": "July to October (Houseboats) / Feb (Shimul Blossoms)",
-    "verificationStatus": "official_source"
+    "verificationStatus": "official_source",
+    "attractionDetails": [
+      {
+        "name": "Tanguar Haor",
+        "description": "Tanguar Haor (Bengali: টাঙ্গুয়ার হাওর) is a wetland ecosystem located in the Dharmapasha and Tahirpur upazilas of Sunamganj District in Bangladesh.",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Tanguar_Haor_1.jpg/1280px-Tanguar_Haor_1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "imageAttribution": "Wikimedia Commons — Tanguar_Haor_1.jpg"
+      },
+      {
+        "name": "Niladri Lake (Shaheed Siraj Lake)",
+        "description": "Niladri Lake (Shaheed Siraj Lake) is one of the notable tourist attractions in Sunamganj District, Bangladesh.",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Sunamgonj%2C_Tekarghat%2CNiladri.jpg/960px-Sunamgonj%2C_Tekarghat%2CNiladri.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "imageAttribution": "Wikimedia Commons — Sunamgonj, Tekarghat,Niladri.jpg (CC BY-SA 3.0)"
+      },
+      {
+        "name": "Shimul Bagan",
+        "description": "Shimul Garden (Bengali: শিমুল বাগান) is location in Bangladesh where Shimul trees (Bombax ceiba) bloom with red flowers during the spring season.  The garden is primarily composed of Shimul trees, which produc…",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/b/be/%E0%A6%B6%E0%A6%BF%E0%A6%AE%E0%A7%81%E0%A6%B2_%E0%A6%AC%E0%A6%BE%E0%A6%97%E0%A6%BE%E0%A6%A8%2C_%E0%A6%A4%E0%A6%BE%E0%A6%B9%E0%A6%BF%E0%A6%B0%E0%A6%AA%E0%A7%81%E0%A6%B0%2C_%E0%A6%B8%E0%A7%81%E0%A6%A8%E0%A6%BE%E0%A6%AE%E0%A6%97%E0%A6%9E%E0%A7%8D%E0%A6%9C%E0%A5%A4.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "imageAttribution": "Wikimedia Commons — শিমুল_বাগান,_তাহিরপুর,_সুনামগঞ্জ।.jpg",
+        "wikiUrl": "https://en.wikipedia.org/wiki/Shimul_Garden"
+      },
+      {
+        "name": "Jadukata River",
+        "description": "Jadukata River is a Transboundary river that flows between Bangladesh and India.  This river runs through Sunamganj, located in the northeastern region of Bangladesh.",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Jadukata_River%2C_Sunamganj_%28139046231%29.jpg/960px-Jadukata_River%2C_Sunamganj_%28139046231%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "imageAttribution": "Wikimedia Commons — Jadukata_River,_Sunamganj_(139046231).jpg",
+        "wikiUrl": "https://en.wikipedia.org/wiki/Jadukata_River"
+      }
+    ]
   },
   {
     "id": "habiganj",
@@ -1136,7 +1829,30 @@
     "transportFromDhaka": "3.5–4.5 hours by highway bus or train (Shaistaganj).",
     "estimatedDailyBudgetBdt": "2,000 – 8,000 BDT",
     "bestTimeToVisit": "October to March",
-    "verificationStatus": "official_source"
+    "verificationStatus": "official_source",
+    "attractionDetails": [
+      {
+        "name": "Satchari National Park",
+        "description": "Satchari National Park (Bengali: সাতছড়ি জাতীয় উদ্যান) is a national park in Habiganj District, Bangladesh.  After the 1974 Wild Life Preservation Act, in 2005 Satchari National Park was built on 243 hectares…",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Satchari_National_Park%2C_Habiganj%2C_Sylhet.jpg/960px-Satchari_National_Park%2C_Habiganj%2C_Sylhet.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "imageAttribution": "Wikimedia Commons — Satchari_National_Park,_Habiganj,_Sylhet.jpg",
+        "wikiUrl": "https://en.wikipedia.org/wiki/Satchari_National_Park"
+      },
+      {
+        "name": "Rema-Kalenga Wildlife Sanctuary",
+        "description": "Rema-Kalenga Wildlife Sanctuary is a protected forest and wildlife sanctuary in Bangladesh.  This is a dry and evergreen forest .",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/%E0%A6%B0%E0%A7%87%E0%A6%AE%E0%A6%BE-%E0%A6%95%E0%A6%BE%E0%A6%B2%E0%A7%87%E0%A6%99%E0%A7%8D%E0%A6%97%E0%A6%BE_%E0%A7%A6%E0%A7%A8.jpg/960px-%E0%A6%B0%E0%A7%87%E0%A6%AE%E0%A6%BE-%E0%A6%95%E0%A6%BE%E0%A6%B2%E0%A7%87%E0%A6%99%E0%A7%8D%E0%A6%97%E0%A6%BE_%E0%A7%A6%E0%A7%A8.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "imageAttribution": "Wikimedia Commons — রেমা-কালেঙ্গা_০২.jpg",
+        "wikiUrl": "https://en.wikipedia.org/wiki/Rema-Kalenga_Wildlife_Sanctuary"
+      },
+      {
+        "name": "Shankarpasha Shahi Mosque",
+        "description": "The Shankarpasha Shahi Jame Masjid, (Bengali: শংকরপাশা শাহী মসজিদ), Persian: شاهي مسجد شنكرپاشا), also known as the Uchail Mosque, is a 16th-century mosque, located in the Habiganj Sadar Upazila of Bangladesh.…",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/%E0%A6%89%E0%A6%9A%E0%A6%BE%E0%A6%87%E0%A6%B2_%E0%A6%B6%E0%A6%82%E0%A6%95%E0%A6%B0%E0%A6%AA%E0%A6%BE%E0%A6%B6%E0%A6%BE_%E0%A6%B6%E0%A6%BE%E0%A6%B9%E0%A7%80_%E0%A6%AE%E0%A6%B8%E0%A6%9C%E0%A6%BF%E0%A6%A6_%E0%A7%A7%E0%A7%A8.jpg/960px-%E0%A6%89%E0%A6%9A%E0%A6%BE%E0%A6%87%E0%A6%B2_%E0%A6%B6%E0%A6%82%E0%A6%95%E0%A6%B0%E0%A6%AA%E0%A6%BE%E0%A6%B6%E0%A6%BE_%E0%A6%B6%E0%A6%BE%E0%A6%B9%E0%A7%80_%E0%A6%AE%E0%A6%B8%E0%A6%9C%E0%A6%BF%E0%A6%A6_%E0%A7%A7%E0%A7%A8.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "imageAttribution": "Wikimedia Commons — উচাইল_শংকরপাশা_শাহী_মসজিদ_১২.jpg",
+        "wikiUrl": "https://en.wikipedia.org/wiki/Shankarpasha_Shahi_Masjid"
+      }
+    ]
   },
   {
     "id": "khulna",
@@ -1176,7 +1892,29 @@
     "transportFromDhaka": "4.5–5.5 hours via Padma Bridge by bus or train (Sundarban / Chitra Express).",
     "estimatedDailyBudgetBdt": "2,500 – 8,000 BDT",
     "bestTimeToVisit": "November to February",
-    "verificationStatus": "official_source"
+    "verificationStatus": "official_source",
+    "attractionDetails": [
+      {
+        "name": "The Sundarbans",
+        "description": "Sundarbans is a mangrove forest area in the Ganges Delta formed by the confluence of the Ganges, Brahmaputra and Meghna Rivers in the Bay of Bengal.",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Save_the_sundarbans_20.jpg/1280px-Save_the_sundarbans_20.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "imageAttribution": "Wikimedia Commons — Save_the_sundarbans_20.jpg"
+      },
+      {
+        "name": "Rupsha Bridge",
+        "description": "Rupsha Railway Bridge is a railway bridge on Rupsha River in Khulna District, Bangladesh.  This bridge connects Khulna with Port of Mongla by railway network.",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Rupsha_Railway_Bridge_2022_1.jpg/960px-Rupsha_Railway_Bridge_2022_1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "imageAttribution": "Wikimedia Commons — Rupsha_Railway_Bridge_2022_1.jpg",
+        "wikiUrl": "https://en.wikipedia.org/wiki/Rupsha_Rail_Bridge"
+      },
+      {
+        "name": "Dakshin Dihi (Tagore Heritage)",
+        "description": "South 24 Parganas (abbr.  24 PGS (S)), or sometimes South Twenty Four Parganas and Dakshin 24 Parganas, is a district in the Indian state of West Bengal, headquartered in Alipore, with its Zilla Parishad in Ba…",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Kapil_Muni_Temple.jpg/960px-Kapil_Muni_Temple.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "imageAttribution": "Wikimedia Commons — Kapil_Muni_Temple.jpg",
+        "wikiUrl": "https://en.wikipedia.org/wiki/South_24_Parganas"
+      }
+    ]
   },
   {
     "id": "bagerhat",
@@ -1218,7 +1956,35 @@
     "transportFromDhaka": "4.5–5 hours direct bus via Padma Bridge.",
     "estimatedDailyBudgetBdt": "2,000 – 5,000 BDT",
     "bestTimeToVisit": "November to February",
-    "verificationStatus": "official_source"
+    "verificationStatus": "official_source",
+    "attractionDetails": [
+      {
+        "name": "Sixty Dome Mosque",
+        "description": "The Sixty Dome Mosque (Bengali: ষাট গম্বুজ মসজিদ) is a historical mosque, located in Bagerhat, in the Khulna Division of Bangladesh.",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Sixty_Dome_Mosque%2CBagerhat.jpg/1280px-Sixty_Dome_Mosque%2CBagerhat.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "imageAttribution": "Wikimedia Commons — Sixty_Dome_Mosque,Bagerhat.jpg"
+      },
+      {
+        "name": "Karamjal Eco-Tourism Center",
+        "description": "Karamjal Eco-Tourism Center is one of the notable tourist attractions in Bagerhat District, Bangladesh.",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Sixty_Dome_Mosque%2CBagerhat.jpg/1280px-Sixty_Dome_Mosque%2CBagerhat.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "imageAttribution": "Wikimedia Commons — Sixty_Dome_Mosque,Bagerhat.jpg"
+      },
+      {
+        "name": "Khan Jahan Ali Shrine",
+        "description": "Khan Jahan Ali or Ulugh Khān (Bengali: উলুগ খান জাহান) was a Muslim saint and the Khan-i-Azam of Khalifatabad (now in Bangladesh).  It is believed that he built the great Mosque City of Bagerhat, now a UNESCO…",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Sixty_Dome_Mosque_in_Bagerhat_Bangladesh.JPG/960px-Sixty_Dome_Mosque_in_Bagerhat_Bangladesh.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "imageAttribution": "Wikimedia Commons — Sixty_Dome_Mosque_in_Bagerhat_Bangladesh.JPG",
+        "wikiUrl": "https://en.wikipedia.org/wiki/Khan_Jahan_Ali"
+      },
+      {
+        "name": "Nine Dome Mosque",
+        "description": "The Mosque City of Bagerhat (Bengali: মসজিদের শহর বাগেরহাট, romanized: Môsjider Shôhôr Bagerhat; historically known as Khalifatabad) is a UNESCO World Heritage Site in Bagerhat District, Bangladesh.  It contai…",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Sixty_Dome_Mosque%2CBagerhat.jpg/960px-Sixty_Dome_Mosque%2CBagerhat.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "imageAttribution": "Wikimedia Commons — Sixty_Dome_Mosque,Bagerhat.jpg",
+        "wikiUrl": "https://en.wikipedia.org/wiki/Mosque_City_of_Bagerhat"
+      }
+    ]
   },
   {
     "id": "satkhira",
@@ -1258,7 +2024,28 @@
     ],
     "transportFromDhaka": "6–7 hours by direct bus via Padma Bridge.",
     "bestTimeToVisit": "November to February",
-    "verificationStatus": "official_source"
+    "verificationStatus": "official_source",
+    "attractionDetails": [
+      {
+        "name": "Kalagachia Eco-Tourism Center",
+        "description": "Kalagachia Eco-Tourism Center is one of the notable tourist attractions in Satkhira District, Bangladesh.",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/%E0%A6%A4%E0%A7%87%E0%A6%A4%E0%A7%81%E0%A6%B2%E0%A6%BF%E0%A6%AF%E0%A6%BC%E0%A6%BE_%E0%A6%9C%E0%A6%BE%E0%A6%AE%E0%A7%87_%E0%A6%AE%E0%A6%B8%E0%A6%9C%E0%A6%BF%E0%A6%A6_03.jpg/1280px-%E0%A6%A4%E0%A7%87%E0%A6%A4%E0%A7%81%E0%A6%B2%E0%A6%BF%E0%A6%AF%E0%A6%BC%E0%A6%BE_%E0%A6%9C%E0%A6%BE%E0%A6%AE%E0%A7%87_%E0%A6%AE%E0%A6%B8%E0%A6%9C%E0%A6%BF%E0%A6%A6_03.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "imageAttribution": "Wikimedia Commons — তেতুলিয়া_জামে_মসজিদ_03.jpg"
+      },
+      {
+        "name": "Jeshoreshwari Temple",
+        "description": "Jeshoreshwari Kali Temple (Bengali: যশোরেশ্বরী কালী মন্দির) is an ancient Hindu temple in Bangladesh to the Hindu goddess Kali in Ishwaripur, a village in Shyamnagar upazila of Satkhira.  It is one of the 51 S…",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/%E0%A6%AF%E0%A6%B6%E0%A7%8B%E0%A6%B0%E0%A7%87%E0%A6%B6%E0%A7%8D%E0%A6%AC%E0%A6%B0%E0%A7%80_%E0%A6%95%E0%A6%BE%E0%A6%B2%E0%A7%80_%E0%A6%AE%E0%A6%A8%E0%A7%8D%E0%A6%A6%E0%A6%BF%E0%A6%B0%2C_%E0%A6%88%E0%A6%B6%E0%A7%8D%E0%A6%AC%E0%A6%B0%E0%A7%80%E0%A6%AA%E0%A7%81%E0%A6%B0%2C_%E0%A6%B6%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%AE%E0%A6%A8%E0%A6%97%E0%A6%B0%2C_%E0%A6%B8%E0%A6%BE%E0%A6%A4%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A7%80%E0%A6%B0%E0%A6%BE%2C_%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A5%A4.jpg/960px-thumbnail.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "imageAttribution": "Wikimedia Commons — যশোরেশ্বরী_কালী_মন্দির,_ঈশ্বরীপুর,_শ্যামনগর,_সাতক্ষীরা,_বাংলাদেশ।.jpg",
+        "wikiUrl": "https://en.wikipedia.org/wiki/Jeshoreshwari_Kali_Temple"
+      },
+      {
+        "name": "Mozaffar Garden",
+        "description": "Mozaffar Garden is one of the notable tourist attractions in Satkhira District, Bangladesh.",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/%E0%A6%A4%E0%A7%87%E0%A6%A4%E0%A7%81%E0%A6%B2%E0%A6%BF%E0%A6%AF%E0%A6%BC%E0%A6%BE_%E0%A6%9C%E0%A6%BE%E0%A6%AE%E0%A7%87_%E0%A6%AE%E0%A6%B8%E0%A6%9C%E0%A6%BF%E0%A6%A6_03.jpg/1280px-%E0%A6%A4%E0%A7%87%E0%A6%A4%E0%A7%81%E0%A6%B2%E0%A6%BF%E0%A6%AF%E0%A6%BC%E0%A6%BE_%E0%A6%9C%E0%A6%BE%E0%A6%AE%E0%A7%87_%E0%A6%AE%E0%A6%B8%E0%A6%9C%E0%A6%BF%E0%A6%A6_03.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "imageAttribution": "Wikimedia Commons — তেতুলিয়া_জামে_মসজিদ_03.jpg"
+      }
+    ]
   },
   {
     "id": "jashore",
@@ -1297,7 +2084,29 @@
     ],
     "transportFromDhaka": "45 min flight or 4–4.5 hours via Padma Bridge.",
     "bestTimeToVisit": "November to February",
-    "verificationStatus": "official_source"
+    "verificationStatus": "official_source",
+    "attractionDetails": [
+      {
+        "name": "Gadkhali Flower Village",
+        "description": "Gadkhali Flower Village is one of the notable tourist attractions in Jashore District, Bangladesh.",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Harvesting_Marigold_Fields.jpg/960px-Harvesting_Marigold_Fields.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "imageAttribution": "Wikimedia Commons — Harvesting Marigold Fields.jpg (CC BY-SA 4.0)"
+      },
+      {
+        "name": "Sagardari (Madhusudan Bari)",
+        "description": "Jessore District, officially Jashore District (Bengali: যশোর জেলা; Bengali pronunciation: [Jaw-shor Jela]), is a district in southwestern Bangladesh.  It is bordered by India to the west, Khulna and Satkhira d…",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Jashore_Collectorate_Building%2C_Bangladesh.jpg/960px-Jashore_Collectorate_Building%2C_Bangladesh.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "imageAttribution": "Wikimedia Commons — Jashore_Collectorate_Building,_Bangladesh.jpg",
+        "wikiUrl": "https://en.wikipedia.org/wiki/Jessore_District"
+      },
+      {
+        "name": "Chanchra Shiva Temple",
+        "description": "This is a list of some of the most notable Hindu temples in Bangladesh by district.  Bangladesh is home to over 15 million Hindus and has tens of thousands of sprawling temples in its 64 districts.",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/%E0%A6%9A%E0%A6%BE%E0%A6%9A%E0%A6%A1%E0%A6%BC%E0%A6%BE_%E0%A6%B6%E0%A6%BF%E0%A6%AC_%E0%A6%AE%E0%A6%A8%E0%A7%8D%E0%A6%A6%E0%A6%BF%E0%A6%B0.jpg/960px-%E0%A6%9A%E0%A6%BE%E0%A6%9A%E0%A6%A1%E0%A6%BC%E0%A6%BE_%E0%A6%B6%E0%A6%BF%E0%A6%AC_%E0%A6%AE%E0%A6%A8%E0%A7%8D%E0%A6%A6%E0%A6%BF%E0%A6%B0.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "imageAttribution": "Wikimedia Commons — চাচড়া শিব মন্দির.jpg (CC BY-SA 4.0)",
+        "wikiUrl": "https://en.wikipedia.org/wiki/List_of_Hindu_temples_in_Bangladesh"
+      }
+    ]
   },
   {
     "id": "kushtia",
@@ -1336,7 +2145,30 @@
     ],
     "transportFromDhaka": "4.5–5 hours by bus or train.",
     "bestTimeToVisit": "October to March",
-    "verificationStatus": "official_source"
+    "verificationStatus": "official_source",
+    "attractionDetails": [
+      {
+        "name": "Shilaidaha Kuthibari",
+        "description": "Shilaidaha (Bengali: শিলাইদহ) is a village in Shilaidaha Union, Kumarkhali Upazila of Kushtia District in Bangladesh.  The place is famous for Shilaidaha Kuthibari; a country house built by Dwarkanath Tagore.",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Tagore_Kuthibari.jpg/960px-Tagore_Kuthibari.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "imageAttribution": "Wikimedia Commons — Tagore_Kuthibari.jpg",
+        "wikiUrl": "https://en.wikipedia.org/wiki/Shilaidaha"
+      },
+      {
+        "name": "Lalon Akhra",
+        "description": "Lalon (Bengali: লালন, pronounced [ˈlalon] ; 1774 – 17 October 1890), also known as Lalon Shah, Lalon Fakir, Lalon Shai, and Shahji, was a Bengali spiritual leader, philosopher, mystic poet and social reformer.…",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/1/19/Fakir_Lalon_Shah.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "imageAttribution": "Wikimedia Commons — Fakir_Lalon_Shah.jpg",
+        "wikiUrl": "https://en.wikipedia.org/wiki/Lalon"
+      },
+      {
+        "name": "Hardinge Bridge",
+        "description": "Hardinge Bridge is a steel railway truss bridge over the Padma River located at Ishwardi, Pabna and Bheramara, Kushtia in Bangladesh.  It is named after Lord Hardinge, who was the Viceroy of India from 1910 to…",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Hardinge_Bridge_12.jpg/960px-Hardinge_Bridge_12.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "imageAttribution": "Wikimedia Commons — Hardinge_Bridge_12.jpg",
+        "wikiUrl": "https://en.wikipedia.org/wiki/Hardinge_Bridge"
+      }
+    ]
   },
   {
     "id": "jhenaidah",
@@ -1375,7 +2207,29 @@
     ],
     "transportFromDhaka": "4.5 hours via Padma Bridge.",
     "bestTimeToVisit": "November to February",
-    "verificationStatus": "official_source"
+    "verificationStatus": "official_source",
+    "attractionDetails": [
+      {
+        "name": "Barobazar Archaeological Site",
+        "description": "The Mosque city of Mohammadabad is an archaeological and historical site located in Barobazar Union of Kaliganj Upazila, in Jhenaidah District.  The site is associated with the Bengal Sultanate period and is n…",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/%E0%A6%9D%E0%A6%BF%E0%A6%A8%E0%A6%BE%E0%A6%87%E0%A6%A6%E0%A6%B9_%E0%A6%AA%E0%A6%BE%E0%A6%AF%E0%A6%BC%E0%A6%B0%E0%A6%BE_%E0%A6%9A%E0%A6%A4%E0%A7%8D%E0%A6%A4%E0%A7%8D%E0%A6%AC%E0%A6%B0.jpg/1280px-%E0%A6%9D%E0%A6%BF%E0%A6%A8%E0%A6%BE%E0%A6%87%E0%A6%A6%E0%A6%B9_%E0%A6%AA%E0%A6%BE%E0%A6%AF%E0%A6%BC%E0%A6%B0%E0%A6%BE_%E0%A6%9A%E0%A6%A4%E0%A7%8D%E0%A6%A4%E0%A7%8D%E0%A6%AC%E0%A6%B0.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "imageAttribution": "Wikimedia Commons — ঝিনাইদহ_পায়রা_চত্ত্বর.jpg",
+        "wikiUrl": "https://en.wikipedia.org/wiki/Mosque_city_of_Mohammadabad"
+      },
+      {
+        "name": "Miar Dalan",
+        "description": "Miar Dalan is one of the notable tourist attractions in Jhenaidah District, Bangladesh.",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/%E0%A6%9D%E0%A6%BF%E0%A6%A8%E0%A6%BE%E0%A6%87%E0%A6%A6%E0%A6%B9-%22%E0%A6%AE%E0%A6%BF%E0%A6%AF%E0%A6%BC%E0%A6%BE%E0%A6%B0_%E0%A6%A6%E0%A6%BE%E0%A6%B2%E0%A6%BE%E0%A6%A8%22_%28JHENAIDAH-MAIR-DALAN%29.jpg/960px-%E0%A6%9D%E0%A6%BF%E0%A6%A8%E0%A6%BE%E0%A6%87%E0%A6%A6%E0%A6%B9-%22%E0%A6%AE%E0%A6%BF%E0%A6%AF%E0%A6%BC%E0%A6%BE%E0%A6%B0_%E0%A6%A6%E0%A6%BE%E0%A6%B2%E0%A6%BE%E0%A6%A8%22_%28JHENAIDAH-MAIR-DALAN%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "imageAttribution": "Wikimedia Commons — ঝিনাইদহ-\"মিয়ার দালান\" (JHENAIDAH-MAIR-DALAN).jpg (CC BY-SA 4.0)"
+      },
+      {
+        "name": "Dhol Samudra Dighi",
+        "description": "Jhenaidah District (Bengali: ঝিনাইদহ জেলা) is a district in southwestern Bangladesh.  Part of the Khulna Division, the district has an area of 1,964.",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/%E0%A6%9D%E0%A6%BF%E0%A6%A8%E0%A6%BE%E0%A6%87%E0%A6%A6%E0%A6%B9_%E0%A6%AA%E0%A6%BE%E0%A6%AF%E0%A6%BC%E0%A6%B0%E0%A6%BE_%E0%A6%9A%E0%A6%A4%E0%A7%8D%E0%A6%A4%E0%A7%8D%E0%A6%AC%E0%A6%B0.jpg/960px-%E0%A6%9D%E0%A6%BF%E0%A6%A8%E0%A6%BE%E0%A6%87%E0%A6%A6%E0%A6%B9_%E0%A6%AA%E0%A6%BE%E0%A6%AF%E0%A6%BC%E0%A6%B0%E0%A6%BE_%E0%A6%9A%E0%A6%A4%E0%A7%8D%E0%A6%A4%E0%A7%8D%E0%A6%AC%E0%A6%B0.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "imageAttribution": "Wikimedia Commons — ঝিনাইদহ_পায়রা_চত্ত্বর.jpg",
+        "wikiUrl": "https://en.wikipedia.org/wiki/Jhenaidah_District"
+      }
+    ]
   },
   {
     "id": "magura",
@@ -1414,7 +2268,30 @@
     ],
     "transportFromDhaka": "3.5–4 hours via Padma Bridge.",
     "bestTimeToVisit": "November to February",
-    "verificationStatus": "official_source"
+    "verificationStatus": "official_source",
+    "attractionDetails": [
+      {
+        "name": "Raja Sitaram Palace Ruins",
+        "description": "Kadirpara Estate was a zamindari in erstwhile Kadirpara during British Raj era.  It was founded by Munshi Balaram Das, who served as the Munshi of Raja Sitaram Ray, the 17th century independent Hindu monarch w…",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Kadirpara_Babu_Zamindar_Bari.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "imageAttribution": "Wikimedia Commons — Kadirpara_Babu_Zamindar_Bari.jpg",
+        "wikiUrl": "https://en.wikipedia.org/wiki/Kadirpara_Estate"
+      },
+      {
+        "name": "Sreepur Zamindar Bari",
+        "description": "Narail Zamindar Bari is a historic zamindari residence located in the Narail of Narail Sadar Upazila, in the Narail District of Bangladesh.",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Narail_House%2C_Cossipore.jpg/960px-Narail_House%2C_Cossipore.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "imageAttribution": "Wikimedia Commons — Narail_House,_Cossipore.jpg",
+        "wikiUrl": "https://en.wikipedia.org/wiki/Narail_Zamindar_Bari"
+      },
+      {
+        "name": "Nabaganga River",
+        "description": "Magura (Bengali: মাগুরা, romanized: māgurā) is a city located on the banks of the Nabaganga River in south-western Bangladesh.  Magura is the headquarters of Magura Sadar Upazila and Magura District.",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/View_of_Magura_from_Nabaganga.jpg/960px-View_of_Magura_from_Nabaganga.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "imageAttribution": "Wikimedia Commons — View_of_Magura_from_Nabaganga.jpg",
+        "wikiUrl": "https://en.wikipedia.org/wiki/Magura,_Bangladesh"
+      }
+    ]
   },
   {
     "id": "narail",
@@ -1453,7 +2330,29 @@
     ],
     "transportFromDhaka": "3.5 hours via Padma Bridge and Kalna Bridge.",
     "bestTimeToVisit": "November to February",
-    "verificationStatus": "official_source"
+    "verificationStatus": "official_source",
+    "attractionDetails": [
+      {
+        "name": "S. M. Sultan Complex",
+        "description": "S M Sultan Bengal Charukala Mahabidyalay (aks SM Sultan Bengal Art College) is a fine art college in Narail, Bangladesh, which runs educational activities under the National University of Bangladesh.",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Narail_House%2C_Cossipore.jpg/1280px-Narail_House%2C_Cossipore.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "imageAttribution": "Wikimedia Commons — Narail_House,_Cossipore.jpg",
+        "wikiUrl": "https://en.wikipedia.org/wiki/S_M_Sultan_Bengal_Charukala_Mahabidyalay"
+      },
+      {
+        "name": "Arunima Resort Golf Club",
+        "description": "Arunima Resort Golf Club is one of the notable tourist attractions in Narail District, Bangladesh.",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Narail_House%2C_Cossipore.jpg/1280px-Narail_House%2C_Cossipore.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "imageAttribution": "Wikimedia Commons — Narail_House,_Cossipore.jpg"
+      },
+      {
+        "name": "Chitra River",
+        "description": "Narail District (Bengali: নড়াইল জেলা) is a district in south-western Bangladesh.  It is a part of Khulna Division.",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Narail_House%2C_Cossipore.jpg/960px-Narail_House%2C_Cossipore.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "imageAttribution": "Wikimedia Commons — Narail_House,_Cossipore.jpg",
+        "wikiUrl": "https://en.wikipedia.org/wiki/Narail_District"
+      }
+    ]
   },
   {
     "id": "chuadanga",
@@ -1492,7 +2391,30 @@
     ],
     "transportFromDhaka": "5.5–6 hours by train or bus.",
     "bestTimeToVisit": "November to February",
-    "verificationStatus": "official_source"
+    "verificationStatus": "official_source",
+    "attractionDetails": [
+      {
+        "name": "Carew & Co Heritage Estate",
+        "description": "Bangladeshi cuisine has been shaped by the region's history and riverine geography.  Bangladesh has a tropical monsoon climate.",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Panta_Ilish.jpg/960px-Panta_Ilish.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "imageAttribution": "Wikimedia Commons — Panta_Ilish.jpg",
+        "wikiUrl": "https://en.wikipedia.org/wiki/Bangladeshi_cuisine"
+      },
+      {
+        "name": "Gholdari Mosque",
+        "description": "This is a list of mosques and eidgahs in Bangladesh.",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Chuadanga_Railway_Station_01.jpg/1280px-Chuadanga_Railway_Station_01.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "imageAttribution": "Wikimedia Commons — Chuadanga_Railway_Station_01.jpg",
+        "wikiUrl": "https://en.wikipedia.org/wiki/List_of_mosques_in_Bangladesh"
+      },
+      {
+        "name": "Mathabhanga River",
+        "description": "Mathabhanga River (Bengali: মাথাভাঙ্গা নদী, romanized: Māthābhāṅgā Nadī) is a transboundary river in India and Bangladesh.",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Mathabhanga_River_as_Indo-Bangladesh_border_at_Shikarpur%2C_Nadia_district%2C_West_Bengal_02.jpg/960px-Mathabhanga_River_as_Indo-Bangladesh_border_at_Shikarpur%2C_Nadia_district%2C_West_Bengal_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "imageAttribution": "Wikimedia Commons — Mathabhanga River as Indo-Bangladesh border at Shikarpur, Nadia district, West Bengal 02.jpg (CC BY 4.0)",
+        "wikiUrl": "https://en.wikipedia.org/wiki/Mathabhanga_River"
+      }
+    ]
   },
   {
     "id": "meherpur",
@@ -1531,7 +2453,30 @@
     ],
     "transportFromDhaka": "6 hours by direct bus.",
     "bestTimeToVisit": "November to February",
-    "verificationStatus": "official_source"
+    "verificationStatus": "official_source",
+    "attractionDetails": [
+      {
+        "name": "Mujibnagar Memorial Complex",
+        "description": "Mujibnagar Memorial is located at Mujibnagar in Meherpur District.  This memorial was built at the place where the Provisional Government of Bangladesh was formed during the Liberation War.",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Statue_representing_the_signing_of_the_Pakistani_Instrument_of_Surrender_at_the_Mujibnagar_Memorial_Monument_and_Complex.jpg/960px-Statue_representing_the_signing_of_the_Pakistani_Instrument_of_Surrender_at_the_Mujibnagar_Memorial_Monument_and_Complex.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "imageAttribution": "Wikimedia Commons — Statue_representing_the_signing_of_the_Pakistani_Instrument_of_Surrender_at_the_Mujibnagar_Memorial_Monument_and_Complex.jpg",
+        "wikiUrl": "https://en.wikipedia.org/wiki/Mujibnagar_Memorial"
+      },
+      {
+        "name": "Amjhupi Neelkuthi",
+        "description": "Bhatpara Neelkuthi (Bengali: ভাটপাড়া নীলিকুঠি) is a ruined indigo factory situated in Gangni Upazila of Meherpur District, Bangladesh.  It was built by the British in 1778.",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/%E0%A6%AD%E0%A6%BE%E0%A6%9F%E0%A6%AA%E0%A6%BE%E0%A6%A1%E0%A6%BC%E0%A6%BE_%E0%A6%A8%E0%A7%80%E0%A6%B2%E0%A6%BF%E0%A6%95%E0%A7%81%E0%A6%A0%E0%A6%BF.jpeg/960px-%E0%A6%AD%E0%A6%BE%E0%A6%9F%E0%A6%AA%E0%A6%BE%E0%A6%A1%E0%A6%BC%E0%A6%BE_%E0%A6%A8%E0%A7%80%E0%A6%B2%E0%A6%BF%E0%A6%95%E0%A7%81%E0%A6%A0%E0%A6%BF.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "imageAttribution": "Wikimedia Commons — ভাটপাড়া_নীলিকুঠি.jpeg",
+        "wikiUrl": "https://en.wikipedia.org/wiki/Bhatpara_Neelkuthi"
+      },
+      {
+        "name": "Bhatpara Neelkuthi",
+        "description": "Bhatpara Neelkuthi (Bengali: ভাটপাড়া নীলিকুঠি) is a ruined indigo factory situated in Gangni Upazila of Meherpur District, Bangladesh.  It was built by the British in 1778.",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/%E0%A6%AD%E0%A6%BE%E0%A6%9F%E0%A6%AA%E0%A6%BE%E0%A6%A1%E0%A6%BC%E0%A6%BE_%E0%A6%A8%E0%A7%80%E0%A6%B2%E0%A6%BF%E0%A6%95%E0%A7%81%E0%A6%A0%E0%A6%BF.jpeg/960px-%E0%A6%AD%E0%A6%BE%E0%A6%9F%E0%A6%AA%E0%A6%BE%E0%A6%A1%E0%A6%BC%E0%A6%BE_%E0%A6%A8%E0%A7%80%E0%A6%B2%E0%A6%BF%E0%A6%95%E0%A7%81%E0%A6%A0%E0%A6%BF.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "imageAttribution": "Wikimedia Commons — ভাটপাড়া_নীলিকুঠি.jpeg",
+        "wikiUrl": "https://en.wikipedia.org/wiki/Bhatpara_Neelkuthi"
+      }
+    ]
   },
   {
     "id": "rajshahi",
@@ -1573,7 +2518,36 @@
     "transportFromDhaka": "45 min flight or 4.5–5.5 hours by Silkcity / Padma / Banalata Express train.",
     "estimatedDailyBudgetBdt": "2,000 – 5,500 BDT",
     "bestTimeToVisit": "Nov–Feb (Heritage) / May–July (Mangoes)",
-    "verificationStatus": "official_source"
+    "verificationStatus": "official_source",
+    "attractionDetails": [
+      {
+        "name": "Puthia Temple Complex",
+        "description": "The Puthia Temple Complex consists of a cluster of notable old Hindu temples in Puthia Upazila, Rajshahi District, Bangladesh.",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Shiva_temple_at_Puthia%2C_Rajshahi.JPG/1280px-Shiva_temple_at_Puthia%2C_Rajshahi.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "imageAttribution": "Wikimedia Commons — Shiva_temple_at_Puthia,_Rajshahi.JPG"
+      },
+      {
+        "name": "Varendra Research Museum",
+        "description": "Varendra Museum (Bengali: বরেন্দ্র জাদুঘর) is a museum, research centre, and popular visitor attraction at the heart of Rajshahi and maintained by Rajshahi University in Bangladesh.  It is considered the oldes…",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Time_Table_of_Varendra_Research_Museum.jpg/960px-Time_Table_of_Varendra_Research_Museum.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "imageAttribution": "Wikimedia Commons — Time_Table_of_Varendra_Research_Museum.jpg",
+        "wikiUrl": "https://en.wikipedia.org/wiki/Varendra_Research_Museum"
+      },
+      {
+        "name": "Padma Riverfront (T-Groin)",
+        "description": "The Ganges (in India: Ganga; in Bangladesh: Padma) is a trans-boundary river of Asia which flows through India and Bangladesh.  The 2,525-kilometre-long (1,569 mi) river rises in the western Himalayas in the I…",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Varanasiganga.jpg/960px-Varanasiganga.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "imageAttribution": "Wikimedia Commons — Varanasiganga.jpg",
+        "wikiUrl": "https://en.wikipedia.org/wiki/Ganges"
+      },
+      {
+        "name": "Bagha Mosque",
+        "description": "The Bagha Mosque (Bengali: বাঘা মসজিদ) is a mosque located at Bagha, 40 kilometres (25 mi) southeast of Rajshahi in the Rajshahi Division of Bangladesh.",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Bagha_Shahi_Mosque.jpg/960px-Bagha_Shahi_Mosque.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "imageAttribution": "Wikimedia Commons — Bagha_Shahi_Mosque.jpg",
+        "wikiUrl": "https://en.wikipedia.org/wiki/Bagha_Mosque"
+      }
+    ]
   },
   {
     "id": "bogura",
@@ -1613,7 +2587,29 @@
     "transportFromDhaka": "4.5–5 hours by bus or train.",
     "estimatedDailyBudgetBdt": "1,800 – 4,500 BDT",
     "bestTimeToVisit": "November to February",
-    "verificationStatus": "official_source"
+    "verificationStatus": "official_source",
+    "attractionDetails": [
+      {
+        "name": "Mahasthangarh",
+        "description": "Bogra (Bengali: বগুড়া), officially Bogura, is a city located in Bogra District, Rajshahi Division, Bangladesh.  The city is a commercial hub for Northern Bangladesh.",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Mahasthangar_Gokul_Medh_Bogra_Bangladesh_%283%29.JPG/960px-Mahasthangar_Gokul_Medh_Bogra_Bangladesh_%283%29.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "imageAttribution": "Wikimedia Commons — Mahasthangar_Gokul_Medh_Bogra_Bangladesh_(3).JPG",
+        "wikiUrl": "https://en.wikipedia.org/wiki/Bogra"
+      },
+      {
+        "name": "Behula's Basor Ghor (Gokul Medh)",
+        "description": "Behula's Basor Ghor (Gokul Medh) is one of the notable tourist attractions in Bogura District, Bangladesh.",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/House_of_behula.jpg/960px-House_of_behula.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "imageAttribution": "Wikimedia Commons — House of behula.jpg (CC BY-SA 4.0)"
+      },
+      {
+        "name": "Kherua Mosque",
+        "description": "Bogra District, officially Bogura District (Bengali: বগুড়া জেলা), is a district in the northern part of Bangladesh, in Rajshahi Division.  Bogra is an industrial city where many small and mid-sized companies…",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Kherua_Mosque_Sherpur.jpg/960px-Kherua_Mosque_Sherpur.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "imageAttribution": "Wikimedia Commons — Kherua_Mosque_Sherpur.jpg",
+        "wikiUrl": "https://en.wikipedia.org/wiki/Bogra_District"
+      }
+    ]
   },
   {
     "id": "naogaon",
@@ -1653,7 +2649,37 @@
     ],
     "transportFromDhaka": "5.5–6 hours by bus or train (Santahar).",
     "bestTimeToVisit": "November to February",
-    "verificationStatus": "official_source"
+    "verificationStatus": "official_source",
+    "attractionDetails": [
+      {
+        "name": "Somapura Mahavihara (Paharpur)",
+        "description": "Somapura Mahavihara (Bengali: সোমপুর মহাবিহার, romanized: Sōmpur Môhābihār), also known as Paharpur Buddhist Vihara (Bengali: পাহাড়পুর বৌদ্ধবিহার, romanized: Pāhāṛpur Bôuddhôbihār), is a major Mahayana and Va…",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Paharpur_Buddhist_Bihar.jpg/960px-Paharpur_Buddhist_Bihar.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "imageAttribution": "Wikimedia Commons — Paharpur_Buddhist_Bihar.jpg",
+        "wikiUrl": "https://en.wikipedia.org/wiki/Somapura_Mahavihara"
+      },
+      {
+        "name": "Kusumba Mosque",
+        "description": "The Kusumba Mosque (Bengali: কুসুম্বা শাহী মসজিদ) is a mosque, located in the village of Kusumba, in Manda Upazila, Naogaon District, in the Rajshahi Division of Bangladesh.  It was completed in 1559, the mosq…",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Kusumba_Mosque-_The_Black_Gem_of_Bangladesh.jpg/960px-Kusumba_Mosque-_The_Black_Gem_of_Bangladesh.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "imageAttribution": "Wikimedia Commons — Kusumba_Mosque-_The_Black_Gem_of_Bangladesh.jpg",
+        "wikiUrl": "https://en.wikipedia.org/wiki/Kusumba_Mosque"
+      },
+      {
+        "name": "Patisar Kuthibari",
+        "description": "Naogaon District (Bengali: নওগাঁ জেলা) is a district in northern Bangladesh, and part of Rajshahi Division.  It is named after its headquarters, the city of Naogaon in Naogaon Sadar Upazila.",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/NaogaonDistrict_Bangladesh.jpg/960px-NaogaonDistrict_Bangladesh.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "imageAttribution": "Wikimedia Commons — NaogaonDistrict_Bangladesh.jpg",
+        "wikiUrl": "https://en.wikipedia.org/wiki/Naogaon_District"
+      },
+      {
+        "name": "Altadighi",
+        "description": "Altadighi National Park (Bengali: আলতাদীঘি জাতীয় উদ্যান) is an IUCN Category IV national park and nature reserve in Bangladesh.  The park is located in Dhamoirhat Upazila, Naogaon District, near the border wi…",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Altadighi_National_Park_Naogaon.jpg/960px-Altadighi_National_Park_Naogaon.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "imageAttribution": "Wikimedia Commons — Altadighi_National_Park_Naogaon.jpg",
+        "wikiUrl": "https://en.wikipedia.org/wiki/Altadighi_National_Park"
+      }
+    ]
   },
   {
     "id": "natore",
@@ -1692,7 +2718,30 @@
     ],
     "transportFromDhaka": "4–4.5 hours by train or bus.",
     "bestTimeToVisit": "Nov–Feb (Palaces) / Aug–Oct (Chalan Beel)",
-    "verificationStatus": "official_source"
+    "verificationStatus": "official_source",
+    "attractionDetails": [
+      {
+        "name": "Uttara Ganabhaban",
+        "description": "The Uttara Ganabhaban (Bengali: উত্তরা গণভবন, romanized: Uttora Gonobhobon, lit.  'Northern People's House') is an 18th-century (1734) royal palace also known as Dighapatia Palace (Bengali: দিঘাপতিয়া রাজবাড়ী…",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/%E0%A6%89%E0%A6%A4%E0%A7%8D%E0%A6%A4%E0%A6%B0%E0%A6%BE_%E0%A6%97%E0%A6%A8%E0%A6%AC%E0%A6%AD%E0%A6%A8_%E0%A7%A7.jpg/960px-%E0%A6%89%E0%A6%A4%E0%A7%8D%E0%A6%A4%E0%A6%B0%E0%A6%BE_%E0%A6%97%E0%A6%A8%E0%A6%AC%E0%A6%AD%E0%A6%A8_%E0%A7%A7.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "imageAttribution": "Wikimedia Commons — উত্তরা_গনবভন_১.jpg",
+        "wikiUrl": "https://en.wikipedia.org/wiki/Uttara_Ganabhaban"
+      },
+      {
+        "name": "Natore Rajbari",
+        "description": "Natore District (Bengali: নাটোর জেলা) is a district in Rajshahi Division located in northern Bangladesh.  It borders the metropolitan city of Rajshahi and used to be a part of Rajshahi District.",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Uttara_Gonobhaban_01-Porag61.jpg/960px-Uttara_Gonobhaban_01-Porag61.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "imageAttribution": "Wikimedia Commons — Uttara_Gonobhaban_01-Porag61.jpg",
+        "wikiUrl": "https://en.wikipedia.org/wiki/Natore_District"
+      },
+      {
+        "name": "Chalan Beel",
+        "description": "Chalan Beel (Bengali: চলনবিল) is a wetland in the Sirajganj, Natore and Pabna districts of Bangladesh.  It is a large inland depression, marshy in character, with rich flora and fauna.",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/%E0%A6%AB%E0%A6%B2%E0%A7%8B_%E0%A6%A6%E0%A6%BF%E0%A6%AF%E0%A6%BC%E0%A7%87_%E0%A6%AC%E0%A6%BF%E0%A6%B2%E0%A7%87_%E0%A6%AE%E0%A6%BE%E0%A6%9B_%E0%A6%A7%E0%A6%B0%E0%A6%9B%E0%A7%87_%E0%A6%AC%E0%A6%BE%E0%A6%89%E0%A6%A4%E0%A6%B0%E0%A6%BE_%E0%A7%A7.jpg/960px-%E0%A6%AB%E0%A6%B2%E0%A7%8B_%E0%A6%A6%E0%A6%BF%E0%A6%AF%E0%A6%BC%E0%A7%87_%E0%A6%AC%E0%A6%BF%E0%A6%B2%E0%A7%87_%E0%A6%AE%E0%A6%BE%E0%A6%9B_%E0%A6%A7%E0%A6%B0%E0%A6%9B%E0%A7%87_%E0%A6%AC%E0%A6%BE%E0%A6%89%E0%A6%A4%E0%A6%B0%E0%A6%BE_%E0%A7%A7.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "imageAttribution": "Wikimedia Commons — ফলো_দিয়ে_বিলে_মাছ_ধরছে_বাউতরা_১.jpg",
+        "wikiUrl": "https://en.wikipedia.org/wiki/Chalan_Beel"
+      }
+    ]
   },
   {
     "id": "pabna",
@@ -1731,7 +2780,30 @@
     ],
     "transportFromDhaka": "4.5–5 hours by bus or train.",
     "bestTimeToVisit": "November to February",
-    "verificationStatus": "official_source"
+    "verificationStatus": "official_source",
+    "attractionDetails": [
+      {
+        "name": "Hardinge Bridge",
+        "description": "Hardinge Bridge is a steel railway truss bridge over the Padma River located at Ishwardi, Pabna and Bheramara, Kushtia in Bangladesh.  It is named after Lord Hardinge, who was the Viceroy of India from 1910 to…",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Hardinge_Bridge_12.jpg/960px-Hardinge_Bridge_12.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "imageAttribution": "Wikimedia Commons — Hardinge_Bridge_12.jpg",
+        "wikiUrl": "https://en.wikipedia.org/wiki/Hardinge_Bridge"
+      },
+      {
+        "name": "Jor Bangla Temple",
+        "description": "Gopinath Temple, also known as Jor-Bangla Temple, is a Krishna temple at Pabna city of Rajshahi Division.  In the past, the Hindu god Krishna was worshiped as Gopinath in this temple, but currently no worship…",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/%E0%A6%9C%E0%A7%8B%E0%A6%A1%E0%A6%BC_%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE_%E0%A6%AE%E0%A6%A8%E0%A7%8D%E0%A6%A6%E0%A6%BF%E0%A6%B0.1.jpg/960px-%E0%A6%9C%E0%A7%8B%E0%A6%A1%E0%A6%BC_%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE_%E0%A6%AE%E0%A6%A8%E0%A7%8D%E0%A6%A6%E0%A6%BF%E0%A6%B0.1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "imageAttribution": "Wikimedia Commons — জোড়_বাংলা_মন্দির.1.jpg",
+        "wikiUrl": "https://en.wikipedia.org/wiki/Gopinath_Temple,_Pabna"
+      },
+      {
+        "name": "Tarash Bhaban",
+        "description": "Tarash Bhaban or Tarash Rajbari is one of the significant archaeological landmarks in Bangladesh, located in the city of Pabna.  The palace was built in the 18th century.",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Tarash_Bhaban_Pabna.jpg/960px-Tarash_Bhaban_Pabna.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "imageAttribution": "Wikimedia Commons — Tarash_Bhaban_Pabna.jpg",
+        "wikiUrl": "https://en.wikipedia.org/wiki/Tarash_Bhaban"
+      }
+    ]
   },
   {
     "id": "sirajganj",
@@ -1770,7 +2842,29 @@
     ],
     "transportFromDhaka": "3–3.5 hours via Jamuna Bridge.",
     "bestTimeToVisit": "November to February",
-    "verificationStatus": "official_source"
+    "verificationStatus": "official_source",
+    "attractionDetails": [
+      {
+        "name": "Shahjadpur Rabindra Kachari Bari",
+        "description": "Shahjadpur Rabindra Kachari Bari is one of the notable tourist attractions in Sirajganj District, Bangladesh.",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Land_Minister_Chanda_Inaugurates_Tagore_Birth_Anniversary_Celebration_2024-05-08_%28PID-0008702%29.jpg/960px-Land_Minister_Chanda_Inaugurates_Tagore_Birth_Anniversary_Celebration_2024-05-08_%28PID-0008702%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "imageAttribution": "Wikimedia Commons — Land Minister Chanda Inaugurates Tagore Birth Anniversary Celebration 2024-05-08 (PID-0008702).jpg (Public domain)"
+      },
+      {
+        "name": "Jamuna Bridge Eco Park",
+        "description": "Sirajganj is a city in north-western Bangladesh on the right bank of the Jamuna River, located in Rajshahi Division.  It is the administrative headquarters of Sirajganj District and Sirajganj Sadar Upazila.",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/9/95/Jamuna_Bridge.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "imageAttribution": "Wikimedia Commons — Jamuna_Bridge.jpg",
+        "wikiUrl": "https://en.wikipedia.org/wiki/Sirajganj"
+      },
+      {
+        "name": "Hatikumrul Navaratna Temple",
+        "description": "Ullapara (Bengali: উল্লাপাড়া) is an upazila, or sub-district of Sirajganj District, located in Rajshahi Division, Bangladesh.",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/%E0%A6%A8%E0%A6%AC%E0%A6%B0%E0%A6%A4%E0%A7%8D%E0%A6%A8_%E0%A6%AE%E0%A6%A8%E0%A7%8D%E0%A6%A6%E0%A6%BF%E0%A6%B0_%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%99%E0%A7%8D%E0%A6%97%E0%A6%A8.jpg/960px-%E0%A6%A8%E0%A6%AC%E0%A6%B0%E0%A6%A4%E0%A7%8D%E0%A6%A8_%E0%A6%AE%E0%A6%A8%E0%A7%8D%E0%A6%A6%E0%A6%BF%E0%A6%B0_%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%99%E0%A7%8D%E0%A6%97%E0%A6%A8.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "imageAttribution": "Wikimedia Commons — নবরত্ন_মন্দির_প্রাঙ্গন.jpg",
+        "wikiUrl": "https://en.wikipedia.org/wiki/Ullahpara_Upazila"
+      }
+    ]
   },
   {
     "id": "chapainawabganj",
@@ -1810,7 +2904,29 @@
     ],
     "transportFromDhaka": "6 hours by Banalata Express train or bus.",
     "bestTimeToVisit": "May–July (Mangoes) / Nov–Feb (Heritage)",
-    "verificationStatus": "official_source"
+    "verificationStatus": "official_source",
+    "attractionDetails": [
+      {
+        "name": "Choto Sona Mosque",
+        "description": "Chapainawabganj (Bengali: চাঁপাইনবাবগঞ্জ), often colloquially simply called Chapai (Bengali: চাঁপাই pronounced Cām̐pāi) is a district of the Rajshahi Division.  This district is the north-western most part of…",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Chapai_%E0%A6%8F%E0%A6%B0_%E0%A6%9B%E0%A7%8B%E0%A6%9F_%E0%A6%B8%E0%A7%8B%E0%A6%A8%E0%A6%BE%E0%A6%AE%E0%A6%B8%E0%A6%9C%E0%A6%BF%E0%A6%A6.jpg/960px-Chapai_%E0%A6%8F%E0%A6%B0_%E0%A6%9B%E0%A7%8B%E0%A6%9F_%E0%A6%B8%E0%A7%8B%E0%A6%A8%E0%A6%BE%E0%A6%AE%E0%A6%B8%E0%A6%9C%E0%A6%BF%E0%A6%A6.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "imageAttribution": "Wikimedia Commons — Chapai_এর_ছোট_সোনামসজিদ.jpg",
+        "wikiUrl": "https://en.wikipedia.org/wiki/Chapai_Nawabganj_District"
+      },
+      {
+        "name": "Tahkhana Complex",
+        "description": "Chapainawabganj (Bengali: চাঁপাইনবাবগঞ্জ), often colloquially simply called Chapai (Bengali: চাঁপাই pronounced Cām̐pāi) is a district of the Rajshahi Division.  This district is the north-western most part of…",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Chapai_%E0%A6%8F%E0%A6%B0_%E0%A6%9B%E0%A7%8B%E0%A6%9F_%E0%A6%B8%E0%A7%8B%E0%A6%A8%E0%A6%BE%E0%A6%AE%E0%A6%B8%E0%A6%9C%E0%A6%BF%E0%A6%A6.jpg/960px-Chapai_%E0%A6%8F%E0%A6%B0_%E0%A6%9B%E0%A7%8B%E0%A6%9F_%E0%A6%B8%E0%A7%8B%E0%A6%A8%E0%A6%BE%E0%A6%AE%E0%A6%B8%E0%A6%9C%E0%A6%BF%E0%A6%A6.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "imageAttribution": "Wikimedia Commons — Chapai_এর_ছোট_সোনামসজিদ.jpg",
+        "wikiUrl": "https://en.wikipedia.org/wiki/Chapai_Nawabganj_District"
+      },
+      {
+        "name": "Kansat Mango Market",
+        "description": "Kansat Mango Market is one of the notable tourist attractions in Chapainawabganj District, Bangladesh.",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Chapai_%E0%A6%8F%E0%A6%B0_%E0%A6%9B%E0%A7%8B%E0%A6%9F_%E0%A6%B8%E0%A7%8B%E0%A6%A8%E0%A6%BE%E0%A6%AE%E0%A6%B8%E0%A6%9C%E0%A6%BF%E0%A6%A6.jpg/1280px-Chapai_%E0%A6%8F%E0%A6%B0_%E0%A6%9B%E0%A7%8B%E0%A6%9F_%E0%A6%B8%E0%A7%8B%E0%A6%A8%E0%A6%BE%E0%A6%AE%E0%A6%B8%E0%A6%9C%E0%A6%BF%E0%A6%A6.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "imageAttribution": "Wikimedia Commons — Chapai_এর_ছোট_সোনামসজিদ.jpg"
+      }
+    ]
   },
   {
     "id": "joypurhat",
@@ -1849,7 +2965,29 @@
     ],
     "transportFromDhaka": "5.5 hours by train or bus.",
     "bestTimeToVisit": "November to February",
-    "verificationStatus": "official_source"
+    "verificationStatus": "official_source",
+    "attractionDetails": [
+      {
+        "name": "Nandail Dighi",
+        "description": "The National University of Bangladesh, the country’s largest public affiliating university, oversees and accredits a wide range of higher education institutions, including government and non-government degree…",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Green_City_of_Bangladesh.jpg/1280px-Green_City_of_Bangladesh.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "imageAttribution": "Wikimedia Commons — Green_City_of_Bangladesh.jpg",
+        "wikiUrl": "https://en.wikipedia.org/wiki/List_of_affiliated_colleges_and_institutions_to_the_National_University,_Bangladesh"
+      },
+      {
+        "name": "Baro Shivalaya Temple",
+        "description": "Baro Shivalaya Temple is one of the notable tourist attractions in Joypurhat District, Bangladesh.",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Green_City_of_Bangladesh.jpg/1280px-Green_City_of_Bangladesh.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "imageAttribution": "Wikimedia Commons — Green_City_of_Bangladesh.jpg"
+      },
+      {
+        "name": "Hinda-Kasba Shahi Mosque",
+        "description": "The Hinda-Kosba Shahi Mosque (Bengali: হিন্দা-কসবা শাহী মসজিদ) is a mosque located in the village of Hinda in Borail Union, Khetlal Upazila, Joypurhat District in Rajshahi Division of Bangladesh.",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/New_extension_of_Masjid.JPG/960px-New_extension_of_Masjid.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "imageAttribution": "Wikimedia Commons — New extension of Masjid.JPG (CC BY-SA 3.0)",
+        "wikiUrl": "https://en.wikipedia.org/wiki/Hinda-Kosba_Shahi_Mosque"
+      }
+    ]
   },
   {
     "id": "barishal",
@@ -1891,7 +3029,36 @@
     "transportFromDhaka": "3.5–4 hours via Padma Bridge by bus, or overnight luxury launch from Sadarghat.",
     "estimatedDailyBudgetBdt": "1,800 – 4,500 BDT",
     "bestTimeToVisit": "July–Sept (Guava Markets) / Nov–Feb",
-    "verificationStatus": "official_source"
+    "verificationStatus": "official_source",
+    "attractionDetails": [
+      {
+        "name": "Floating Guava Markets",
+        "description": "Floating Guava Markets is one of the notable tourist attractions in Barishal District, Bangladesh.",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Bhimruli_Floating_Guava_Market%2C_Jhalokathi_%282%29.jpg/960px-Bhimruli_Floating_Guava_Market%2C_Jhalokathi_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "imageAttribution": "Wikimedia Commons — Bhimruli Floating Guava Market, Jhalokathi (2).jpg (CC BY-SA 4.0)"
+      },
+      {
+        "name": "Durga Sagar Dighi",
+        "description": "Barisal ( or ; Bengali: বরিশাল, pronounced [boɾiʃal] ), officially known as Barishal, is a major city that lies on the banks of the Kirtankhola River in south-central Bangladesh.  It is the largest city and th…",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Barisal_Launch_Terninal.jpg/960px-Barisal_Launch_Terninal.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "imageAttribution": "Wikimedia Commons — Barisal_Launch_Terninal.jpg",
+        "wikiUrl": "https://en.wikipedia.org/wiki/Barisal"
+      },
+      {
+        "name": "Guthia Baitul Aman Mosque",
+        "description": "Barisal ( or ; Bengali: বরিশাল, pronounced [boɾiʃal] ), officially known as Barishal, is a major city that lies on the banks of the Kirtankhola River in south-central Bangladesh.  It is the largest city and th…",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Barisal_Launch_Terninal.jpg/960px-Barisal_Launch_Terninal.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "imageAttribution": "Wikimedia Commons — Barisal_Launch_Terninal.jpg",
+        "wikiUrl": "https://en.wikipedia.org/wiki/Barisal"
+      },
+      {
+        "name": "Oxford Mission Church",
+        "description": "Oxford Mission Epiphany Cathedral Church, commonly known as Oxford Mission Church and the Church of Bangladesh Diocese of Barisal, is a United Protestant church in Barisal, a southern city in Bangladesh.  It i…",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/%E0%A6%9A%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%9A%E0%A7%87%E0%A6%B0_%E0%A6%9B%E0%A6%AC%E0%A6%BF.jpg/960px-%E0%A6%9A%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%9A%E0%A7%87%E0%A6%B0_%E0%A6%9B%E0%A6%AC%E0%A6%BF.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "imageAttribution": "Wikimedia Commons — চার্চের_ছবি.jpg",
+        "wikiUrl": "https://en.wikipedia.org/wiki/Oxford_Mission_Church"
+      }
+    ]
   },
   {
     "id": "patuakhali",
@@ -1933,7 +3100,34 @@
     "transportFromDhaka": "6–7 hours direct bus via Padma Bridge or overnight launch.",
     "estimatedDailyBudgetBdt": "2,200 – 6,000 BDT",
     "bestTimeToVisit": "November to March",
-    "verificationStatus": "official_source"
+    "verificationStatus": "official_source",
+    "attractionDetails": [
+      {
+        "name": "Kuakata Sea Beach",
+        "description": "Kuakata (Bengali: কুয়াকাটা) is a town of Patuakhali located in southern Bangladesh known for its panoramic sea beach.",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Sunset%21_Their_best_moment_together.jpg/1280px-Sunset%21_Their_best_moment_together.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "imageAttribution": "Wikimedia Commons — Sunset!_Their_best_moment_together.jpg"
+      },
+      {
+        "name": "Fatrar Char",
+        "description": "Fatrar Char is one of the notable tourist attractions in Patuakhali District, Bangladesh.",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Kuakata_a_panoramic_sea_beach.jpg/1280px-Kuakata_a_panoramic_sea_beach.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "imageAttribution": "Wikimedia Commons — Kuakata_a_panoramic_sea_beach.jpg"
+      },
+      {
+        "name": "Misripara Buddhist Temple",
+        "description": "Misripara Seema Buddha Bihar is a Buddhist temple located at Misripara village of Latachapli Union Parishad in Patuakhali District in Bangladesh.  Though it primarily serves as place of worship for the Buddhis…",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Baudha_Temple.jpg/960px-Baudha_Temple.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "imageAttribution": "Wikimedia Commons — Baudha_Temple.jpg",
+        "wikiUrl": "https://en.wikipedia.org/wiki/Misripara_Seema_Buddha_Bihar"
+      },
+      {
+        "name": "Lebur Char",
+        "description": "Lebur Char is one of the notable tourist attractions in Patuakhali District, Bangladesh.",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Kuakata_a_panoramic_sea_beach.jpg/1280px-Kuakata_a_panoramic_sea_beach.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "imageAttribution": "Wikimedia Commons — Kuakata_a_panoramic_sea_beach.jpg"
+      }
+    ]
   },
   {
     "id": "bhola",
@@ -1972,7 +3166,30 @@
     ],
     "transportFromDhaka": "Overnight launch from Sadarghat to Bhola / Monpura.",
     "bestTimeToVisit": "November to February",
-    "verificationStatus": "official_source"
+    "verificationStatus": "official_source",
+    "attractionDetails": [
+      {
+        "name": "Monpura Island",
+        "description": "Bhola District (Bengali: ভোলা জেলা) is an administrative district of Barisal Division in south-central Bangladesh, which includes Bhola Island, the largest island of Bangladesh.  It has an area of 3,403.",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/%E0%A6%AD%E0%A7%8B%E0%A6%B2%E0%A6%BE_%E0%A6%B9%E0%A6%BE%E0%A6%9C%E0%A6%BE%E0%A6%B0_%E0%A6%AC%E0%A6%9B%E0%A6%B0%E0%A7%87%E0%A6%B0_%E0%A6%AE%E0%A6%B8%E0%A6%9C%E0%A6%BF%E0%A6%A6.jpg/960px-%E0%A6%AD%E0%A7%8B%E0%A6%B2%E0%A6%BE_%E0%A6%B9%E0%A6%BE%E0%A6%9C%E0%A6%BE%E0%A6%B0_%E0%A6%AC%E0%A6%9B%E0%A6%B0%E0%A7%87%E0%A6%B0_%E0%A6%AE%E0%A6%B8%E0%A6%9C%E0%A6%BF%E0%A6%A6.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "imageAttribution": "Wikimedia Commons — ভোলা_হাজার_বছরের_মসজিদ.jpg",
+        "wikiUrl": "https://en.wikipedia.org/wiki/Bhola_District"
+      },
+      {
+        "name": "Char Kukri Mukri",
+        "description": "Kukri Mukri (Bengali: কুকরি মুকরি; Bengali pronunciation: [kukri mukri]) is an island (char) of Char Kukri Mukri union, Bhola District, in southern Bangladesh.  It is the southernmost part of the district.",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Chor.Kukri-Mukri.2.jpg/960px-Chor.Kukri-Mukri.2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "imageAttribution": "Wikimedia Commons — Chor.Kukri-Mukri.2.jpg",
+        "wikiUrl": "https://en.wikipedia.org/wiki/Kukri_Mukri"
+      },
+      {
+        "name": "Jakob Watch Tower",
+        "description": "Jakob Tower (Bengali: জ্যাকব টাওয়ার) is a tourist watchtower located in the Char Fasson town of Bhola Island in southern Bangladesh.  Natural beauty can be enjoyed from this tower up to an area of 100 km2 (39…",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Jakob_Watch_Tower.jpg/960px-Jakob_Watch_Tower.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "imageAttribution": "Wikimedia Commons — Jakob_Watch_Tower.jpg",
+        "wikiUrl": "https://en.wikipedia.org/wiki/Jakob_Tower"
+      }
+    ]
   },
   {
     "id": "pirojpur",
@@ -2012,7 +3229,29 @@
     ],
     "transportFromDhaka": "4.5 hours via Padma Bridge or overnight launch.",
     "bestTimeToVisit": "July to September",
-    "verificationStatus": "official_source"
+    "verificationStatus": "official_source",
+    "attractionDetails": [
+      {
+        "name": "Atghar Kuriana Floating Market",
+        "description": "Nesarabad, formerly called Swarupkati (Bengali: নেছারাবাদ) is an upazila of Pirojpur District in Barisal, Bangladesh.  Nesarabad is named after Nesaruddin Ahmad, the founder of Sarsina Darbar Sharif.",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/%E0%A6%86%E0%A6%9F%E0%A6%98%E0%A6%B0-%E0%A6%95%E0%A7%81%E0%A6%A1%E0%A6%BC%E0%A6%BF%E0%A6%AF%E0%A6%BC%E0%A6%BE%E0%A6%A8%E0%A6%BE.JPG/960px-%E0%A6%86%E0%A6%9F%E0%A6%98%E0%A6%B0-%E0%A6%95%E0%A7%81%E0%A6%A1%E0%A6%BC%E0%A6%BF%E0%A6%AF%E0%A6%BC%E0%A6%BE%E0%A6%A8%E0%A6%BE.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "imageAttribution": "Wikimedia Commons — আটঘর-কুড়িয়ানা.JPG",
+        "wikiUrl": "https://en.wikipedia.org/wiki/Nesarabad_Upazila"
+      },
+      {
+        "name": "Rayerkathi Zamindar Bari",
+        "description": "Pirojpur District (Bengali: পিরোজপুর জেলা) is a district in south-western Bangladesh.  It is a part of Barisal Division.",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Momin_Mosque_after_restoration.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "imageAttribution": "Wikimedia Commons — Momin_Mosque_after_restoration.jpg",
+        "wikiUrl": "https://en.wikipedia.org/wiki/Pirojpur_District"
+      },
+      {
+        "name": "Boleshwar River",
+        "description": "Boleshwar River is one of the notable tourist attractions in Pirojpur District, Bangladesh.",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Momin_Mosque_after_restoration.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "imageAttribution": "Wikimedia Commons — Momin_Mosque_after_restoration.jpg"
+      }
+    ]
   },
   {
     "id": "jhalokati",
@@ -2051,7 +3290,29 @@
     ],
     "transportFromDhaka": "4 hours via Padma Bridge or launch to Barishal/Jhalokati.",
     "bestTimeToVisit": "July to September",
-    "verificationStatus": "official_source"
+    "verificationStatus": "official_source",
+    "attractionDetails": [
+      {
+        "name": "Bhimruli Floating Market",
+        "description": "Jhalakathi Sadar (or Jhalokathi Sadar, Bengali: ঝালকাঠি সদর) is an upazila of Jhalokati District in Barisal Division, Bangladesh.",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Bhimruli_Floating_Guava_Market%2C_Jhalokathi%2C_Barisal.jpg/960px-Bhimruli_Floating_Guava_Market%2C_Jhalokathi%2C_Barisal.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "imageAttribution": "Wikimedia Commons — Bhimruli_Floating_Guava_Market,_Jhalokathi,_Barisal.jpg",
+        "wikiUrl": "https://en.wikipedia.org/wiki/Jhalokati_Sadar_Upazila"
+      },
+      {
+        "name": "Kirtipasha Zamindar Bari",
+        "description": "Kirtipasha Zamindar Bari is a historic zamindar estate located in Jhalokathi District, Bangladesh.",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Kirtipasa_Land_lord%27s_Home_%283%29.jpg/960px-Kirtipasa_Land_lord%27s_Home_%283%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "imageAttribution": "Wikimedia Commons — Kirtipasa_Land_lord's_Home_(3).jpg",
+        "wikiUrl": "https://en.wikipedia.org/wiki/Kirtipasha_Zamindar_Bari"
+      },
+      {
+        "name": "Sujabad Kella",
+        "description": "Sujabad Kella is one of the notable tourist attractions in Jhalokati District, Bangladesh.",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Pouro_Mini_Park_Jhalokathi%2C_Bangladesh.jpg/1280px-Pouro_Mini_Park_Jhalokathi%2C_Bangladesh.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "imageAttribution": "Wikimedia Commons — Pouro_Mini_Park_Jhalokathi,_Bangladesh.jpg"
+      }
+    ]
   },
   {
     "id": "barguna",
@@ -2090,7 +3351,29 @@
     ],
     "transportFromDhaka": "6 hours via Padma Bridge or overnight launch.",
     "bestTimeToVisit": "November to February",
-    "verificationStatus": "official_source"
+    "verificationStatus": "official_source",
+    "attractionDetails": [
+      {
+        "name": "Haringhata Eco Park",
+        "description": "Barguna District (Bengali: বরগুনা জেলা; Bengali pronunciation: [borˈguna d͡ʒela]) is a district in Barisal Division, in southern Bangladesh.  Barguna subdivision was established in 1969 and promoted to a distr…",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Front_view_of_Tengragiri_Wildlife_Sanctuary.jpg/960px-Front_view_of_Tengragiri_Wildlife_Sanctuary.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "imageAttribution": "Wikimedia Commons — Front_view_of_Tengragiri_Wildlife_Sanctuary.jpg",
+        "wikiUrl": "https://en.wikipedia.org/wiki/Barguna_District"
+      },
+      {
+        "name": "Shubhosandhya Sea Beach",
+        "description": "Shubhosandhya Sea Beach is one of the notable tourist attractions in Barguna District, Bangladesh.",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Front_view_of_Tengragiri_Wildlife_Sanctuary.jpg/1280px-Front_view_of_Tengragiri_Wildlife_Sanctuary.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "imageAttribution": "Wikimedia Commons — Front_view_of_Tengragiri_Wildlife_Sanctuary.jpg"
+      },
+      {
+        "name": "Bibichini Shahi Mosque",
+        "description": "Barguna District (Bengali: বরগুনা জেলা; Bengali pronunciation: [borˈguna d͡ʒela]) is a district in Barisal Division, in southern Bangladesh.  Barguna subdivision was established in 1969 and promoted to a distr…",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Front_view_of_Tengragiri_Wildlife_Sanctuary.jpg/960px-Front_view_of_Tengragiri_Wildlife_Sanctuary.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "imageAttribution": "Wikimedia Commons — Front_view_of_Tengragiri_Wildlife_Sanctuary.jpg",
+        "wikiUrl": "https://en.wikipedia.org/wiki/Barguna_District"
+      }
+    ]
   },
   {
     "id": "rangpur",
@@ -2130,7 +3413,29 @@
     "transportFromDhaka": "50 min flight (via Saidpur) or 6–7 hours by Rangpur Express train / bus.",
     "estimatedDailyBudgetBdt": "1,800 – 4,500 BDT",
     "bestTimeToVisit": "October to February",
-    "verificationStatus": "official_source"
+    "verificationStatus": "official_source",
+    "attractionDetails": [
+      {
+        "name": "Tajhat Palace",
+        "description": "Tajhat Palace (Bengali: তাজহাট রাজবাড়ী Tājahāṭa Rājabāṛī) or Tajhat Rajbari is a historic palace in Rangpur, Bangladesh.",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Tajhat_Palace_Rangpur_city.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "imageAttribution": "Wikimedia Commons — Tajhat_Palace_Rangpur_city.jpg"
+      },
+      {
+        "name": "Begum Rokeya Memorial (Pairaband)",
+        "description": "Begum Rokeya University, Rangpur (Bengali: বেগম রোকেয়া বিশ্ববিদ্যালয়, রংপুর) (abbreviated as BRUR), formerly Rangpur University, is a public research university in Rangpur, Bangladesh.  Founded in 2008, it i…",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Wall_of_Rangpur_Cultural_Academy%2C_Rangpur_City.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "imageAttribution": "Wikimedia Commons — Wall_of_Rangpur_Cultural_Academy,_Rangpur_City.jpg",
+        "wikiUrl": "https://en.wikipedia.org/wiki/Begum_Rokeya_University,_Rangpur"
+      },
+      {
+        "name": "Carmichael College Heritage",
+        "description": "National University (NU; Bengali: জাতীয় বিশ্ববিদ্যালয়) is a public collegiate university of Bangladesh that was established in 1992 by an Act of Parliament as an affiliating university of the country to impa…",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/CARMICHAEL_COLLAGE_PART_OF_ACADEMIC_BUILDING%2C_01.jpg/960px-CARMICHAEL_COLLAGE_PART_OF_ACADEMIC_BUILDING%2C_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "imageAttribution": "Wikimedia Commons — CARMICHAEL COLLAGE PART OF ACADEMIC BUILDING, 01.jpg (CC BY-SA 4.0)",
+        "wikiUrl": "https://en.wikipedia.org/wiki/National_University,_Bangladesh"
+      }
+    ]
   },
   {
     "id": "dinajpur",
@@ -2172,7 +3477,36 @@
     "transportFromDhaka": "7–8 hours by Drutajan / Ekota / Panchagarh Express train or bus.",
     "estimatedDailyBudgetBdt": "1,800 – 4,500 BDT",
     "bestTimeToVisit": "November to February",
-    "verificationStatus": "official_source"
+    "verificationStatus": "official_source",
+    "attractionDetails": [
+      {
+        "name": "Kantajew Temple",
+        "description": "Kantanagar Temple, commonly known as Kantaji Temple or Kantajew Temple (Bengali: কান্তজিউ মন্দির) at Kantanagar, is a Hindu temple in Dinajpur, Bangladesh.",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Kantaji_Temple_Dinajpur_Bangladesh_%2812%29.JPG/1280px-Kantaji_Temple_Dinajpur_Bangladesh_%2812%29.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "imageAttribution": "Wikimedia Commons — Kantaji_Temple_Dinajpur_Bangladesh_(12).JPG"
+      },
+      {
+        "name": "Ramsagar National Park",
+        "description": "Ramsagar National Park (Bengali: রামসাগর জাতীয় উদ্যান) is a national park in Bangladesh located at Tajpur, near Dinajpur in the northwest of the country.  The park is 27.",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Ramsagar_National_Park_Dinajpur_3656.jpg/960px-Ramsagar_National_Park_Dinajpur_3656.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "imageAttribution": "Wikimedia Commons — Ramsagar_National_Park_Dinajpur_3656.jpg",
+        "wikiUrl": "https://en.wikipedia.org/wiki/Ramsagar_National_Park"
+      },
+      {
+        "name": "Nayabad Mosque",
+        "description": "The Nayabad Mosque (Bengali: নয়াবাদ মসজিদ), also known as the Noyabaad Mosque, is a mosque located in the Nayabad village in Kaharole Upazila, in the Dinajpur District of Bangladesh, beside the Dhepa River.…",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/%E0%A6%A8%E0%A6%AF%E0%A6%BC%E0%A6%BE%E0%A6%AC%E0%A6%BE%E0%A6%A6_%E0%A6%AE%E0%A6%B8%E0%A6%9C%E0%A6%BF%E0%A6%A6_%E0%A7%A8.jpg/960px-%E0%A6%A8%E0%A6%AF%E0%A6%BC%E0%A6%BE%E0%A6%AC%E0%A6%BE%E0%A6%A6_%E0%A6%AE%E0%A6%B8%E0%A6%9C%E0%A6%BF%E0%A6%A6_%E0%A7%A8.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "imageAttribution": "Wikimedia Commons — নয়াবাদ_মসজিদ_২.jpg",
+        "wikiUrl": "https://en.wikipedia.org/wiki/Nayabad_Mosque"
+      },
+      {
+        "name": "Swapnapuri",
+        "description": "Shopnopuri Artificial Amusement Park is a spot for tourists situated in Nawabganj Upazila, Dinajpur of Rangpur Division, Bangladesh.  There are rides, a mini zoo, few rest-houses, many gardens, lakes, central…",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Wheels_of_shopnopuri.JPG/960px-Wheels_of_shopnopuri.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "imageAttribution": "Wikimedia Commons — Wheels_of_shopnopuri.JPG",
+        "wikiUrl": "https://en.wikipedia.org/wiki/Shopnopuri_artificial_amusement_park"
+      }
+    ]
   },
   {
     "id": "panchagarh",
@@ -2212,7 +3546,37 @@
     ],
     "transportFromDhaka": "8–9 hours by Panchagarh Express train or bus; 1.5 hrs from Saidpur Airport.",
     "bestTimeToVisit": "October to December",
-    "verificationStatus": "official_source"
+    "verificationStatus": "official_source",
+    "attractionDetails": [
+      {
+        "name": "Tetulia Tea Gardens & Kanchenjunga View",
+        "description": "Tetulia (Bengali: তেতুলিয়া), historically spelt as Tentulia, is the northernmost region of Bangladesh, constituting an upazila in Panchagarh District of Rangpur Division.  Tetulia is geographically the northe…",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Kanchenjunga_view_from_Bangladesh.jpg/960px-Kanchenjunga_view_from_Bangladesh.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "imageAttribution": "Wikimedia Commons — Kanchenjunga_view_from_Bangladesh.jpg",
+        "wikiUrl": "https://en.wikipedia.org/wiki/Tetulia_Upazila"
+      },
+      {
+        "name": "Bhitargarh Fort City",
+        "description": "Panchagarh District (Bengali: পঞ্চগড় জেলা) is a district of the Rangpur Division in Northern Bangladesh.  Panchagarh is the northernmost district of Bangladesh.",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Kanchenjunga_view_from_Bangladesh.jpg/960px-Kanchenjunga_view_from_Bangladesh.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "imageAttribution": "Wikimedia Commons — Kanchenjunga_view_from_Bangladesh.jpg",
+        "wikiUrl": "https://en.wikipedia.org/wiki/Panchagarh_District"
+      },
+      {
+        "name": "Rocks Museum",
+        "description": "This is an alphabetical list of museums in Bangladesh.",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Kanchenjunga_view_from_Bangladesh.jpg/1280px-Kanchenjunga_view_from_Bangladesh.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "imageAttribution": "Wikimedia Commons — Kanchenjunga_view_from_Bangladesh.jpg",
+        "wikiUrl": "https://en.wikipedia.org/wiki/List_of_museums_in_Bangladesh"
+      },
+      {
+        "name": "Banglabandha Zero Point",
+        "description": "Panchagarh District (Bengali: পঞ্চগড় জেলা) is a district of the Rangpur Division in Northern Bangladesh.  Panchagarh is the northernmost district of Bangladesh.",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Kanchenjunga_view_from_Bangladesh.jpg/960px-Kanchenjunga_view_from_Bangladesh.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "imageAttribution": "Wikimedia Commons — Kanchenjunga_view_from_Bangladesh.jpg",
+        "wikiUrl": "https://en.wikipedia.org/wiki/Panchagarh_District"
+      }
+    ]
   },
   {
     "id": "lalmonirhat",
@@ -2251,7 +3615,30 @@
     ],
     "transportFromDhaka": "7–8 hours by Lalmoni Express train or bus.",
     "bestTimeToVisit": "October to February",
-    "verificationStatus": "official_source"
+    "verificationStatus": "official_source",
+    "attractionDetails": [
+      {
+        "name": "Teesta Barrage",
+        "description": "Teesta River (Limbu: ᤋᤡᤘᤠ᤺, Teewaa; in Classical Limbu) is a 414 km (257 mi) long river that rises in the Pauhunri Mountain of eastern Himalayas, flows through the Indian states of Sikkim and West Bengal and s…",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Teesta_River_View_From_Sikkim.jpg/960px-Teesta_River_View_From_Sikkim.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "imageAttribution": "Wikimedia Commons — Teesta_River_View_From_Sikkim.jpg",
+        "wikiUrl": "https://en.wikipedia.org/wiki/Teesta_River"
+      },
+      {
+        "name": "Tin Bigha Corridor",
+        "description": "The India–Bangladesh enclaves, also known as the Chiṭmahals (Bengali: ছিটমহল chiṭmôhôl) and sometimes called Pasha enclaves, were the enclaves along the Bangladesh–India border, in Bangladesh and the Indian st…",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Cooch-behar-enclaves-schematisch.png/960px-Cooch-behar-enclaves-schematisch.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "imageAttribution": "Wikimedia Commons — Cooch-behar-enclaves-schematisch.png",
+        "wikiUrl": "https://en.wikipedia.org/wiki/Bangladesh%E2%80%93India_enclaves"
+      },
+      {
+        "name": "Kakina Zamindar Bari",
+        "description": "Kaliganj (Bengali: কালীগঞ্জ) is an upazila of the Lalmonirhat District in Rangpur Division, Bangladesh.",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Kakina_Zamindar_Bari_%282%29.jpg/960px-Kakina_Zamindar_Bari_%282%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "imageAttribution": "Wikimedia Commons — Kakina_Zamindar_Bari_(2).jpg",
+        "wikiUrl": "https://en.wikipedia.org/wiki/Kaliganj_Upazila,_Lalmonirhat"
+      }
+    ]
   },
   {
     "id": "nilphamari",
@@ -2290,7 +3677,30 @@
     ],
     "transportFromDhaka": "50 min flight to Saidpur Airport or 7 hours by Nilsagar Express train.",
     "bestTimeToVisit": "November to February",
-    "verificationStatus": "official_source"
+    "verificationStatus": "official_source",
+    "attractionDetails": [
+      {
+        "name": "Chini Mosque (Saidpur)",
+        "description": "The Chini Mosque (Bengali: চিনি মসজিদ; Urdu: چنی مسجد), also known as the Glass Mosque, is a Sunni mosque, located in Saidpur city of Nilphamari district in Rangpur Division of Bangladesh.",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/%E0%A6%9A%E0%A6%BF%E0%A6%A8%E0%A6%BF_%E0%A6%AE%E0%A6%B8%E0%A6%9C%E0%A6%BF%E0%A6%A6.jpg/960px-%E0%A6%9A%E0%A6%BF%E0%A6%A8%E0%A6%BF_%E0%A6%AE%E0%A6%B8%E0%A6%9C%E0%A6%BF%E0%A6%A6.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "imageAttribution": "Wikimedia Commons — চিনি_মসজিদ.jpg",
+        "wikiUrl": "https://en.wikipedia.org/wiki/Chini_Mosque"
+      },
+      {
+        "name": "Nilsagar Dighi",
+        "description": "Nilphamari District (Bengali: নীলফামারী জেলা) is a district in Northern Bangladesh.  It is a part of Rangpur Division.",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/%E0%A6%9A%E0%A6%BF%E0%A6%A8%E0%A6%BF_%E0%A6%AE%E0%A6%B8%E0%A6%9C%E0%A6%BF%E0%A6%A6.jpg/960px-%E0%A6%9A%E0%A6%BF%E0%A6%A8%E0%A6%BF_%E0%A6%AE%E0%A6%B8%E0%A6%9C%E0%A6%BF%E0%A6%A6.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "imageAttribution": "Wikimedia Commons — চিনি_মসজিদ.jpg",
+        "wikiUrl": "https://en.wikipedia.org/wiki/Nilphamari_District"
+      },
+      {
+        "name": "Teesta Irrigation Project",
+        "description": "Teesta River (Limbu: ᤋᤡᤘᤠ᤺, Teewaa; in Classical Limbu) is a 414 km (257 mi) long river that rises in the Pauhunri Mountain of eastern Himalayas, flows through the Indian states of Sikkim and West Bengal and s…",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Teesta_River_View_From_Sikkim.jpg/960px-Teesta_River_View_From_Sikkim.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "imageAttribution": "Wikimedia Commons — Teesta_River_View_From_Sikkim.jpg",
+        "wikiUrl": "https://en.wikipedia.org/wiki/Teesta_River"
+      }
+    ]
   },
   {
     "id": "kurigram",
@@ -2329,7 +3739,29 @@
     ],
     "transportFromDhaka": "8 hours by Kurigram Express train or bus.",
     "bestTimeToVisit": "November to February",
-    "verificationStatus": "official_source"
+    "verificationStatus": "official_source",
+    "attractionDetails": [
+      {
+        "name": "Chilmari River Port",
+        "description": "Kurigram District (Bengali: কুড়িগ্রাম জেলা) is a district of Bangladesh in Rangpur Division.  The district is located in northern Bangladesh along the country's border with India.",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Chandamari_mosqu1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "imageAttribution": "Wikimedia Commons — Chandamari_mosqu1.jpg",
+        "wikiUrl": "https://en.wikipedia.org/wiki/Kurigram_District"
+      },
+      {
+        "name": "Dharla Riverfront",
+        "description": "Dharla Riverfront is one of the notable tourist attractions in Kurigram District, Bangladesh.",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Chandamari_mosqu1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "imageAttribution": "Wikimedia Commons — Chandamari_mosqu1.jpg"
+      },
+      {
+        "name": "Chandamari Mosque",
+        "description": "The Chandamari Mosque, also known by its official name, the Chandamari Mondalpara Jame Mosque (Bengali: চান্দামারী মন্ডলপাড়া জামে মসজিদ), is a mosque, located in the village of Chandamari, in Rajarhat Upazila…",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Chandamari_mosqu1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "imageAttribution": "Wikimedia Commons — Chandamari_mosqu1.jpg",
+        "wikiUrl": "https://en.wikipedia.org/wiki/Chandamari_Mosque"
+      }
+    ]
   },
   {
     "id": "gaibandha",
@@ -2368,7 +3800,30 @@
     ],
     "transportFromDhaka": "6 hours by bus or train.",
     "bestTimeToVisit": "November to February",
-    "verificationStatus": "official_source"
+    "verificationStatus": "official_source",
+    "attractionDetails": [
+      {
+        "name": "Friendship Centre",
+        "description": "Gaibandha District (Bengali: গাইবান্ধা জেলা) is a district in northern Bangladesh, located within Rangpur Division.  Covering an area of 2,179.",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Fulsori_Ghat_Gaibandha.jpg/960px-Fulsori_Ghat_Gaibandha.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "imageAttribution": "Wikimedia Commons — Fulsori_Ghat_Gaibandha.jpg",
+        "wikiUrl": "https://en.wikipedia.org/wiki/Gaibandha_District"
+      },
+      {
+        "name": "Balashi Ghat",
+        "description": "Gaibandha (Bengali: গাইবান্ধা) is a municipal town and district headquarters of Gaibandha District in northern Bangladesh.  It is a centre of commerce and trade of the Gaibandha District and is located under t…",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Friendship_Centre_Gaibandha%2C_December_2016_07.jpg/960px-Friendship_Centre_Gaibandha%2C_December_2016_07.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "imageAttribution": "Wikimedia Commons — Friendship_Centre_Gaibandha,_December_2016_07.jpg",
+        "wikiUrl": "https://en.wikipedia.org/wiki/Gaibandha"
+      },
+      {
+        "name": "Bardhan Kuthi",
+        "description": "Gaibandha District (Bengali: গাইবান্ধা জেলা) is a district in northern Bangladesh, located within Rangpur Division.  Covering an area of 2,179.",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Fulsori_Ghat_Gaibandha.jpg/960px-Fulsori_Ghat_Gaibandha.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "imageAttribution": "Wikimedia Commons — Fulsori_Ghat_Gaibandha.jpg",
+        "wikiUrl": "https://en.wikipedia.org/wiki/Gaibandha_District"
+      }
+    ]
   },
   {
     "id": "thakurgaon",
@@ -2407,7 +3862,30 @@
     ],
     "transportFromDhaka": "8 hours by train or bus.",
     "bestTimeToVisit": "May–July / Nov–Feb",
-    "verificationStatus": "official_source"
+    "verificationStatus": "official_source",
+    "attractionDetails": [
+      {
+        "name": "Baliadangi Giant Mango Tree",
+        "description": "Thakurgaon District (Bengali: ঠাকুরগাঁও জেলা) is a district located in the northwestern region of Bangladesh under the administrative jurisdiction of Rangpur Division.  The district is bordered by Panchagarh D…",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/%E0%A6%AC%E0%A6%BE%E0%A6%B2%E0%A6%BF%E0%A6%AF%E0%A6%BC%E0%A6%BE_%E0%A6%AE%E0%A6%B8%E0%A6%9C%E0%A6%BF%E0%A6%A6.jpg/960px-%E0%A6%AC%E0%A6%BE%E0%A6%B2%E0%A6%BF%E0%A6%AF%E0%A6%BC%E0%A6%BE_%E0%A6%AE%E0%A6%B8%E0%A6%9C%E0%A6%BF%E0%A6%A6.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "imageAttribution": "Wikimedia Commons — বালিয়া_মসজিদ.jpg",
+        "wikiUrl": "https://en.wikipedia.org/wiki/Thakurgaon_District"
+      },
+      {
+        "name": "Jamalpur Shahi Mosque",
+        "description": "This is a list of mosques and eidgahs in Bangladesh.",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/0/02/%E0%A6%9C%E0%A6%BE%E0%A6%AE%E0%A6%BE%E0%A6%B2%E0%A6%AA%E0%A7%81%E0%A6%B0_%E0%A6%B6%E0%A6%BE%E0%A6%B9%E0%A7%80_%E0%A6%AE%E0%A6%B8%E0%A6%9C%E0%A6%BF%E0%A6%A6.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "imageAttribution": "Wikimedia Commons — জামালপুর শাহী মসজিদ.jpg (CC BY-SA 4.0)",
+        "wikiUrl": "https://en.wikipedia.org/wiki/List_of_mosques_in_Bangladesh"
+      },
+      {
+        "name": "Ranisankail Rajbari",
+        "description": "Thakurgaon District (Bengali: ঠাকুরগাঁও জেলা) is a district located in the northwestern region of Bangladesh under the administrative jurisdiction of Rangpur Division.  The district is bordered by Panchagarh D…",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/%E0%A6%AC%E0%A6%BE%E0%A6%B2%E0%A6%BF%E0%A6%AF%E0%A6%BC%E0%A6%BE_%E0%A6%AE%E0%A6%B8%E0%A6%9C%E0%A6%BF%E0%A6%A6.jpg/960px-%E0%A6%AC%E0%A6%BE%E0%A6%B2%E0%A6%BF%E0%A6%AF%E0%A6%BC%E0%A6%BE_%E0%A6%AE%E0%A6%B8%E0%A6%9C%E0%A6%BF%E0%A6%A6.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "imageAttribution": "Wikimedia Commons — বালিয়া_মসজিদ.jpg",
+        "wikiUrl": "https://en.wikipedia.org/wiki/Thakurgaon_District"
+      }
+    ]
   },
   {
     "id": "mymensingh",
@@ -2448,7 +3926,36 @@
     "transportFromDhaka": "2.5–3 hours by train (Tista / Brahmaputra Express) or highway bus.",
     "estimatedDailyBudgetBdt": "1,500 – 4,000 BDT",
     "bestTimeToVisit": "October to March",
-    "verificationStatus": "official_source"
+    "verificationStatus": "official_source",
+    "attractionDetails": [
+      {
+        "name": "Shashi Lodge",
+        "description": "The Shashi Lodge (Bengali: শশী লজ), also known as the Rajbari of Mymensingh, was the palace-residence of Maharaja Shashikant Acharya, who was the Maharaja of the Mu…",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Shashi_Lodge_best_view.jpg/1280px-Shashi_Lodge_best_view.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "imageAttribution": "Wikimedia Commons — Shashi_Lodge_best_view.jpg"
+      },
+      {
+        "name": "Muktagacha Zamindar Bari",
+        "description": "Muktagacha Zamindar Bari (Bengali: মুক্তাগাছার জমিদার বাড়ি) or Aat Ani Zamindar Bari is an ancient zamindar palace located in Muktagacha Upazila of Mymensingh District, Bangladesh.  The zamindar of Muktagacha…",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Aat_Ani_Zamindar_Bari_%281%29.jpg/960px-Aat_Ani_Zamindar_Bari_%281%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "imageAttribution": "Wikimedia Commons — Aat_Ani_Zamindar_Bari_(1).jpg",
+        "wikiUrl": "https://en.wikipedia.org/wiki/Muktagacha_Zamindar_Bari"
+      },
+      {
+        "name": "Zainul Abedin Sangrahashala",
+        "description": "Zainul Abedin (29 December 1914 – 28 May 1976), also known as Shilpacharya (Master of Art) was a Bangladeshi painter.  He became well known in 1944 through his series of paintings depicting some of the great f…",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Zainul-Abedin-Life-in-Pakistan-1950s-photograph-Digital-image-courtesy-of-Mainul_%28cropped%29.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "imageAttribution": "Wikimedia Commons — Zainul-Abedin-Life-in-Pakistan-1950s-photograph-Digital-image-courtesy-of-Mainul_(cropped).png",
+        "wikiUrl": "https://en.wikipedia.org/wiki/Zainul_Abedin"
+      },
+      {
+        "name": "BAU Botanical Garden",
+        "description": "Mymensingh District (Bengali: ময়মনসিংহ জেলা) is a district in Mymensingh Division Bangladesh, and is bordered in the north by Meghalaya, India and the Garo Hills, in the south by Gazipur District, in the east…",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/A_front_view_of_Shashi_Lodge_4.jpg/960px-A_front_view_of_Shashi_Lodge_4.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "imageAttribution": "Wikimedia Commons — A_front_view_of_Shashi_Lodge_4.jpg",
+        "wikiUrl": "https://en.wikipedia.org/wiki/Mymensingh_District"
+      }
+    ]
   },
   {
     "id": "netrokona",
@@ -2487,7 +3994,28 @@
     ],
     "transportFromDhaka": "4.5–5 hours by bus or Mohanganj Express train.",
     "bestTimeToVisit": "October to March",
-    "verificationStatus": "official_source"
+    "verificationStatus": "official_source",
+    "attractionDetails": [
+      {
+        "name": "Birisiri Ceramic Hills",
+        "description": "Birisiri Ceramic Hills is one of the notable tourist attractions in Netrokona District, Bangladesh.",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Beautiful_Durgapur.jpg/1280px-Beautiful_Durgapur.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "imageAttribution": "Wikimedia Commons — Beautiful_Durgapur.jpg"
+      },
+      {
+        "name": "Someshwari River",
+        "description": "Someshwari River, known as the Singsang chi or Simsang wari by the A. chik tribe (Bengali: সোমেশ্বরী নদী), known as Simsang River in the Indian state of Meghalaya, originates from the Nokrek Range and flows in…",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/BD_Someshwari_River.jpg/960px-BD_Someshwari_River.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "imageAttribution": "Wikimedia Commons — BD_Someshwari_River.jpg",
+        "wikiUrl": "https://en.wikipedia.org/wiki/Someshwari_River"
+      },
+      {
+        "name": "Rani Khong Church",
+        "description": "Rani Khong Church is one of the notable tourist attractions in Netrokona District, Bangladesh.",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Beautiful_Durgapur.jpg/1280px-Beautiful_Durgapur.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "imageAttribution": "Wikimedia Commons — Beautiful_Durgapur.jpg"
+      }
+    ]
   },
   {
     "id": "sherpur",
@@ -2526,7 +4054,29 @@
     ],
     "transportFromDhaka": "4.5–5 hours by direct bus.",
     "bestTimeToVisit": "October to March",
-    "verificationStatus": "official_source"
+    "verificationStatus": "official_source",
+    "attractionDetails": [
+      {
+        "name": "Gajni Abakash",
+        "description": "Gajni Abakash is one of the notable tourist attractions in Sherpur District, Bangladesh.",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Mai_Saheba_Mosque_-_2.jpg/1280px-Mai_Saheba_Mosque_-_2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "imageAttribution": "Wikimedia Commons — Mai_Saheba_Mosque_-_2.jpg"
+      },
+      {
+        "name": "Madhutila Eco Park",
+        "description": "Madhutila Eco Park (Bengali: মধুটিলা; Madhutila) is deep green forest and eco park in Sherpur District.",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/View_from_Modhutila%2C_Sherpur_%281%29.JPG/960px-View_from_Modhutila%2C_Sherpur_%281%29.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "imageAttribution": "Wikimedia Commons — View_from_Modhutila,_Sherpur_(1).JPG",
+        "wikiUrl": "https://en.wikipedia.org/wiki/Madhutila_Eco_Park"
+      },
+      {
+        "name": "Ghaghra Laskar Mosque",
+        "description": "The Ghaghra Khan Bari Jame Mosque (Bengali: ঘাঘড়া খাঁন বাড়ী মসজিদ, Arabic: المسجد غغرا خان باري) is a medieval-era mosque located in the Khan Bari of the Ghaghra Laskar village in Hatibandha Union, Jhenaigat…",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/%E0%A6%98%E0%A6%BE%E0%A6%98%E0%A6%A1%E0%A6%BC%E0%A6%BE_%E0%A6%96%E0%A6%BE%E0%A6%A8%E0%A6%AC%E0%A6%BE%E0%A6%A1%E0%A6%BC%E0%A6%BF_%E0%A6%9C%E0%A6%BE%E0%A6%AE%E0%A7%87_%E0%A6%AE%E0%A6%B8%E0%A6%9C%E0%A6%BF%E0%A6%A6.jpg/960px-%E0%A6%98%E0%A6%BE%E0%A6%98%E0%A6%A1%E0%A6%BC%E0%A6%BE_%E0%A6%96%E0%A6%BE%E0%A6%A8%E0%A6%AC%E0%A6%BE%E0%A6%A1%E0%A6%BC%E0%A6%BF_%E0%A6%9C%E0%A6%BE%E0%A6%AE%E0%A7%87_%E0%A6%AE%E0%A6%B8%E0%A6%9C%E0%A6%BF%E0%A6%A6.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "imageAttribution": "Wikimedia Commons — ঘাঘড়া_খানবাড়ি_জামে_মসজিদ.jpg",
+        "wikiUrl": "https://en.wikipedia.org/wiki/Ghaghra_Khan_Bari_Mosque"
+      }
+    ]
   },
   {
     "id": "jamalpur",
@@ -2565,6 +4115,27 @@
     ],
     "transportFromDhaka": "4–4.5 hours by Tista / Jamuna Express train or bus.",
     "bestTimeToVisit": "October to March",
-    "verificationStatus": "official_source"
+    "verificationStatus": "official_source",
+    "attractionDetails": [
+      {
+        "name": "Lauchapra Hill Park",
+        "description": "Lauchapra Hill Park is one of the notable tourist attractions in Jamalpur District, Bangladesh.",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Jamalpur_Town_Junction_railway_station_%289%29_%28cropped%29.jpg/1280px-Jamalpur_Town_Junction_railway_station_%289%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "imageAttribution": "Wikimedia Commons — Jamalpur_Town_Junction_railway_station_(9)_(cropped).jpg"
+      },
+      {
+        "name": "Gandhi Ashram (Melandaha)",
+        "description": "Gandhi Ashram refers to Sabarmati Ashram, in Ahmedabad, India, one of the residences of Mahatma Gandhi.",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Planning_Minister_A_H_M_Mustafa_Kamal_delivering_speech_at_Gandhi_Ashram_Trust_discussion_Dhaka_2016-10-01.jpg/960px-Planning_Minister_A_H_M_Mustafa_Kamal_delivering_speech_at_Gandhi_Ashram_Trust_discussion_Dhaka_2016-10-01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "imageAttribution": "Wikimedia Commons — Planning Minister A H M Mustafa Kamal delivering speech at Gandhi Ashram Trust discussion Dhaka 2016-10-01.jpg (Public domain)",
+        "wikiUrl": "https://en.wikipedia.org/wiki/Gandhi_Ashram"
+      },
+      {
+        "name": "Nakshi Kantha Artisan Centers",
+        "description": "Nakshi Kantha Artisan Centers is one of the notable tourist attractions in Jamalpur District, Bangladesh.",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Jamalpur_Town_Junction_railway_station_%289%29_%28cropped%29.jpg/1280px-Jamalpur_Town_Junction_railway_station_%289%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "imageAttribution": "Wikimedia Commons — Jamalpur_Town_Junction_railway_station_(9)_(cropped).jpg"
+      }
+    ]
   }
 ]

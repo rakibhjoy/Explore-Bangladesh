@@ -10,6 +10,8 @@ import {
   Wallet,
   Building2,
   ArrowRight,
+  ExternalLink,
+  Navigation,
 } from 'lucide-react';
 import {
   districts,
@@ -25,6 +27,7 @@ import { useAppStore } from '@/store/useAppStore';
 import { useLanguage } from '@/hooks/useLanguage';
 import { useDocumentTitle } from '@/hooks/useDocumentTitle';
 import { calculateDistanceKm } from '@/utils/distance';
+import { getGoogleMapsSearchUrl } from '@/utils/maps';
 import { Breadcrumbs } from '@/components/ui/Breadcrumbs';
 import { VerificationBadge } from '@/components/ui/VerificationBadge';
 import { TouristMap } from '@/components/maps/TouristMap';
@@ -308,30 +311,113 @@ export const DistrictPage: React.FC = () => {
                 )}
               </div>
 
-              {filteredPlaces.length > 0 ? (
-                <div className="grid grid-cols-1 sm:grid-cols-2 gap-5">
+              {filteredPlaces.length > 0 && (
+                <div className="grid grid-cols-1 sm:grid-cols-2 gap-5 mb-6">
                   {filteredPlaces.map((place) => (
                     <DestinationCard key={place.id} place={place} />
                   ))}
                 </div>
-              ) : (
-                <div className="rounded-2xl bg-white border border-forest-100 p-6 space-y-3">
-                  <p className="font-bold text-forest-700">Notable Highlights in {localize(district.name)}</p>
-                  <div className="flex flex-wrap gap-2">
-                    {district.famousAttractions.map((item) => (
-                      <span
-                        key={item}
-                        className="inline-flex items-center gap-1 rounded-full bg-forest-50 text-forest-700 px-3 py-1.5 text-xs font-semibold"
-                      >
-                        <MapPin className="h-3.5 w-3.5" /> {item}
-                      </span>
-                    ))}
-                  </div>
-                  <p className="text-xs text-charcoal/60">
-                    Detailed place pages for additional attractions in this district can be added via the Admin Dashboard.
-                  </p>
-                </div>
               )}
+
+              {/* Rich Photo Cards for District's Mentioned Famous Attractions */}
+              {(() => {
+                const norm = (s: string) => s.toLowerCase().replace(/[^a-z0-9]/g, '');
+                const details = district.attractionDetails || [];
+                const extraAttractions = details.filter(
+                  (attr) =>
+                    !distPlaces.some(
+                      (p) =>
+                        norm(p.name.en).includes(norm(attr.name)) ||
+                        norm(attr.name).includes(norm(p.name.en))
+                    )
+                );
+                const cardsToShow = filteredPlaces.length > 0 ? extraAttractions : details;
+
+                if (cardsToShow.length === 0 && filteredPlaces.length === 0) {
+                  return (
+                    <div className="rounded-2xl bg-white border border-forest-100 p-6 space-y-3">
+                      <p className="font-bold text-forest-700">
+                        Notable Highlights in {localize(district.name)}
+                      </p>
+                      <div className="flex flex-wrap gap-2">
+                        {district.famousAttractions.map((item) => (
+                          <span
+                            key={item}
+                            className="inline-flex items-center gap-1 rounded-full bg-forest-50 text-forest-700 px-3 py-1.5 text-xs font-semibold"
+                          >
+                            <MapPin className="h-3.5 w-3.5" /> {item}
+                          </span>
+                        ))}
+                      </div>
+                    </div>
+                  );
+                }
+
+                if (cardsToShow.length === 0) return null;
+
+                return (
+                  <div className="space-y-4">
+                    {filteredPlaces.length > 0 && (
+                      <h3 className="font-display font-bold text-lg text-forest-700">
+                        More Notable Places in {localize(district.name)}
+                      </h3>
+                    )}
+                    <div className="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                      {cardsToShow.map((attr) => (
+                        <article
+                          key={attr.name}
+                          className="group rounded-3xl bg-white border border-forest-100 shadow-soft hover:shadow-card overflow-hidden flex flex-col transition"
+                        >
+                          <div className="relative h-48 overflow-hidden">
+                            <SafeImage
+                              src={attr.image}
+                              alt={attr.name}
+                              className="h-full w-full group-hover:scale-105 transition-transform duration-500"
+                            />
+                            <div className="absolute inset-0 bg-gradient-to-t from-black/65 via-transparent to-transparent" />
+                            <div className="absolute bottom-3 left-3 right-3 text-white">
+                              <span className="inline-flex items-center gap-1 text-[11px] text-warmOrange-200 font-semibold">
+                                <MapPin className="h-3 w-3" /> {localize(district.name)}
+                              </span>
+                              <h4 className="font-display font-bold text-base leading-snug">
+                                {attr.name}
+                              </h4>
+                            </div>
+                          </div>
+                          <div className="p-4 flex-1 flex flex-col">
+                            <p className="text-sm text-charcoal/75 leading-relaxed flex-1">
+                              {attr.description}
+                            </p>
+                            <p className="text-[10px] text-charcoal/45 mt-2 truncate">
+                              Photo: {attr.imageAttribution}
+                            </p>
+                            <div className="mt-3 pt-3 border-t border-forest-50 flex items-center justify-between gap-2 text-xs">
+                              <a
+                                href={getGoogleMapsSearchUrl(`${attr.name}, ${district.name.en}, Bangladesh`)}
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                className="inline-flex items-center gap-1 font-bold text-forest-700 hover:text-warmOrange transition"
+                              >
+                                <Navigation className="h-3.5 w-3.5" /> Google Maps
+                              </a>
+                              {attr.wikiUrl && (
+                                <a
+                                  href={attr.wikiUrl}
+                                  target="_blank"
+                                  rel="noopener noreferrer"
+                                  className="inline-flex items-center gap-1 font-semibold text-charcoal/65 hover:text-forest-700 transition"
+                                >
+                                  Wikipedia <ExternalLink className="h-3 w-3" />
+                                </a>
+                              )}
+                            </div>
+                          </div>
+                        </article>
+                      ))}
+                    </div>
+                  </div>
+                );
+              })()}
             </section>
           </div>
 
